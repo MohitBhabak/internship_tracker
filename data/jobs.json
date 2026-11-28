@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4488459840",
+    "company": "SageSure",
+    "title": "Carrier Operations Intern (Portfolio Analytics)",
+    "location": "Mountain View, CA",
+    "url": "https://www.linkedin.com/jobs/view/carrier-operations-intern-portfolio-analytics-at-sagesure-4488459840",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-11-28T12:00:00+00:00",
+    "last_seen": "2026-11-28T15:50:18.150964+00:00"
+  },
+  {
     "id": "li:4479177332",
     "company": "Moderna",
     "title": "Co-Op, Biopharmaceutical Manufacturing Operations",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-06T16:10:12.163531+00:00",
     "last_seen": "2026-11-09T16:10:12.163504+00:00"
-  },
-  {
-    "id": "wd:elkay.wd1.myworkdayjobs.com:job/Downers-Grove-IL/Product-Management-Intern---Summer-2027_REQ-020065",
-    "company": "Elkay",
-    "title": "Product Management Intern - Summer 2027",
-    "location": "Downers Grove, IL",
-    "url": "https://elkay.wd1.myworkdayjobs.com/en-US/Elkay_External/job/Downers-Grove-IL/Product-Management-Intern---Summer-2027_REQ-020065",
-    "source": "Workday",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-06T16:01:30.226686+00:00",
-    "last_seen": "2026-11-20T16:01:30.226661+00:00"
   }
 ]
