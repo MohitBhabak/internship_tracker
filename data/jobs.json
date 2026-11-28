@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4494261212",
+    "company": "Edible Brands",
+    "title": "Operations Intern",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/operations-intern-at-edible-brands-4494261212",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-11-28T12:00:00+00:00",
+    "last_seen": "2026-11-28T16:50:24.260370+00:00"
+  },
+  {
     "id": "li:4494260275",
     "company": "Structonix Engineers",
     "title": "Project Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-11-06T22:21:15.980759+00:00",
     "last_seen": "2026-11-08T22:21:15.980429+00:00"
-  },
-  {
-    "id": "simplify:petronas canada:student intern - operation advancement:calgary, ab, canada",
-    "company": "PETRONAS Canada",
-    "title": "Student Intern - Operation Advancement",
-    "location": "Calgary, AB, Canada",
-    "url": "https://petronascanada.wd3.myworkdayjobs.com/PETRONASCanada/job/Calgary/Summer-Student--Operation-Advancement_R0001881?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-06T22:20:10.507694+00:00",
-    "last_seen": "2026-11-08T22:20:10.507462+00:00"
   }
 ]
