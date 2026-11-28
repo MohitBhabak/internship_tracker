@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4479177332",
+    "company": "Moderna",
+    "title": "Co-Op, Biopharmaceutical Manufacturing Operations",
+    "location": "Norwood, MA",
+    "url": "https://www.linkedin.com/jobs/view/co-op-biopharmaceutical-manufacturing-operations-at-moderna-4479177332",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-11-28T12:00:00+00:00",
+    "last_seen": "2026-11-28T14:30:26.892485+00:00"
+  },
+  {
+    "id": "li:4479186003",
+    "company": "Moderna",
+    "title": "Co-Op, Business Operations & Operational Excellence",
+    "location": "Norwood, MA",
+    "url": "https://www.linkedin.com/jobs/view/co-op-business-operations-operational-excellence-at-moderna-4479186003",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-11-28T12:00:00+00:00",
+    "last_seen": "2026-11-28T14:30:26.892485+00:00"
+  },
+  {
     "id": "li:4488418930",
     "company": "Center for Internet Security",
     "title": "Marketing Operations Intern - Remote",
@@ -178,6 +202,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-27T17:31:11.028770+00:00",
     "last_seen": "2026-11-27T17:31:11.028747+00:00"
+  },
+  {
+    "id": "li:4453030554",
+    "company": "IBM",
+    "title": "Product Manager Spring Co-op 2027",
+    "location": "Lowell, MA",
+    "url": "https://www.linkedin.com/jobs/view/product-manager-spring-co-op-2027-at-ibm-4453030554",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-11-27T12:00:00+00:00",
+    "last_seen": "2026-11-28T14:30:26.892485+00:00"
   },
   {
     "id": "li:4495885686",
@@ -11962,41 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-06T16:01:30.226686+00:00",
     "last_seen": "2026-11-20T16:01:30.226661+00:00"
-  },
-  {
-    "id": "wd:stryker.wd1.myworkdayjobs.com:job/Portage-Michigan/Summer-2027-Internship---Project-Management---Michigan_R572587-1",
-    "company": "Stryker",
-    "title": "Summer 2027 Internship - Project Management - Michigan",
-    "location": "Portage, Michigan",
-    "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Portage-Michigan/Summer-2027-Internship---Project-Management---Michigan_R572587-1",
-    "source": "Workday",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-06T14:51:19.155948+00:00",
-    "last_seen": "2026-11-20T14:51:19.155927+00:00"
-  },
-  {
-    "id": "wd:abb.wd3.myworkdayjobs.com:job/USA-TN-Portland/Finance-Operations-Intern---Summer-2027_JR00048201",
-    "company": "Abb",
-    "title": "Finance Operations Intern – Summer 2027",
-    "location": "USA, TN, Portland",
-    "url": "https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-TN-Portland/Finance-Operations-Intern---Summer-2027_JR00048201",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-05T06:01:04.691903+00:00",
-    "last_seen": "2026-11-20T06:01:04.691627+00:00"
-  },
-  {
-    "id": "wd:abb.wd3.myworkdayjobs.com:job/USA-NJ-Hackettstown/Finance-Operations-Intern---Summer-2027_JR00048200",
-    "company": "Abb",
-    "title": "Finance Operations Intern – Summer 2027",
-    "location": "USA, NJ, Hackettstown",
-    "url": "https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NJ-Hackettstown/Finance-Operations-Intern---Summer-2027_JR00048200",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-05T06:01:04.691650+00:00",
-    "last_seen": "2026-11-20T06:01:04.691627+00:00"
   }
 ]
