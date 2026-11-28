@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4470333436",
+    "company": "Siemens",
+    "title": "SkillBridge Internship – Associate Project Manager",
+    "location": "Fairbanks, AK",
+    "url": "https://www.linkedin.com/jobs/view/skillbridge-internship-%E2%80%93-associate-project-manager-at-siemens-4470333436",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-11-28T12:00:00+00:00",
+    "last_seen": "2026-11-28T17:10:26.433857+00:00"
+  },
+  {
     "id": "li:4494261212",
     "company": "Edible Brands",
     "title": "Operations Intern",
@@ -11985,18 +11997,6 @@
     "category": "Operations",
     "country": "United States",
     "first_seen": "2026-11-06T22:21:15.980790+00:00",
-    "last_seen": "2026-11-08T22:21:15.980429+00:00"
-  },
-  {
-    "id": "wd:petronascanada.wd3.myworkdayjobs.com:job/Calgary/Summer-Student--Operation-Advancement_R0001881",
-    "company": "Petronascanada",
-    "title": "Summer Student, Operation Advancement",
-    "location": "Calgary",
-    "url": "https://petronascanada.wd3.myworkdayjobs.com/en-US/PETRONASCanada/job/Calgary/Summer-Student--Operation-Advancement_R0001881",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-06T22:21:15.980759+00:00",
     "last_seen": "2026-11-08T22:21:15.980429+00:00"
   }
 ]
