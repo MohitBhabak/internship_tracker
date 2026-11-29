@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4472070137",
+    "company": "SPX Technologies",
+    "title": "Operations Systems Intern",
+    "location": "Orlando, FL",
+    "url": "https://www.linkedin.com/jobs/view/operations-systems-intern-at-spx-technologies-4472070137",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-11-29T12:00:00+00:00",
+    "last_seen": "2026-11-29T19:50:20.844274+00:00"
+  },
+  {
     "id": "li:4496097270",
     "company": "OpusClip Analytics Test",
     "title": "AI Product Management Intern",
@@ -478,6 +490,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-27T17:31:11.028770+00:00",
     "last_seen": "2026-11-27T17:31:11.028747+00:00"
+  },
+  {
+    "id": "li:4495884515",
+    "company": "Bird Construction",
+    "title": "Student Project Coordinator",
+    "location": "Mississauga, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/student-project-coordinator-at-bird-construction-4495884515",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "Canada",
+    "first_seen": "2026-11-27T12:00:00+00:00",
+    "last_seen": "2026-11-29T19:50:20.844274+00:00"
   },
   {
     "id": "li:4453030554",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-08T01:20:33+00:00",
     "last_seen": "2026-11-08T01:20:33+00:00"
-  },
-  {
-    "id": "li:4486641742",
-    "company": "StratosNex",
-    "title": "Supply Chain & Operations Intern",
-    "location": "St. Louis City County, MO",
-    "url": "https://www.linkedin.com/jobs/view/4486641742",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-08T00:00:28+00:00",
-    "last_seen": "2026-11-08T00:00:28+00:00"
-  },
-  {
-    "id": "li:4461328238",
-    "company": "Allied Solutions LLC",
-    "title": "Product Management Intern - Risk Management",
-    "location": "St Paul, MN",
-    "url": "https://www.linkedin.com/jobs/view/4461328238",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-07T23:00:27+00:00",
-    "last_seen": "2026-11-07T23:00:27+00:00"
   }
 ]
