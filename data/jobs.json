@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4496097270",
+    "company": "OpusClip Analytics Test",
+    "title": "AI Product Management Intern",
+    "location": "Mountain View, CA",
+    "url": "https://www.linkedin.com/jobs/view/ai-product-management-intern-at-opusclip-analytics-test-4496097270",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-11-29T12:00:00+00:00",
+    "last_seen": "2026-11-29T19:40:27.461778+00:00"
+  },
+  {
     "id": "li:4495620376",
     "company": "Canyon Entertainment Group",
     "title": "Project Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-07T23:00:27+00:00",
     "last_seen": "2026-11-07T23:00:27+00:00"
-  },
-  {
-    "id": "li:4486666389",
-    "company": "Aether Field",
-    "title": "Operations Intern",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/4486666389",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-07T22:30:25+00:00",
-    "last_seen": "2026-11-07T22:30:25+00:00"
   }
 ]
