@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4479625693",
+    "company": "Epsilon",
+    "title": "Product Intern",
+    "location": "Irving, TX",
+    "url": "https://www.linkedin.com/jobs/view/product-intern-at-epsilon-4479625693",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-11-29T12:00:00+00:00",
+    "last_seen": "2026-11-29T15:40:33.080817+00:00"
+  },
+  {
+    "id": "li:4460763455",
+    "company": "Risepoint",
+    "title": "Marketing & Operations Strategy Co-Op",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-strategy-co-op-at-risepoint-4460763455",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-11-29T12:00:00+00:00",
+    "last_seen": "2026-11-29T15:40:33.080817+00:00"
+  },
+  {
     "id": "li:4471632929",
     "company": "SPX Technologies",
     "title": "Operations Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-07T14:40:21+00:00",
     "last_seen": "2026-11-07T14:40:21+00:00"
-  },
-  {
-    "id": "li:4488710488",
-    "company": "Amgen",
-    "title": "Graduate Intern – R&D Execution, Operations & Strategy (R&D EOS)",
-    "location": "Burnaby, British Columbia, Canada",
-    "url": "https://www.linkedin.com/jobs/view/4488710488",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-07T11:00:52+00:00",
-    "last_seen": "2026-11-07T11:00:52+00:00"
-  },
-  {
-    "id": "li:4488441240",
-    "company": "Salesforce",
-    "title": "Summer 2027 Intern - Product Management",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/4488441240",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-07T11:00:52+00:00",
-    "last_seen": "2026-11-07T11:00:52+00:00"
   }
 ]
