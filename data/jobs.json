@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4496090499",
+    "company": "Medical College of Wisconsin",
+    "title": "Practice Operations Intern - MCW Medical Group",
+    "location": "Milwaukee, WI",
+    "url": "https://www.linkedin.com/jobs/view/practice-operations-intern-mcw-medical-group-at-medical-college-of-wisconsin-4496090499",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-11-29T12:00:00+00:00",
+    "last_seen": "2026-11-29T22:20:38.864534+00:00"
+  },
+  {
     "id": "li:4495637213",
     "company": "Flowserve Corporation",
     "title": "Rotating Equipment Engineer Co-Op / Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-08T04:30:46+00:00",
     "last_seen": "2026-11-08T04:30:46+00:00"
-  },
-  {
-    "id": "li:4480536656",
-    "company": "MedPro Group",
-    "title": "Intern - Marketing - Project Management",
-    "location": "Fort Wayne, IN",
-    "url": "https://www.linkedin.com/jobs/view/4480536656",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-08T03:20:39+00:00",
-    "last_seen": "2026-11-08T03:20:39+00:00"
   }
 ]
