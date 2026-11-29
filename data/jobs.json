@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:geaerospace.wd5.myworkdayjobs.com:job/Cheltenham/GE-Aerospace---Supply-Chain-Project-Management-Apprenticeship--Cheltenham--2027-Intake_R5043784-1",
+    "company": "GE Aerospace",
+    "title": "GE Aerospace - Supply Chain Project Management Apprenticeship, Cheltenham, 2027 Intake",
+    "location": "Cheltenham",
+    "url": "https://geaerospace.wd5.myworkdayjobs.com/en-US/ge_externalsite/job/Cheltenham/GE-Aerospace---Supply-Chain-Project-Management-Apprenticeship--Cheltenham--2027-Intake_R5043784-1",
+    "source": "Workday",
+    "category": "Project Management",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-11-29T00:10:52.389419+00:00",
+    "last_seen": "2026-11-29T00:10:52.389389+00:00"
+  },
+  {
     "id": "li:4488461748",
     "company": "SageSure",
     "title": "Carrier Operations Intern (Portfolio Analytics)",
@@ -11986,17 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-07T00:11:03.646915+00:00",
     "last_seen": "2026-11-19T00:11:03.646892+00:00"
-  },
-  {
-    "id": "wd:globalhr.wd5.myworkdayjobs.com:job/US-FL-MELBOURNE-308--1100-W-Hibiscus-Blvd--BLDG-308/Manufacturing-Engineering-Ops-Co-Op--Summer-Fall-2027-_01886462",
-    "company": "RTX Global HR",
-    "title": "Manufacturing Engineering Ops Co-Op (Summer/Fall 2027)",
-    "location": "US-FL-MELBOURNE-308 ~ 1100 W Hibiscus Blvd ~ BLDG 308",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-FL-MELBOURNE-308--1100-W-Hibiscus-Blvd--BLDG-308/Manufacturing-Engineering-Ops-Co-Op--Summer-Fall-2027-_01886462",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-06T22:21:15.980808+00:00",
-    "last_seen": "2026-11-08T22:21:15.980429+00:00"
   }
 ]
