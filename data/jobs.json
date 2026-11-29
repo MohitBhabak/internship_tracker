@@ -1,5 +1,41 @@
 [
   {
+    "id": "li:4495620376",
+    "company": "Canyon Entertainment Group",
+    "title": "Project Management Intern",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/project-management-intern-at-canyon-entertainment-group-4495620376",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "Canada",
+    "first_seen": "2026-11-29T12:00:00+00:00",
+    "last_seen": "2026-11-29T17:30:24.878302+00:00"
+  },
+  {
+    "id": "li:4472057975",
+    "company": "Copart",
+    "title": "Technology Product Analyst Intern",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/technology-product-analyst-intern-at-copart-4472057975",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-11-29T12:00:00+00:00",
+    "last_seen": "2026-11-29T17:30:24.878302+00:00"
+  },
+  {
+    "id": "li:4494281762",
+    "company": "VoltEdge Pro Systems",
+    "title": "Supply Chain & Operations Intern",
+    "location": "St. Louis City County, MO",
+    "url": "https://www.linkedin.com/jobs/view/supply-chain-operations-intern-at-voltedge-pro-systems-4494281762",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-11-29T12:00:00+00:00",
+    "last_seen": "2026-11-29T17:30:24.878302+00:00"
+  },
+  {
     "id": "li:4494281743",
     "company": "Solvyr",
     "title": "Project Management Intern",
@@ -11962,41 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-07T22:30:25+00:00",
     "last_seen": "2026-11-07T22:30:25+00:00"
-  },
-  {
-    "id": "li:4459986817",
-    "company": "Cardinal Health",
-    "title": "Operations Internship (Summer 2027)",
-    "location": "Swedesboro, NJ",
-    "url": "https://www.linkedin.com/jobs/view/4459986817",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-07T17:40:38+00:00",
-    "last_seen": "2026-11-07T17:40:38+00:00"
-  },
-  {
-    "id": "li:4488496631",
-    "company": "Valeo",
-    "title": "Project Management Intern (Year-Round)",
-    "location": "Auburn Hills, MI",
-    "url": "https://www.linkedin.com/jobs/view/4488496631",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-07T17:10:22+00:00",
-    "last_seen": "2026-11-07T17:10:22+00:00"
-  },
-  {
-    "id": "li:4487609590",
-    "company": "Midland States Bank",
-    "title": "Intern - Operations - Loan Servicing",
-    "location": "St Louis, MO",
-    "url": "https://www.linkedin.com/jobs/view/4487609590",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-07T16:40:23+00:00",
-    "last_seen": "2026-11-07T16:40:23+00:00"
   }
 ]
