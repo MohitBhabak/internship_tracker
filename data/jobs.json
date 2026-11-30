@@ -48,6 +48,54 @@
     "last_seen": "2026-11-30T14:51:15.046948+00:00"
   },
   {
+    "id": "li:4494572291",
+    "company": "FanDuel",
+    "title": "Canada Product Co-Op - Spring 2027",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/canada-product-co-op-spring-2027-at-fanduel-4494572291",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "Canada",
+    "first_seen": "2026-11-30T12:00:00+00:00",
+    "last_seen": "2026-11-30T19:31:14.044391+00:00"
+  },
+  {
+    "id": "li:4493057455",
+    "company": "Lamb Weston",
+    "title": "Customer Supply Chain Operations Intern",
+    "location": "Kennewick, WA",
+    "url": "https://www.linkedin.com/jobs/view/customer-supply-chain-operations-intern-at-lamb-weston-4493057455",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-11-30T12:00:00+00:00",
+    "last_seen": "2026-11-30T19:31:14.044391+00:00"
+  },
+  {
+    "id": "li:4496508123",
+    "company": "Yazaki North America",
+    "title": "Intern, Operations EAG",
+    "location": "Canton, MI",
+    "url": "https://www.linkedin.com/jobs/view/intern-operations-eag-at-yazaki-north-america-4496508123",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-11-30T12:00:00+00:00",
+    "last_seen": "2026-11-30T19:31:14.044391+00:00"
+  },
+  {
+    "id": "li:4496399825",
+    "company": "Yazaki North America",
+    "title": "Intern,Program Management, EAG",
+    "location": "El Paso, TX",
+    "url": "https://www.linkedin.com/jobs/view/intern-program-management-eag-at-yazaki-north-america-4496399825",
+    "source": "LinkedIn",
+    "category": "Other",
+    "country": "United States",
+    "first_seen": "2026-11-30T12:00:00+00:00",
+    "last_seen": "2026-11-30T19:31:14.044391+00:00"
+  },
+  {
     "id": "li:4491652051",
     "company": "Schindler Elevator Corporation (U.S.)",
     "title": "NI Operations Coordinator Intern",
@@ -11950,53 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-11-09T12:00:00+00:00",
     "last_seen": "2026-11-09T15:40:51.791659+00:00"
-  },
-  {
-    "id": "li:4488883443",
-    "company": "NBCUniversal",
-    "title": "Studio Operations, Data Analytics Internships – Summer 2027",
-    "location": "Universal City, CA",
-    "url": "https://www.linkedin.com/jobs/view/studio-operations-data-analytics-internships-%E2%80%93-summer-2027-at-nbcuniversal-4488883443",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-09T12:00:00+00:00",
-    "last_seen": "2026-11-09T15:40:51.791659+00:00"
-  },
-  {
-    "id": "li:4487163682",
-    "company": "Pyrotek",
-    "title": "Intern - Product Management",
-    "location": "Spokane, WA",
-    "url": "https://www.linkedin.com/jobs/view/intern-product-management-at-pyrotek-4487163682",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-09T12:00:00+00:00",
-    "last_seen": "2026-11-09T15:40:51.791659+00:00"
-  },
-  {
-    "id": "li:4487912644",
-    "company": "U.S. Engineering",
-    "title": "Service Operations - Internship",
-    "location": "Kansas City, MO",
-    "url": "https://www.linkedin.com/jobs/view/service-operations-internship-at-u-s-engineering-4487912644",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-09T12:00:00+00:00",
-    "last_seen": "2026-11-09T15:40:51.791659+00:00"
-  },
-  {
-    "id": "li:4488888241",
-    "company": "NBCUniversal",
-    "title": "Telemundo Production & Operations Internships – Summer 2027",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/telemundo-production-operations-internships-%E2%80%93-summer-2027-at-nbcuniversal-4488888241",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-09T12:00:00+00:00",
-    "last_seen": "2026-11-09T15:30:44.863426+00:00"
   }
 ]
