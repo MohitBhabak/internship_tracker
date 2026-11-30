@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:signetjewelers.wd1.myworkdayjobs.com:job/Support-Center---Akron-OH/Business-Analyst-Project-Coordinator-Intern_REQ_84733",
+    "company": "Signetjewelers",
+    "title": "Business Analyst/Project Coordinator Intern",
+    "location": "Support Center - Akron, OH",
+    "url": "https://signetjewelers.wd1.myworkdayjobs.com/en-US/SignetCorporateCareers/job/Support-Center---Akron-OH/Business-Analyst-Project-Coordinator-Intern_REQ_84733",
+    "source": "Workday",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-11-30T20:01:32.285437+00:00",
+    "last_seen": "2026-11-30T20:01:32.285415+00:00"
+  },
+  {
     "id": "wd:barclays.wd3.myworkdayjobs.com:job/Knutsford-Radbroke-Hall/XMLNAME-2027-Operations-Analyst-Summer-Internship-Programme-Knutsford_JR-0000129124",
     "company": "Barclays",
     "title": "2027 Operations Analyst Summer Internship Programme Knutsford",
@@ -11986,17 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-11-09T12:00:00+00:00",
     "last_seen": "2026-11-09T16:10:43.009139+00:00"
-  },
-  {
-    "id": "li:4487927075",
-    "company": "Canyon Entertainment Group",
-    "title": "Project Management Internship",
-    "location": "Toronto, Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/project-management-internship-at-canyon-entertainment-group-4487927075",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "Canada",
-    "first_seen": "2026-11-09T12:00:00+00:00",
-    "last_seen": "2026-11-09T15:40:51.791659+00:00"
   }
 ]
