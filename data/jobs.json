@@ -48,6 +48,30 @@
     "last_seen": "2026-11-30T14:51:15.046948+00:00"
   },
   {
+    "id": "li:4496365817",
+    "company": "FAIRWINDS Credit Union",
+    "title": "Operations Intern",
+    "location": "Orlando, FL",
+    "url": "https://www.linkedin.com/jobs/view/operations-intern-at-fairwinds-credit-union-4496365817",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-11-30T12:00:00+00:00",
+    "last_seen": "2026-11-30T17:41:08.059296+00:00"
+  },
+  {
+    "id": "li:4496386064",
+    "company": "The Boldt Company",
+    "title": "Real Estate Project Management Intern - Summer of 2027",
+    "location": "Milwaukee, WI",
+    "url": "https://www.linkedin.com/jobs/view/real-estate-project-management-intern-summer-of-2027-at-the-boldt-company-4496386064",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-11-30T12:00:00+00:00",
+    "last_seen": "2026-11-30T17:41:08.059296+00:00"
+  },
+  {
     "id": "li:4496381483",
     "company": "Sony Music Publishing",
     "title": "Intern, PX Project Management",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-09T12:00:00+00:00",
     "last_seen": "2026-11-09T07:50:15.582565+00:00"
-  },
-  {
-    "id": "li:4487136204",
-    "company": "National Grid",
-    "title": "Summer 2027 Internship Program: Business Operations & Project Management - Syracuse, NY",
-    "location": "Syracuse, NY",
-    "url": "https://www.linkedin.com/jobs/view/summer-2027-internship-program-business-operations-project-management-syracuse-ny-at-national-grid-4487136204",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-09T12:00:00+00:00",
-    "last_seen": "2026-11-09T06:40:39.082638+00:00"
-  },
-  {
-    "id": "li:4487141009",
-    "company": "National Grid",
-    "title": "Summer 2027 Internship Program: Electric Operations Strategy & Performance - Albany, NY",
-    "location": "Albany, NY",
-    "url": "https://www.linkedin.com/jobs/view/summer-2027-internship-program-electric-operations-strategy-performance-albany-ny-at-national-grid-4487141009",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-09T12:00:00+00:00",
-    "last_seen": "2026-11-09T06:40:39.082638+00:00"
   }
 ]
