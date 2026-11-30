@@ -1,5 +1,29 @@
 [
   {
+    "id": "wd:barclays.wd3.myworkdayjobs.com:job/Knutsford-Radbroke-Hall/XMLNAME-2027-Operations-Analyst-Summer-Internship-Programme-Knutsford_JR-0000129124",
+    "company": "Barclays",
+    "title": "2027 Operations Analyst Summer Internship Programme Knutsford",
+    "location": "Knutsford, Radbroke Hall",
+    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Knutsford-Radbroke-Hall/XMLNAME-2027-Operations-Analyst-Summer-Internship-Programme-Knutsford_JR-0000129124",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-11-30T16:02:01.280580+00:00",
+    "last_seen": "2026-11-30T16:02:01.280372+00:00"
+  },
+  {
+    "id": "wd:barclays.wd3.myworkdayjobs.com:job/Glasgow-Campus/XMLNAME-2027-Operations-Analyst-Graduate-Apprenticeship-Programme-Glasgow_JR-0000129145",
+    "company": "Barclays",
+    "title": "2027 Operations Analyst Graduate Apprenticeship Programme Glasgow",
+    "location": "Glasgow Campus",
+    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Operations-Analyst-Graduate-Apprenticeship-Programme-Glasgow_JR-0000129145",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-11-30T16:02:01.280397+00:00",
+    "last_seen": "2026-11-30T16:02:01.280372+00:00"
+  },
+  {
     "id": "wd:archgroup.wd1.myworkdayjobs.com:job/Greensboro-NC-United-States-of-America/Security-Operations-Intern_R26_1016",
     "company": "Archgroup",
     "title": "Security Operations Intern",
@@ -22,6 +46,30 @@
     "country": "Canada",
     "first_seen": "2026-11-30T14:51:15.046976+00:00",
     "last_seen": "2026-11-30T14:51:15.046948+00:00"
+  },
+  {
+    "id": "li:4496360186",
+    "company": "Pike Electric",
+    "title": "Student Intern: Assistant Project Manager",
+    "location": "Richmond, VA",
+    "url": "https://www.linkedin.com/jobs/view/student-intern-assistant-project-manager-at-pike-electric-4496360186",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-11-30T12:00:00+00:00",
+    "last_seen": "2026-11-30T16:01:21.534682+00:00"
+  },
+  {
+    "id": "li:4462493007",
+    "company": "Quanta Infrastructure Solutions Group",
+    "title": "Project Management Intern",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-quanta-infrastructure-solutions-group-4462493007",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-11-30T12:00:00+00:00",
+    "last_seen": "2026-11-30T16:01:21.534682+00:00"
   },
   {
     "id": "li:4494537847",
@@ -11950,53 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-11-08T22:20:10.507747+00:00",
     "last_seen": "2026-11-08T22:20:10.507462+00:00"
-  },
-  {
-    "id": "li:4461663807",
-    "company": "TikTok",
-    "title": "Category Management Project Intern (TikTok Shop - US Operation) - 2026 Start",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/category-management-project-intern-tiktok-shop-us-operation-2026-start-at-tiktok-4461663807",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-08T12:00:00+00:00",
-    "last_seen": "2026-11-09T05:10:29.250566+00:00"
-  },
-  {
-    "id": "li:4487655185",
-    "company": "Siemens",
-    "title": "Smart Infrastructure Electrical Products Engineering Leadership Development Program Internship",
-    "location": "Hingham, MA",
-    "url": "https://www.linkedin.com/jobs/view/smart-infrastructure-electrical-products-engineering-leadership-development-program-internship-at-siemens-4487655185",
-    "source": "LinkedIn",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-08T12:00:00+00:00",
-    "last_seen": "2026-11-08T22:20:35.668495+00:00"
-  },
-  {
-    "id": "li:4487656108",
-    "company": "Siemens",
-    "title": "Smart Infrastructure Electrical Products Engineering Leadership Development Program Internship",
-    "location": "Peachtree Corners, GA",
-    "url": "https://www.linkedin.com/jobs/view/smart-infrastructure-electrical-products-engineering-leadership-development-program-internship-at-siemens-4487656108",
-    "source": "LinkedIn",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-08T12:00:00+00:00",
-    "last_seen": "2026-11-08T22:20:35.668495+00:00"
-  },
-  {
-    "id": "li:4487649803",
-    "company": "Siemens",
-    "title": "Smart Infrastructure Electrical Products Engineering Leadership Development Program Internship",
-    "location": "Grand Prairie, TX",
-    "url": "https://www.linkedin.com/jobs/view/smart-infrastructure-electrical-products-engineering-leadership-development-program-internship-at-siemens-4487649803",
-    "source": "LinkedIn",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-08T12:00:00+00:00",
-    "last_seen": "2026-11-08T22:20:35.668495+00:00"
   }
 ]
