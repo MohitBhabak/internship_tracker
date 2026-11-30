@@ -48,6 +48,30 @@
     "last_seen": "2026-11-30T14:51:15.046948+00:00"
   },
   {
+    "id": "li:4496359894",
+    "company": "BOND Civil & Utility Construction",
+    "title": "Co-Op/Intern - Field Ops (BOND Civil & Utility)",
+    "location": "Medford, MA",
+    "url": "https://www.linkedin.com/jobs/view/co-op-intern-field-ops-bond-civil-utility-at-bond-civil-utility-construction-4496359894",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-11-30T12:00:00+00:00",
+    "last_seen": "2026-11-30T16:51:06.696233+00:00"
+  },
+  {
+    "id": "li:4496382037",
+    "company": "Republic Finance",
+    "title": "Branch Operations Intern",
+    "location": "Weatherford, TX",
+    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4496382037",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-11-30T12:00:00+00:00",
+    "last_seen": "2026-11-30T16:51:06.696233+00:00"
+  },
+  {
     "id": "li:4494551366",
     "company": "Linden Harbor",
     "title": "Product Management Intern",
@@ -11974,29 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-11-09T00:10:12.483847+00:00",
     "last_seen": "2026-11-10T00:10:12.483664+00:00"
-  },
-  {
-    "id": "g:airbnb:8108673",
-    "company": "Airbnb",
-    "title": "NextStay Fellow, Tech Ops & Programs",
-    "location": "United States",
-    "url": "https://careers.airbnb.com/positions/8108673?gh_jid=8108673",
-    "source": "ATS",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-08T22:20:30.801951+00:00",
-    "last_seen": "2026-11-08T22:20:30.801951+00:00"
-  },
-  {
-    "id": "a:etched:639fe410-56a4-44aa-ac93-8ee7c10c7d75",
-    "company": "Etched",
-    "title": "Growth Ops Intern",
-    "location": "San Jose",
-    "url": "https://jobs.ashbyhq.com/Etched/639fe410-56a4-44aa-ac93-8ee7c10c7d75",
-    "source": "ATS",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-08T22:20:30.801951+00:00",
-    "last_seen": "2026-11-08T22:20:30.801951+00:00"
   }
 ]
