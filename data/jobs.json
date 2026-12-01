@@ -84,6 +84,42 @@
     "last_seen": "2026-12-01T12:10:18.724164+00:00"
   },
   {
+    "id": "li:4494893198",
+    "company": "Coca-Cola Canada Bottling Limited",
+    "title": "Co-op, Operations",
+    "location": "Brampton, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/co-op-operations-at-coca-cola-canada-bottling-limited-4494893198",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T18:21:09.968465+00:00"
+  },
+  {
+    "id": "li:4494890344",
+    "company": "Coca-Cola Canada Bottling Limited",
+    "title": "Co-op, Operations",
+    "location": "Hamilton, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/co-op-operations-at-coca-cola-canada-bottling-limited-4494890344",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T18:21:09.968465+00:00"
+  },
+  {
+    "id": "li:4494868540",
+    "company": "Lockheed Martin",
+    "title": "Program Management Intern",
+    "location": "Fort Worth, TX",
+    "url": "https://www.linkedin.com/jobs/view/program-management-intern-at-lockheed-martin-4494868540",
+    "source": "LinkedIn",
+    "category": "Other",
+    "country": "United States",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T18:21:09.968465+00:00"
+  },
+  {
     "id": "li:4496784616",
     "company": "Collins Aerospace",
     "title": "Manufacturing Project Specialist Intern (Summer 2027)",
@@ -11962,41 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-10T12:00:00+00:00",
     "last_seen": "2026-11-10T01:21:04.298386+00:00"
-  },
-  {
-    "id": "li:4489183649",
-    "company": "Precision Castparts",
-    "title": "Operations Co-op or Intern",
-    "location": "Algona, WA",
-    "url": "https://www.linkedin.com/jobs/view/operations-co-op-or-intern-at-precision-castparts-4489183649",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T01:10:25.461746+00:00"
-  },
-  {
-    "id": "wd:micron.wd1.myworkdayjobs.com:job/Boise-ID---Main-Site/Intern---Revenue-Operations_JR117383",
-    "company": "Micron",
-    "title": "Intern - Revenue Operations",
-    "location": "Boise, ID - Main Site",
-    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---Revenue-Operations_JR117383",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-10T04:01:05.499030+00:00",
-    "last_seen": "2026-11-10T04:01:05.499010+00:00"
-  },
-  {
-    "id": "simplify:dreamworks animation:studio operations – data analytics intern:universal city, la",
-    "company": "DreamWorks Animation",
-    "title": "Studio Operations – Data Analytics Intern",
-    "location": "Universal City, LA",
-    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160648109?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-10T00:10:12.483865+00:00",
-    "last_seen": "2026-11-10T00:10:12.483664+00:00"
   }
 ]
