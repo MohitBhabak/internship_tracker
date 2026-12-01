@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4488078065",
+    "company": "Collins Aerospace",
+    "title": "Manufacturing Engineering Ops Co-Op (Spring/Summer 2027)",
+    "location": "Melbourne, FL",
+    "url": "https://www.linkedin.com/jobs/view/manufacturing-engineering-ops-co-op-spring-summer-2027-at-collins-aerospace-4488078065",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T10:10:44.127926+00:00"
+  },
+  {
     "id": "li:4496250885",
     "company": "Charles Taylor Interior Design",
     "title": "Interior Design Project Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-09T12:00:00+00:00",
     "last_seen": "2026-11-09T23:10:43.310016+00:00"
-  },
-  {
-    "id": "li:4489153310",
-    "company": "Clark Builders",
-    "title": "Project Coordinator Intern",
-    "location": "Edmonton, Alberta, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/project-coordinator-intern-at-clark-builders-4489153310",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "Canada",
-    "first_seen": "2026-11-09T12:00:00+00:00",
-    "last_seen": "2026-11-09T22:30:46.173793+00:00"
   }
 ]
