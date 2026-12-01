@@ -600,6 +600,18 @@
     "last_seen": "2026-11-30T00:40:22.562499+00:00"
   },
   {
+    "id": "simplify:enterprise holdings:product management intern:st. louis, mo",
+    "company": "Enterprise Holdings",
+    "title": "Product Management Intern",
+    "location": "St. Louis, MO",
+    "url": "https://us-erac.icims.com/jobs/592871/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-11-30T00:40:17.721648+00:00",
+    "last_seen": "2026-12-01T00:40:17.721618+00:00"
+  },
+  {
     "id": "li:4461926621",
     "company": "CLA (CliftonLarsonAllen)",
     "title": "Internal Operations Intern - Winter 2027 - Carmel, CA",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-09T12:00:00+00:00",
     "last_seen": "2026-11-09T17:40:46.631937+00:00"
-  },
-  {
-    "id": "li:4487175648",
-    "company": "Pomerleau",
-    "title": "Intern - Digital Project Management",
-    "location": "Montreal, Quebec, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/intern-digital-project-management-at-pomerleau-4487175648",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "Canada",
-    "first_seen": "2026-11-09T12:00:00+00:00",
-    "last_seen": "2026-11-09T17:30:44.396693+00:00"
   }
 ]
