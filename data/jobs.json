@@ -108,6 +108,66 @@
     "last_seen": "2026-12-01T12:10:18.724164+00:00"
   },
   {
+    "id": "li:4497080855",
+    "company": "Clean Harbors",
+    "title": "MIS Project Manager Co-Op",
+    "location": "Norwell, MA",
+    "url": "https://www.linkedin.com/jobs/view/mis-project-manager-co-op-at-clean-harbors-4497080855",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T21:50:44.825640+00:00"
+  },
+  {
+    "id": "li:4497079906",
+    "company": "Watlow",
+    "title": "New Product Implementation Project Management Co-Op",
+    "location": "Hannibal, MO",
+    "url": "https://www.linkedin.com/jobs/view/new-product-implementation-project-management-co-op-at-watlow-4497079906",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T21:50:44.825640+00:00"
+  },
+  {
+    "id": "li:4497095359",
+    "company": "Watlow",
+    "title": "New Product Implementation Project Management Co-Op",
+    "location": "St Louis, MO",
+    "url": "https://www.linkedin.com/jobs/view/new-product-implementation-project-management-co-op-at-watlow-4497095359",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T21:50:44.825640+00:00"
+  },
+  {
+    "id": "li:4494863761",
+    "company": "Zynga",
+    "title": "Business Operations Intern",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/business-operations-intern-at-zynga-4494863761",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T21:50:44.825640+00:00"
+  },
+  {
+    "id": "li:4494876233",
+    "company": "Zynga",
+    "title": "Product Management Intern",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/product-management-intern-at-zynga-4494876233",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "Canada",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T21:50:44.825640+00:00"
+  },
+  {
     "id": "li:4495105045",
     "company": "Digital Factory, Inc.",
     "title": "Product Manager - Internship",
@@ -11938,65 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-10T12:00:00+00:00",
     "last_seen": "2026-11-10T11:00:30.918813+00:00"
-  },
-  {
-    "id": "li:4478618077",
-    "company": "Databricks",
-    "title": "Product Management Intern (Summer 2027)",
-    "location": "Bellevue, WA",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-summer-2027-at-databricks-4478618077",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T10:20:23.661684+00:00"
-  },
-  {
-    "id": "li:4487473290",
-    "company": "Precision Castpart",
-    "title": "Operations Co-op or Intern",
-    "location": "Washington, IN",
-    "url": "https://www.linkedin.com/jobs/view/operations-co-op-or-intern-at-precision-castpart-4487473290",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T10:20:23.661684+00:00"
-  },
-  {
-    "id": "li:4462949264",
-    "company": "TikTok",
-    "title": "Category Management Project Intern (TikTok Shop - US Operation) - 2026 Start",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/category-management-project-intern-tiktok-shop-us-operation-2026-start-at-tiktok-4462949264",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T10:20:23.661684+00:00"
-  },
-  {
-    "id": "li:4489412561",
-    "company": "BioSpace",
-    "title": "Grad Intern R&D Execution, Strategy & Operations(Summer 2027)",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/grad-intern-r-d-execution-strategy-operations-summer-2027-at-biospace-4489412561",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T07:20:32.249763+00:00"
-  },
-  {
-    "id": "li:4489434164",
-    "company": "NVIDIA",
-    "title": "Product Management Space Compute MBA Intern - Summer 2027",
-    "location": "Santa Clara, CA",
-    "url": "https://www.linkedin.com/jobs/view/product-management-space-compute-mba-intern-summer-2027-at-nvidia-4489434164",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T06:41:03.529775+00:00"
   }
 ]
