@@ -108,6 +108,30 @@
     "last_seen": "2026-12-01T12:10:18.724164+00:00"
   },
   {
+    "id": "li:4496662607",
+    "company": "Trimble Inc.",
+    "title": "Product Management Intern",
+    "location": "Westminster, CO",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-trimble-inc-4496662607",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T22:20:21.043729+00:00"
+  },
+  {
+    "id": "li:4494871300",
+    "company": "Zynga",
+    "title": "Product Management Intern",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/product-management-intern-at-zynga-4494871300",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "Canada",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T22:20:21.043729+00:00"
+  },
+  {
     "id": "li:4497080855",
     "company": "Clean Harbors",
     "title": "MIS Project Manager Co-Op",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-10T12:00:00+00:00",
     "last_seen": "2026-11-10T11:50:28.980381+00:00"
-  },
-  {
-    "id": "li:4487484177",
-    "company": "Generac",
-    "title": "Consumer Experience Program Coordinator Intern",
-    "location": "Pewaukee, WI",
-    "url": "https://www.linkedin.com/jobs/view/consumer-experience-program-coordinator-intern-at-generac-4487484177",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T11:30:23.151688+00:00"
-  },
-  {
-    "id": "li:4488319313",
-    "company": "Oshkosh Delivery",
-    "title": "PROGRAM MANAGEMENT INTERN",
-    "location": "Oshkosh, WI",
-    "url": "https://www.linkedin.com/jobs/view/program-management-intern-at-oshkosh-delivery-4488319313",
-    "source": "LinkedIn",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T11:00:30.918813+00:00"
   }
 ]
