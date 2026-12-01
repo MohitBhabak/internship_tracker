@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:target.wd5.myworkdayjobs.com:job/4333-Power-Way-MidlothianTX-76065-8800/Operation-Manager-Intern--Starting-Summer-2027--Regional-Distribution-Center---Midlothian--TX_R0000450423-1",
+    "company": "Target",
+    "title": "Operation Manager Intern (Starting Summer 2027) Regional Distribution Center - Midlothian, TX",
+    "location": "4333 Power Way, Midlothian,TX 76065-8800",
+    "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/4333-Power-Way-MidlothianTX-76065-8800/Operation-Manager-Intern--Starting-Summer-2027--Regional-Distribution-Center---Midlothian--TX_R0000450423-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-01T16:51:22.161817+00:00",
+    "last_seen": "2026-12-01T16:51:22.161792+00:00"
+  },
+  {
     "id": "wd:trimble.wd1.myworkdayjobs.com:job/US---CO-Westminster/Product-Management-Intern_R58295",
     "company": "Trimble",
     "title": "Product Management Intern",
@@ -58,6 +70,42 @@
     "country": "United States",
     "first_seen": "2026-12-01T12:10:18.724194+00:00",
     "last_seen": "2026-12-01T12:10:18.724164+00:00"
+  },
+  {
+    "id": "li:4496623489",
+    "company": "PROJXON",
+    "title": "Project Management Internship",
+    "location": "San Jose, CA",
+    "url": "https://www.linkedin.com/jobs/view/project-management-internship-at-projxon-4496623489",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T16:50:45.656362+00:00"
+  },
+  {
+    "id": "li:4496787033",
+    "company": "Republic Finance",
+    "title": "Branch Operations Intern",
+    "location": "Pikeville, KY",
+    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4496787033",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T16:50:45.656362+00:00"
+  },
+  {
+    "id": "li:4496769824",
+    "company": "Republic Finance",
+    "title": "Branch Operations Intern",
+    "location": "Meridian, MS",
+    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4496769824",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T16:50:45.656362+00:00"
   },
   {
     "id": "li:4494862791",
@@ -11950,53 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-09T22:01:37.401293+00:00",
     "last_seen": "2026-11-09T22:01:37.401272+00:00"
-  },
-  {
-    "id": "wd:vizient.wd1.myworkdayjobs.com:job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Data---Digital-Sales-Operations_36211R",
-    "company": "Vizient",
-    "title": "2027 Summer Internship – Data & Digital Sales Operations",
-    "location": "Chicago, IL 60607",
-    "url": "https://vizient.wd1.myworkdayjobs.com/en-US/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Data---Digital-Sales-Operations_36211R",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-09T20:01:25.279502+00:00",
-    "last_seen": "2026-11-09T20:01:25.279483+00:00"
-  },
-  {
-    "id": "wd:xcelenergy.wd1.myworkdayjobs.com:job/Amarillo-Operations-Center/Operation-Technology-Support-Intern---MN--TX_JR115716-1",
-    "company": "Xcelenergy",
-    "title": "Operation Technology Support Intern - Amarillo, TX",
-    "location": "2 Locations",
-    "url": "https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Amarillo-Operations-Center/Operation-Technology-Support-Intern---MN--TX_JR115716-1",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-09T19:51:24.750398+00:00",
-    "last_seen": "2026-11-09T19:51:24.750376+00:00"
-  },
-  {
-    "id": "wd:globalhr.wd5.myworkdayjobs.com:job/US-FL-MELBOURNE-310--1100-W-Hibiscus-Blvd--BLDG-310/Manufacturing-Engineering-Ops-Co-Op--Summer-Fall-2027-_01886465",
-    "company": "RTX Global HR",
-    "title": "Manufacturing Engineering Ops Co-Op (Summer/Fall 2027)",
-    "location": "US-FL-MELBOURNE-310 ~ 1100 W Hibiscus Blvd ~ BLDG 310",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-FL-MELBOURNE-310--1100-W-Hibiscus-Blvd--BLDG-310/Manufacturing-Engineering-Ops-Co-Op--Summer-Fall-2027-_01886465",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-09T18:51:38.368849+00:00",
-    "last_seen": "2026-11-09T18:51:38.368653+00:00"
-  },
-  {
-    "id": "wd:globalhr.wd5.myworkdayjobs.com:job/US-FL-MELBOURNE-310--1100-W-Hibiscus-Blvd--BLDG-310/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01886467",
-    "company": "RTX Global HR",
-    "title": "Manufacturing Engineering Ops Co-Op (Spring/Summer 2027)",
-    "location": "US-FL-MELBOURNE-310 ~ 1100 W Hibiscus Blvd ~ BLDG 310",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-FL-MELBOURNE-310--1100-W-Hibiscus-Blvd--BLDG-310/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01886467",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-09T18:51:38.368675+00:00",
-    "last_seen": "2026-11-09T18:51:38.368653+00:00"
   }
 ]
