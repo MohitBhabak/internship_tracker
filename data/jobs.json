@@ -1,5 +1,29 @@
 [
   {
+    "id": "wd:trimble.wd1.myworkdayjobs.com:job/US---CO-Westminster/Product-Management-Intern_R58295",
+    "company": "Trimble",
+    "title": "Product Management Intern",
+    "location": "US - CO, Westminster",
+    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-01T16:41:35.228776+00:00",
+    "last_seen": "2026-12-01T16:41:35.228554+00:00"
+  },
+  {
+    "id": "wd:trimble.wd1.myworkdayjobs.com:job/US---CO-Westminster/Product-Management-Intern_R58296",
+    "company": "Trimble",
+    "title": "Product Management Intern",
+    "location": "US - CO, Westminster",
+    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-01T16:41:35.228579+00:00",
+    "last_seen": "2026-12-01T16:41:35.228554+00:00"
+  },
+  {
     "id": "simplify:state street:enterprise risk management intern - centralized modeling, analytics and operations:boston, ma",
     "company": "State Street",
     "title": "Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-09T18:51:38.368675+00:00",
     "last_seen": "2026-11-09T18:51:38.368653+00:00"
-  },
-  {
-    "id": "wd:vizient.wd1.myworkdayjobs.com:job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---HR-Strategy-and-Program-Management_35991R",
-    "company": "Vizient",
-    "title": "2027 Summer Internship - HR Strategy and Program Management",
-    "location": "Chicago, IL 60607",
-    "url": "https://vizient.wd1.myworkdayjobs.com/en-US/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---HR-Strategy-and-Program-Management_35991R",
-    "source": "Workday",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-09T17:41:28.032194+00:00",
-    "last_seen": "2026-11-09T17:41:28.031900+00:00"
-  },
-  {
-    "id": "wd:thrivent.wd5.myworkdayjobs.com:job/Remote-Minnesota-Minneapolis-Metro/Talent-Acquisition-Operations-Intern---Spring-2027_REQ-49003",
-    "company": "Thrivent",
-    "title": "Talent Acquisition Operations Intern - Spring 2027",
-    "location": "8 Locations",
-    "url": "https://thrivent.wd5.myworkdayjobs.com/en-US/external/job/Remote-Minnesota-Minneapolis-Metro/Talent-Acquisition-Operations-Intern---Spring-2027_REQ-49003",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-09T17:41:28.031925+00:00",
-    "last_seen": "2026-11-09T17:41:28.031900+00:00"
   }
 ]
