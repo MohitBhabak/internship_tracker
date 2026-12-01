@@ -1,5 +1,17 @@
 [
   {
+    "id": "a:rivianvw.tech:7dabfc30-b9b7-4227-a6f8-38f169f599aa",
+    "company": "Rivian & VW Group Tech",
+    "title": "Technical Program Management Intern (Summer 2027)",
+    "location": "Palo Alto, California / Irvine, California",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa",
+    "source": "ATS",
+    "category": "Technical Program Management (TPM)",
+    "country": "United States",
+    "first_seen": "2026-12-01T17:41:16.594566+00:00",
+    "last_seen": "2026-12-01T17:41:16.594566+00:00"
+  },
+  {
     "id": "wd:target.wd5.myworkdayjobs.com:job/4333-Power-Way-MidlothianTX-76065-8800/Operation-Manager-Intern--Starting-Summer-2027--Regional-Distribution-Center---Midlothian--TX_R0000450423-1",
     "company": "Target",
     "title": "Operation Manager Intern (Starting Summer 2027) Regional Distribution Center - Midlothian, TX",
@@ -70,6 +82,30 @@
     "country": "United States",
     "first_seen": "2026-12-01T12:10:18.724194+00:00",
     "last_seen": "2026-12-01T12:10:18.724164+00:00"
+  },
+  {
+    "id": "li:4496784616",
+    "company": "Collins Aerospace",
+    "title": "Manufacturing Project Specialist Intern (Summer 2027)",
+    "location": "Cedar Rapids, IA",
+    "url": "https://www.linkedin.com/jobs/view/manufacturing-project-specialist-intern-summer-2027-at-collins-aerospace-4496784616",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T17:41:18.928902+00:00"
+  },
+  {
+    "id": "li:4494870631",
+    "company": "TowneBank",
+    "title": "Summer Intern - Operations System and Process Team (Deposits)",
+    "location": "Suffolk, VA",
+    "url": "https://www.linkedin.com/jobs/view/summer-intern-operations-system-and-process-team-deposits-at-townebank-4494870631",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T17:41:18.928902+00:00"
   },
   {
     "id": "li:4496633565",
@@ -11962,41 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-10T00:10:12.483865+00:00",
     "last_seen": "2026-11-10T00:10:12.483664+00:00"
-  },
-  {
-    "id": "simplify:dreamworks animation:streaming platforms – product management intern:nyc",
-    "company": "DreamWorks Animation",
-    "title": "Streaming Platforms – Product Management Intern",
-    "location": "NYC",
-    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160661249?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-10T00:10:12.483692+00:00",
-    "last_seen": "2026-11-10T00:10:12.483664+00:00"
-  },
-  {
-    "id": "simplify:warner bros.:product management co-op:needham, ma",
-    "company": "Warner Bros.",
-    "title": "Product Management Co-op",
-    "location": "Needham, MA",
-    "url": "https://warnerbros.wd5.myworkdayjobs.com/global/job/MA-Needham-117-Kendrick-St/WB-Games-Product-Management-Co-op--Needham--MA---January-May-2027_R000109850?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-09T23:40:13.388227+00:00",
-    "last_seen": "2026-11-09T23:40:13.388202+00:00"
-  },
-  {
-    "id": "wd:gevernova.wd5.myworkdayjobs.com:job/Schenectady/GE-Vernova-Top-Issues-Program-Management-Internship---2027_R5050201-3",
-    "company": "GE Vernova",
-    "title": "GE Vernova Top Issues Program Management Internship – 2027",
-    "location": "Schenectady",
-    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Schenectady/GE-Vernova-Top-Issues-Program-Management-Internship---2027_R5050201-3",
-    "source": "Workday",
-    "category": "Other",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-09T22:01:37.401506+00:00",
-    "last_seen": "2026-11-09T22:01:37.401272+00:00"
   }
 ]
