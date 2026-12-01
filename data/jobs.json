@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4494819069",
+    "company": "Zebra Technologies",
+    "title": "2027 Summer Internship (US) - Gen AI, Product Management",
+    "location": "Holtsville, NY",
+    "url": "https://www.linkedin.com/jobs/view/2027-summer-internship-us-gen-ai-product-management-at-zebra-technologies-4494819069",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-01T04:21:12.800646+00:00"
+  },
+  {
     "id": "li:4496262009",
     "company": "TradeSpace",
     "title": "Operations & Logistics Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-09T12:00:00+00:00",
     "last_seen": "2026-11-09T18:40:23.372513+00:00"
-  },
-  {
-    "id": "li:4489102754",
-    "company": "Badger Meter",
-    "title": "Product Management Intern",
-    "location": "Milwaukee, WI",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-badger-meter-4489102754",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-09T12:00:00+00:00",
-    "last_seen": "2026-11-09T18:01:17.838151+00:00"
   }
 ]
