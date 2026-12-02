@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4496699222",
+    "company": "Lenovo",
+    "title": "Product Management Intern - Summer 2027",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-summer-2027-at-lenovo-4496699222",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-02T12:00:00+00:00",
+    "last_seen": "2026-12-02T01:01:17.683799+00:00"
+  },
+  {
     "id": "li:4497247718",
     "company": "Mariner Finance",
     "title": "Operations Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-11-10T12:00:00+00:00",
     "last_seen": "2026-11-10T18:40:18.816837+00:00"
-  },
-  {
-    "id": "li:4488609084",
-    "company": "SweetTech",
-    "title": "Product Manager Intern (Winter 2027)",
-    "location": "Montreal, Quebec, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/product-manager-intern-winter-2027-at-sweettech-4488609084",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "Canada",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T18:31:09.290581+00:00"
   }
 ]
