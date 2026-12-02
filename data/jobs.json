@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4496687777",
+    "company": "OLG",
+    "title": "Strategy & Project Management Student, Safer Gambling",
+    "location": "Sault Ste. Marie, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/strategy-project-management-student-safer-gambling-at-olg-4496687777",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "Canada",
+    "first_seen": "2026-12-02T12:00:00+00:00",
+    "last_seen": "2026-12-02T00:30:39.448599+00:00"
+  },
+  {
+    "id": "li:4496696373",
+    "company": "OLG",
+    "title": "Strategy & Project Management Student, Safer Gambling",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/strategy-project-management-student-safer-gambling-at-olg-4496696373",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "Canada",
+    "first_seen": "2026-12-02T12:00:00+00:00",
+    "last_seen": "2026-12-02T00:30:39.448599+00:00"
+  },
+  {
     "id": "simplify:sharkninja:hr operations & ai intern:needham, ma · nyc · bay harbor islands, fl",
     "company": "SharkNinja",
     "title": "HR Operations & AI Intern",
@@ -130,6 +154,18 @@
     "country": "United States",
     "first_seen": "2026-12-01T12:10:18.724194+00:00",
     "last_seen": "2026-12-01T12:10:18.724164+00:00"
+  },
+  {
+    "id": "li:4496672200",
+    "company": "Trimble Inc.",
+    "title": "Product Management Intern",
+    "location": "Westminster, CO",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-trimble-inc-4496672200",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-02T00:30:39.448599+00:00"
   },
   {
     "id": "li:4495111077",
@@ -11962,41 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-10T12:00:00+00:00",
     "last_seen": "2026-11-10T18:00:47.712626+00:00"
-  },
-  {
-    "id": "li:4487497802",
-    "company": "Turtle Line",
-    "title": "Supply Chain & Operations Intern",
-    "location": "St Louis, MO",
-    "url": "https://www.linkedin.com/jobs/view/supply-chain-operations-intern-at-turtle-line-4487497802",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T18:00:47.712626+00:00"
-  },
-  {
-    "id": "li:4488605039",
-    "company": "Constellis",
-    "title": "Project Management Intern",
-    "location": "Herndon, VA",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-constellis-4488605039",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T17:51:03.418297+00:00"
-  },
-  {
-    "id": "li:4489611041",
-    "company": "Republic Finance",
-    "title": "Branch Operations Intern",
-    "location": "San Angelo, TX",
-    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4489611041",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T17:01:07.932251+00:00"
   }
 ]
