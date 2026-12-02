@@ -84,6 +84,30 @@
     "last_seen": "2026-12-02T15:21:17.024253+00:00"
   },
   {
+    "id": "li:4497853313",
+    "company": "Athene",
+    "title": "Operations Analyst Intern",
+    "location": "West Des Moines, IA",
+    "url": "https://www.linkedin.com/jobs/view/operations-analyst-intern-at-athene-4497853313",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-02T12:00:00+00:00",
+    "last_seen": "2026-12-02T23:20:26.001257+00:00"
+  },
+  {
+    "id": "li:4448290188",
+    "company": "TikTok",
+    "title": "Category Management Project Intern (TikTok Shop - US Operation) - 2026 Start",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/category-management-project-intern-tiktok-shop-us-operation-2026-start-at-tiktok-4448290188",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-02T12:00:00+00:00",
+    "last_seen": "2026-12-02T23:20:26.001257+00:00"
+  },
+  {
     "id": "li:4495427736",
     "company": "AutoNation",
     "title": "Intern Used Vehicle Operations",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-11T12:00:00+00:00",
     "last_seen": "2026-11-11T00:31:11.732361+00:00"
-  },
-  {
-    "id": "li:4487868043",
-    "company": "Optimum",
-    "title": "Intern - Product Management Customer Management App",
-    "location": "Bethpage, NY",
-    "url": "https://www.linkedin.com/jobs/view/intern-product-management-customer-management-app-at-optimum-4487868043",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-11T12:00:00+00:00",
-    "last_seen": "2026-11-11T00:20:41.071236+00:00"
-  },
-  {
-    "id": "wd:sunlife.wd3.myworkdayjobs.com:job/Waterloo-Ontario/Student--Private-Fixed-Income-Operations-Specialist--SLC-Management--Winter-2027-_JR00129539",
-    "company": "Sunlife",
-    "title": "Student, Private Fixed Income Operations Specialist, SLC Management (Winter 2027)",
-    "location": "Waterloo, Ontario",
-    "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Private-Fixed-Income-Operations-Specialist--SLC-Management--Winter-2027-_JR00129539",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-11T02:51:05.623661+00:00",
-    "last_seen": "2026-11-11T02:51:05.623641+00:00"
   }
 ]
