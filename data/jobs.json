@@ -1,5 +1,29 @@
 [
   {
+    "id": "simplify:sharkninja:hr operations & ai intern:needham, ma · nyc · bay harbor islands, fl",
+    "company": "SharkNinja",
+    "title": "HR Operations & AI Intern",
+    "location": "Needham, MA · NYC · Bay Harbor Islands, FL",
+    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-02T00:10:14.797060+00:00",
+    "last_seen": "2026-12-02T00:10:14.796815+00:00"
+  },
+  {
+    "id": "simplify:podium:product intern:lehi, ut",
+    "company": "Podium",
+    "title": "Product Intern",
+    "location": "Lehi, UT",
+    "url": "https://job-boards.greenhouse.io/podium81/jobs/8395930?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-02T00:10:14.796851+00:00",
+    "last_seen": "2026-12-02T00:10:14.796815+00:00"
+  },
+  {
     "id": "wd:chartermfg.wd5.myworkdayjobs.com:job/Charter-Manufacturing-Company-Inc---Mequon-WI/HR---Talent-Operations-Intern--Year-Round-_R08228",
     "company": "Chartermfg",
     "title": "HR & Talent Operations Intern (Year-Round)",
@@ -646,6 +670,30 @@
     "country": "United States",
     "first_seen": "2026-12-01T00:10:17.503774+00:00",
     "last_seen": "2026-12-01T00:10:17.503741+00:00"
+  },
+  {
+    "id": "simplify:veradigm:product management intern:raleigh, nc",
+    "company": "Veradigm",
+    "title": "Product Management Intern",
+    "location": "Raleigh, NC",
+    "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-01T00:10:14.797045+00:00",
+    "last_seen": "2026-12-02T00:10:14.796815+00:00"
+  },
+  {
+    "id": "simplify:adobe:product manager intern - adobe.com - ai acquisition growth:sf · san jose, ca",
+    "company": "Adobe",
+    "title": "Product Manager Intern - Adobe.com - AI Acquisition Growth",
+    "location": "SF · San Jose, CA",
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-01T00:10:14.797021+00:00",
+    "last_seen": "2026-12-02T00:10:14.796815+00:00"
   },
   {
     "id": "wd:zebra.wd501.myworkdayjobs.com:job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Gen-AI--Product-Management_JR103655",
@@ -11950,53 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-10T12:00:00+00:00",
     "last_seen": "2026-11-10T17:01:07.932251+00:00"
-  },
-  {
-    "id": "li:4488392259",
-    "company": "Orano USA",
-    "title": "Assistant Project Manager Intern - Nuclear Materials Transportation Packages",
-    "location": "Federal Way, WA",
-    "url": "https://www.linkedin.com/jobs/view/assistant-project-manager-intern-nuclear-materials-transportation-packages-at-orano-usa-4488392259",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T16:40:37.057527+00:00"
-  },
-  {
-    "id": "li:4489180415",
-    "company": "White Cap",
-    "title": "Field Operations Intern",
-    "location": "Madison Heights, MI",
-    "url": "https://www.linkedin.com/jobs/view/field-operations-intern-at-white-cap-4489180415",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T16:30:48.159026+00:00"
-  },
-  {
-    "id": "li:4481237834",
-    "company": "Bombardier",
-    "title": "Stagiaire, Opérations (Hiver 2027)",
-    "location": "Dorval, Quebec, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/stagiaire-op%C3%A9rations-hiver-2027-at-bombardier-4481237834",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T15:51:05.426133+00:00"
-  },
-  {
-    "id": "li:4488379434",
-    "company": "Hockey Helps the Homeless",
-    "title": "Event Operations Intern (4 months)",
-    "location": "Toronto, Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/event-operations-intern-4-months-at-hockey-helps-the-homeless-4488379434",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T15:51:05.426133+00:00"
   }
 ]
