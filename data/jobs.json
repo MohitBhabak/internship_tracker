@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:deezee.wd108.myworkdayjobs.com:job/Des-Moines/Production-Operations-Intern_REQ00571",
+    "company": "Dee Zee",
+    "title": "Production Operations Intern",
+    "location": "Des Moines",
+    "url": "https://deezee.wd108.myworkdayjobs.com/en-US/DeeZee_Careers/job/Des-Moines/Production-Operations-Intern_REQ00571",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-02T17:41:12.787534+00:00",
+    "last_seen": "2026-12-02T17:41:12.787510+00:00"
+  },
+  {
     "id": "wd:micron.wd1.myworkdayjobs.com:job/Boise-ID---Main-Site/Intern---Sales-Operations-AI_JR118889",
     "company": "Micron",
     "title": "Intern - Sales Operations AI",
@@ -34,6 +46,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-02T15:21:17.024280+00:00",
     "last_seen": "2026-12-02T15:21:17.024253+00:00"
+  },
+  {
+    "id": "li:4496936737",
+    "company": "General Dynamics Mission Systems",
+    "title": "IT Project Management Intern",
+    "location": "Scottsdale, AZ",
+    "url": "https://www.linkedin.com/jobs/view/it-project-management-intern-at-general-dynamics-mission-systems-4496936737",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-02T12:00:00+00:00",
+    "last_seen": "2026-12-02T17:40:44.028875+00:00"
   },
   {
     "id": "li:4497697060",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-10T15:11:23.422393+00:00",
     "last_seen": "2026-11-10T15:11:23.422373+00:00"
-  },
-  {
-    "id": "wd:ngc.wd1.myworkdayjobs.com:job/United-States-Virginia-Radford/XMLNAME-2027-Business-Operations-Intern---Radford-VA_R10259949",
-    "company": "Northrop Grumman",
-    "title": "2027 Business Operations Intern - Radford VA",
-    "location": "United States-Virginia-Radford",
-    "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Radford/XMLNAME-2027-Business-Operations-Intern---Radford-VA_R10259949",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-10T14:41:47.249738+00:00",
-    "last_seen": "2026-11-10T14:41:47.249717+00:00"
-  },
-  {
-    "id": "li:4489677048",
-    "company": "Mansfield Energy Corp",
-    "title": "Intern, Business Operations / Process Improvement - Summer 2027",
-    "location": "Gainesville, GA",
-    "url": "https://www.linkedin.com/jobs/view/intern-business-operations-process-improvement-summer-2027-at-mansfield-energy-corp-4489677048",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-11T18:31:03.812508+00:00"
   }
 ]
