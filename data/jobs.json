@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:micron.wd1.myworkdayjobs.com:job/Boise-ID---Main-Site/Intern---Sales-Operations-AI_JR118889",
+    "company": "Micron",
+    "title": "Intern - Sales Operations AI",
+    "location": "Boise, ID - Main Site",
+    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---Sales-Operations-AI_JR118889",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-02T16:31:38.173110+00:00",
+    "last_seen": "2026-12-02T16:31:38.173086+00:00"
+  },
+  {
     "id": "simplify:racetrac:operation data and analytics intern:atlanta, ga",
     "company": "RaceTrac",
     "title": "Operation Data and Analytics Intern",
@@ -310,6 +322,18 @@
     "country": "United States",
     "first_seen": "2026-12-01T12:10:18.724194+00:00",
     "last_seen": "2026-12-01T12:10:18.724164+00:00"
+  },
+  {
+    "id": "li:4497010260",
+    "company": "Lennox",
+    "title": "Product Management Intern",
+    "location": "Richardson, TX",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-lennox-4497010260",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-01T12:00:00+00:00",
+    "last_seen": "2026-12-02T16:30:53.721509+00:00"
   },
   {
     "id": "li:4496672200",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-10T12:00:00+00:00",
     "last_seen": "2026-11-10T23:31:07.308448+00:00"
-  },
-  {
-    "id": "li:4489654437",
-    "company": "Valmont Industries, Inc.",
-    "title": "Operations Intern",
-    "location": "Omaha, NE",
-    "url": "https://www.linkedin.com/jobs/view/operations-intern-at-valmont-industries-inc-4489654437",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T23:11:02.539664+00:00"
-  },
-  {
-    "id": "li:4489644653",
-    "company": "Valmont Industries, Inc.",
-    "title": "Operations Intern",
-    "location": "Valley, NE",
-    "url": "https://www.linkedin.com/jobs/view/operations-intern-at-valmont-industries-inc-4489644653",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T23:11:02.539664+00:00"
   }
 ]
