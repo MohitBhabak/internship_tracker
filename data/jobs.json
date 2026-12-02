@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:psu.wd1.myworkdayjobs.com:job/Penn-State-University-Park/Part-Time-GTAN-Operations-Intern_REQ_0000084675",
+    "company": "Psu",
+    "title": "Part-Time GTAN Operations Intern",
+    "location": "Penn State University Park",
+    "url": "https://psu.wd1.myworkdayjobs.com/en-US/PSU_Staff/job/Penn-State-University-Park/Part-Time-GTAN-Operations-Intern_REQ_0000084675",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-02T15:21:17.024280+00:00",
+    "last_seen": "2026-12-02T15:21:17.024253+00:00"
+  },
+  {
     "id": "li:4497636823",
     "company": "Shop LC",
     "title": "Gem Craft Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-10T12:00:00+00:00",
     "last_seen": "2026-11-10T23:11:02.539664+00:00"
-  },
-  {
-    "id": "li:4487840566",
-    "company": "Otter Tail Power Company",
-    "title": "Operations Intern",
-    "location": "Big Stone City, SD",
-    "url": "https://www.linkedin.com/jobs/view/operations-intern-at-otter-tail-power-company-4487840566",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-10T12:00:00+00:00",
-    "last_seen": "2026-11-10T22:50:34.270553+00:00"
   }
 ]
