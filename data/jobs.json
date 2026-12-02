@@ -48,6 +48,18 @@
     "last_seen": "2026-12-02T15:21:17.024253+00:00"
   },
   {
+    "id": "li:4495106066",
+    "company": "United Educators",
+    "title": "Product Management Intern",
+    "location": "Bethesda, MD",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-united-educators-4495106066",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-02T12:00:00+00:00",
+    "last_seen": "2026-12-02T18:11:07.097576+00:00"
+  },
+  {
     "id": "li:4497695712",
     "company": "RBC Bearings",
     "title": "Engineering/Product Management Co-Op",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-10T16:10:11.776040+00:00",
     "last_seen": "2026-11-10T16:10:11.776022+00:00"
-  },
-  {
-    "id": "simplify:legrand:product management intern:syracuse, ny",
-    "company": "Legrand",
-    "title": "Product Management Intern",
-    "location": "Syracuse, NY",
-    "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1837?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-10T15:40:12.299240+00:00",
-    "last_seen": "2026-11-10T15:40:12.299211+00:00"
   }
 ]
