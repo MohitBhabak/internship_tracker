@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:dairynet.wd1.myworkdayjobs.com:job/La-Crosse-Wisconsin/Intern--Project-Manager--On-Site---La-Crosse--WI-_JR101135",
+    "company": "Dairynet",
+    "title": "Intern, Project Manager (On-Site - La Crosse, WI)",
+    "location": "La Crosse, Wisconsin",
+    "url": "https://dairynet.wd1.myworkdayjobs.com/en-US/DPCcareers/job/La-Crosse-Wisconsin/Intern--Project-Manager--On-Site---La-Crosse--WI-_JR101135",
+    "source": "Workday",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-02T22:01:26.163333+00:00",
+    "last_seen": "2026-12-02T22:01:26.163309+00:00"
+  },
+  {
     "id": "wd:archgroup.wd1.myworkdayjobs.com:job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134",
     "company": "Archgroup",
     "title": "Digital Product Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-10T20:31:15.365005+00:00",
     "last_seen": "2026-11-10T20:31:15.364985+00:00"
-  },
-  {
-    "id": "wd:psu.wd1.myworkdayjobs.com:job/Penn-State-University-Park/Student-Project-Coordinator-Campus-Recreation--Work-Study-_REQ_0000083636-1",
-    "company": "Psu",
-    "title": "Student Project Coordinator-Campus Recreation (Work Study)",
-    "location": "Penn State University Park",
-    "url": "https://psu.wd1.myworkdayjobs.com/en-US/PSU_Staff/job/Penn-State-University-Park/Student-Project-Coordinator-Campus-Recreation--Work-Study-_REQ_0000083636-1",
-    "source": "Workday",
-    "category": "Project Management",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-10T19:11:21.681947+00:00",
-    "last_seen": "2026-11-10T19:11:21.681928+00:00"
   }
 ]
