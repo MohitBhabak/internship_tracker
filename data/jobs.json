@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:archgroup.wd1.myworkdayjobs.com:job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134",
+    "company": "Archgroup",
+    "title": "Digital Product Management Intern",
+    "location": "Greensboro, NC United States of America",
+    "url": "https://archgroup.wd1.myworkdayjobs.com/en-US/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-02T21:51:40.677101+00:00",
+    "last_seen": "2026-12-02T21:51:40.677071+00:00"
+  },
+  {
     "id": "wd:deezee.wd108.myworkdayjobs.com:job/Des-Moines/Production-Operations-Intern_REQ00571",
     "company": "Dee Zee",
     "title": "Production Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-10T19:11:21.681947+00:00",
     "last_seen": "2026-11-10T19:11:21.681928+00:00"
-  },
-  {
-    "id": "wd:valmont.wd1.myworkdayjobs.com:job/Omaha-NE/Operations-Intern_R29320",
-    "company": "Valmont",
-    "title": "Operations Intern",
-    "location": "2 Locations",
-    "url": "https://valmont.wd1.myworkdayjobs.com/en-US/ValmontCareers/job/Omaha-NE/Operations-Intern_R29320",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-10T18:01:35.721813+00:00",
-    "last_seen": "2026-11-10T18:01:35.721789+00:00"
   }
 ]
