@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4497103009",
+    "company": "Atlantic Health",
+    "title": "Ambulatory Operations Summer Intern",
+    "location": "Rockaway, NJ",
+    "url": "https://www.linkedin.com/jobs/view/ambulatory-operations-summer-intern-at-atlantic-health-4497103009",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-03T12:00:00+00:00",
+    "last_seen": "2026-12-03T00:30:46.002418+00:00"
+  },
+  {
+    "id": "li:4497873587",
+    "company": "Staples",
+    "title": "Supply Chain and Operations Intern, Denver CO - June 2027",
+    "location": "Denver, CO",
+    "url": "https://www.linkedin.com/jobs/view/supply-chain-and-operations-intern-denver-co-june-2027-at-staples-4497873587",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-03T12:00:00+00:00",
+    "last_seen": "2026-12-03T00:30:46.002418+00:00"
+  },
+  {
     "id": "li:4495439558",
     "company": "Arch Mortgage Insurance Company (Arch MI)",
     "title": "Digital Product Management Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-11T12:00:00+00:00",
     "last_seen": "2026-11-11T10:00:42.122500+00:00"
-  },
-  {
-    "id": "li:4489911418",
-    "company": "Sunlife",
-    "title": "Student, Private Fixed Income Operations Specialist, SLC Management (Winter 2027)",
-    "location": "Waterloo, Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/student-private-fixed-income-operations-specialist-slc-management-winter-2027-at-sunlife-4489911418",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-11T12:00:00+00:00",
-    "last_seen": "2026-11-11T07:01:10.763831+00:00"
-  },
-  {
-    "id": "li:4488656087",
-    "company": "Clio",
-    "title": "Project Coordinator, Co-op",
-    "location": "Vancouver, British Columbia, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/project-coordinator-co-op-at-clio-4488656087",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "Canada",
-    "first_seen": "2026-11-11T12:00:00+00:00",
-    "last_seen": "2026-11-11T04:50:30.034603+00:00"
   }
 ]
