@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:leidos.wd5.myworkdayjobs.com:job/Arlington-VA/Project-Management-Intern_R-00198141",
+    "company": "Leidos",
+    "title": "Project Management Intern",
+    "location": "3 Locations",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Project-Management-Intern_R-00198141",
+    "source": "Workday",
+    "category": "Project Management",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-03T19:21:04.001968+00:00",
+    "last_seen": "2026-12-03T19:21:04.001940+00:00"
+  },
+  {
     "id": "wd:gevernova.wd5.myworkdayjobs.com:job/Houston/Americas-Aero-Services-Operations-Intern_R5056838-1",
     "company": "GE Vernova",
     "title": "Americas Aero Services Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-12T00:10:12.267242+00:00",
     "last_seen": "2026-11-13T00:10:12.267218+00:00"
-  },
-  {
-    "id": "simplify:fnbo:banking product intern:omaha, ne",
-    "company": "FNBO",
-    "title": "Banking Product Intern",
-    "location": "Omaha, NE",
-    "url": "https://firstnational.wd12.myworkdayjobs.com/fnbocareers/job/Omaha---FN-Tower/Intern--Banking-Product_R-20261996?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-11T23:40:10.513207+00:00",
-    "last_seen": "2026-11-11T23:40:10.512895+00:00"
   }
 ]
