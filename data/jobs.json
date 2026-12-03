@@ -48,6 +48,30 @@
     "last_seen": "2026-12-03T14:20:57.991122+00:00"
   },
   {
+    "id": "li:4498224671",
+    "company": "Precision Castparts",
+    "title": "Spring 2027 Operations Co-Op",
+    "location": "Wickliffe, OH",
+    "url": "https://www.linkedin.com/jobs/view/spring-2027-operations-co-op-at-precision-castparts-4498224671",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-03T12:00:00+00:00",
+    "last_seen": "2026-12-03T18:50:35.479826+00:00"
+  },
+  {
+    "id": "li:4498238168",
+    "company": "SageSure",
+    "title": "Software Product Management Intern",
+    "location": "Jersey City, NJ",
+    "url": "https://www.linkedin.com/jobs/view/software-product-management-intern-at-sagesure-4498238168",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-03T12:00:00+00:00",
+    "last_seen": "2026-12-03T18:50:35.479826+00:00"
+  },
+  {
     "id": "li:4497324671",
     "company": "Atlantic Health",
     "title": "Project Coordinator- Digital Transformation Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-11T23:40:10.513179+00:00",
     "last_seen": "2026-11-11T23:40:10.512895+00:00"
-  },
-  {
-    "id": "simplify:mcdonald's:global tech infrastructure & operations intern:chicago, il",
-    "company": "McDonald's",
-    "title": "Global Tech Infrastructure & Operations Intern",
-    "location": "Chicago, IL",
-    "url": "https://jobs.mcdonalds.com/job/Chicago-Global-Tech-Infrastructure-&-Operations-Intern-IL-60607/1449562300/?ats=successfactors&utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-11T23:40:10.512969+00:00",
-    "last_seen": "2026-11-11T23:40:10.512895+00:00"
-  },
-  {
-    "id": "wd:jabil.wd5.myworkdayjobs.com:job/St-PetersburgTampa-FL/Legal-Operations-Summer-Intern_J2471828",
-    "company": "Jabil",
-    "title": "Legal Operations Summer Intern",
-    "location": "St. Petersburg/Tampa, FL",
-    "url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/St-PetersburgTampa-FL/Legal-Operations-Summer-Intern_J2471828",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-11T20:01:19.156084+00:00",
-    "last_seen": "2026-11-11T20:01:19.156065+00:00"
   }
 ]
