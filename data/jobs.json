@@ -1,5 +1,29 @@
 [
   {
+    "id": "wd:gevernova.wd5.myworkdayjobs.com:job/Houston/Americas-Aero-Services-Operations-Intern_R5056838-1",
+    "company": "GE Vernova",
+    "title": "Americas Aero Services Operations Intern",
+    "location": "Houston",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/only_confidential_executive_recruiting/job/Houston/Americas-Aero-Services-Operations-Intern_R5056838-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-03T18:41:41.730551+00:00",
+    "last_seen": "2026-12-03T18:41:41.730276+00:00"
+  },
+  {
+    "id": "wd:gevernova.wd5.myworkdayjobs.com:job/Houston/Americas-Aero-Services-Operations-Intern_R5056838-2",
+    "company": "GE Vernova",
+    "title": "Americas Aero Services Operations Intern",
+    "location": "Houston",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Houston/Americas-Aero-Services-Operations-Intern_R5056838-2",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-03T18:41:41.730348+00:00",
+    "last_seen": "2026-12-03T18:41:41.730276+00:00"
+  },
+  {
     "id": "wd:vrtx.wd501.myworkdayjobs.com:job/Boston-MA/Summer-2027-Intern--Strategy---Operations--Corporate-Communications_REQ-31402-1",
     "company": "Vrtx",
     "title": "Summer 2027 Intern, Strategy & Operations, Corporate Communications",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-11T20:01:19.156084+00:00",
     "last_seen": "2026-11-11T20:01:19.156065+00:00"
-  },
-  {
-    "id": "wd:globalhr.wd5.myworkdayjobs.com:job/US-NM-FARMINGTON-426S--10059-Hwy-371-S--SOUTH-BLDG/Operations-Engineering-Intern--Summer-2027-_01878570",
-    "company": "RTX Global HR",
-    "title": "Operations Engineering Intern (Summer 2027)",
-    "location": "US-NM-FARMINGTON-426S ~ 10059 Hwy 371 S ~ SOUTH BLDG",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-NM-FARMINGTON-426S--10059-Hwy-371-S--SOUTH-BLDG/Operations-Engineering-Intern--Summer-2027-_01878570",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-11T17:01:56.435500+00:00",
-    "last_seen": "2026-11-11T17:01:56.435480+00:00"
-  },
-  {
-    "id": "simplify:apex analytix:product management intern:greensboro, nc",
-    "company": "APEX Analytix",
-    "title": "Product Management Intern",
-    "location": "Greensboro, NC",
-    "url": "https://ats.rippling.com/apexanalytix-careers/jobs/116e13fe-7202-45ba-a119-a81af4fcb4b9?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-11T15:40:12.239164+00:00",
-    "last_seen": "2026-11-11T15:40:12.239135+00:00"
   }
 ]
