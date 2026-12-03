@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:vrtx.wd501.myworkdayjobs.com:job/Boston-MA/Summer-2027-Intern--Strategy---Operations--Corporate-Communications_REQ-31402-1",
+    "company": "Vrtx",
+    "title": "Summer 2027 Intern, Strategy & Operations, Corporate Communications",
+    "location": "Boston, MA",
+    "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Strategy---Operations--Corporate-Communications_REQ-31402-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-03T14:50:53.817227+00:00",
+    "last_seen": "2026-12-03T14:50:53.817227+00:00"
+  },
+  {
     "id": "wd:geaerospace.wd5.myworkdayjobs.com:job/Rivalta-di-Torino/Program-Management-Intern_R5042066-1",
     "company": "GE Aerospace",
     "title": "Program Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-11T12:00:00+00:00",
     "last_seen": "2026-11-11T19:40:26.436183+00:00"
-  },
-  {
-    "id": "li:4472786371",
-    "company": "Bird Construction",
-    "title": "Student Project Coordinator - Data Centres",
-    "location": "Regina, Saskatchewan, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/student-project-coordinator-data-centres-at-bird-construction-4472786371",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "Canada",
-    "first_seen": "2026-11-11T12:00:00+00:00",
-    "last_seen": "2026-11-11T18:50:42.493008+00:00"
   }
 ]
