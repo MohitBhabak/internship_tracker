@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:generalmotors.wd5.myworkdayjobs.com:job/Oshawa-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering---Non--Manufacturing-Operations-Oshawa_JR-202625232",
+    "company": "Generalmotors",
+    "title": "2027 Summer Co-op Environmental Engineering – Non- Manufacturing Operations Oshawa",
+    "location": "Oshawa, Ontario, Canada",
+    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Oshawa-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering---Non--Manufacturing-Operations-Oshawa_JR-202625232",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-04T13:41:11.036715+00:00",
+    "last_seen": "2026-12-04T13:41:11.036689+00:00"
+  },
+  {
     "id": "li:4498519747",
     "company": "Intuit",
     "title": "Summer 2027: Technical Program Manager (TPM) Intern",
@@ -11986,17 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-11-12T12:00:00+00:00",
     "last_seen": "2026-11-12T23:20:33.620273+00:00"
-  },
-  {
-    "id": "li:4490517925",
-    "company": "Republic Finance",
-    "title": "Branch Operations Intern",
-    "location": "Slidell, LA",
-    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4490517925",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-12T12:00:00+00:00",
-    "last_seen": "2026-11-12T22:51:11.398340+00:00"
   }
 ]
