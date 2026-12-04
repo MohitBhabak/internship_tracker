@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:wawa.wd1.myworkdayjobs.com:job/WAWA---Wawa-Inc---Corporate-Office/Operations-Engineering-Intern_JR122945",
+    "company": "Wawa",
+    "title": "Operations Engineering Intern",
+    "location": "WAWA - Wawa, Inc. - Corporate Office",
+    "url": "https://wawa.wd1.myworkdayjobs.com/en-US/careers/job/WAWA---Wawa-Inc---Corporate-Office/Operations-Engineering-Intern_JR122945",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-04T14:41:04.307600+00:00",
+    "last_seen": "2026-12-04T14:41:04.307578+00:00"
+  },
+  {
     "id": "wd:generalmotors.wd5.myworkdayjobs.com:job/Oshawa-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering---Non--Manufacturing-Operations-Oshawa_JR-202625232",
     "company": "Generalmotors",
     "title": "2027 Summer Co-op Environmental Engineering – Non- Manufacturing Operations Oshawa",
@@ -11986,17 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-11-12T12:00:00+00:00",
     "last_seen": "2026-11-12T23:31:09.020684+00:00"
-  },
-  {
-    "id": "li:4489500750",
-    "company": "FPS Food Process Solutions Corporation",
-    "title": "Project Coordinator Co-op - Jan 2027 (8 or 12 months)",
-    "location": "Richmond, British Columbia, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/project-coordinator-co-op-jan-2027-8-or-12-months-at-fps-food-process-solutions-corporation-4489500750",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "Canada",
-    "first_seen": "2026-11-12T12:00:00+00:00",
-    "last_seen": "2026-11-12T23:20:33.620273+00:00"
   }
 ]
