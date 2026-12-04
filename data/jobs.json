@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Winter-Student-Opportunities-Technology---Operations---Business-Support--8-12-Months_R-0000184785-3",
+    "company": "Rbc",
+    "title": "2027 Winter Student Opportunities Technology & Operations - Business Support, 8-12 Months",
+    "location": "2 Locations",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Winter-Student-Opportunities-Technology---Operations---Business-Support--8-12-Months_R-0000184785-3",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-04T16:01:33.004142+00:00",
+    "last_seen": "2026-12-04T16:01:33.004119+00:00"
+  },
+  {
     "id": "wd:wawa.wd1.myworkdayjobs.com:job/WAWA---Wawa-Inc---Corporate-Office/Operations-Engineering-Intern_JR122945",
     "company": "Wawa",
     "title": "Operations Engineering Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-12T12:00:00+00:00",
     "last_seen": "2026-11-13T09:20:40.732346+00:00"
-  },
-  {
-    "id": "li:4489286328",
-    "company": "Blue Cross Blue Shield of Michigan",
-    "title": "Summer 2027 Intern-Provider Portal Operations",
-    "location": "Detroit, MI",
-    "url": "https://www.linkedin.com/jobs/view/summer-2027-intern-provider-portal-operations-at-blue-cross-blue-shield-of-michigan-4489286328",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-12T12:00:00+00:00",
-    "last_seen": "2026-11-13T00:30:45.762470+00:00"
   }
 ]
