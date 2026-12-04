@@ -36,6 +36,18 @@
     "last_seen": "2026-12-04T13:41:11.036689+00:00"
   },
   {
+    "id": "li:4497541337",
+    "company": "Ontario Energy Board",
+    "title": "Co-op Student, BOOST (Business Operations Optimization and Systems Transformation",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/co-op-student-boost-business-operations-optimization-and-systems-transformation-at-ontario-energy-board-4497541337",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-04T12:00:00+00:00",
+    "last_seen": "2026-12-04T16:40:51.411639+00:00"
+  },
+  {
     "id": "li:4498519747",
     "company": "Intuit",
     "title": "Summer 2027: Technical Program Manager (TPM) Intern",
@@ -334,6 +346,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-03T14:20:57.991145+00:00",
     "last_seen": "2026-12-03T14:20:57.991122+00:00"
+  },
+  {
+    "id": "li:4498276464",
+    "company": "Lennox",
+    "title": "Product Management Intern",
+    "location": "Columbia, SC",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-lennox-4498276464",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-03T12:00:00+00:00",
+    "last_seen": "2026-12-04T16:40:51.411639+00:00"
   },
   {
     "id": "li:4495733978",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-12T12:00:00+00:00",
     "last_seen": "2026-11-13T10:10:38.471434+00:00"
-  },
-  {
-    "id": "li:4453534106",
-    "company": "TikTok",
-    "title": "Product Manager Intern (Scaled Growth) - 2027 Summer",
-    "location": "San Jose, CA",
-    "url": "https://www.linkedin.com/jobs/view/product-manager-intern-scaled-growth-2027-summer-at-tiktok-4453534106",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-12T12:00:00+00:00",
-    "last_seen": "2026-11-13T09:50:36.327034+00:00"
-  },
-  {
-    "id": "li:4490520493",
-    "company": "Entegris",
-    "title": "Product Management Intern",
-    "location": "Colorado Springs, CO",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-entegris-4490520493",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-12T12:00:00+00:00",
-    "last_seen": "2026-11-13T09:20:40.732346+00:00"
   }
 ]
