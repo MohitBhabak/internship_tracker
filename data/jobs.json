@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4495769805",
+    "company": "Leidos",
+    "title": "Project Management Intern",
+    "location": "Camp Springs, MD",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-leidos-4495769805",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-04T12:00:00+00:00",
+    "last_seen": "2026-12-04T05:30:23.257578+00:00"
+  },
+  {
+    "id": "li:4497399074",
+    "company": "TikTok",
+    "title": "Product Manager Intern (Signal and Identity Product) - 2027 Summer",
+    "location": "San Jose, CA",
+    "url": "https://www.linkedin.com/jobs/view/product-manager-intern-signal-and-identity-product-2027-summer-at-tiktok-4497399074",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-04T12:00:00+00:00",
+    "last_seen": "2026-12-04T05:30:23.257578+00:00"
+  },
+  {
     "id": "li:4497393230",
     "company": "TikTok",
     "title": "POI Content Product Manager Intern (TikTok Local Services) - 2027 Start",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-12T12:00:00+00:00",
     "last_seen": "2026-11-12T10:20:42.382223+00:00"
-  },
-  {
-    "id": "li:4464154819",
-    "company": "ITT Inc.",
-    "title": "Product Management Co-op (Spring/Summer 2027)",
-    "location": "Seneca Falls, NY",
-    "url": "https://www.linkedin.com/jobs/view/product-management-co-op-spring-summer-2027-at-itt-inc-4464154819",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-12T12:00:00+00:00",
-    "last_seen": "2026-11-12T10:00:34.703057+00:00"
-  },
-  {
-    "id": "li:4489077759",
-    "company": "Encore",
-    "title": "IT Project Management Intern - Summer 2027",
-    "location": "Coppell, TX",
-    "url": "https://www.linkedin.com/jobs/view/it-project-management-intern-summer-2027-at-encore-4489077759",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-12T12:00:00+00:00",
-    "last_seen": "2026-11-12T07:10:25.526162+00:00"
   }
 ]
