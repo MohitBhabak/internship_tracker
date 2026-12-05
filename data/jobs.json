@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4496173412",
+    "company": "Vexra Engineering",
+    "title": "Project Management Intern",
+    "location": "Irvine, CA",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-vexra-engineering-4496173412",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-05T12:00:00+00:00",
+    "last_seen": "2026-12-05T18:42:07.072954+00:00"
+  },
+  {
     "id": "li:4444652434",
     "company": "TikTok",
     "title": "TTS US Partner Strategy Project Intern (TikTok Shop - US Operation) - 2026 Start",
@@ -214,6 +226,18 @@
     "country": "Canada",
     "first_seen": "2026-12-04T13:41:11.036715+00:00",
     "last_seen": "2026-12-04T13:41:11.036689+00:00"
+  },
+  {
+    "id": "li:4497589219",
+    "company": "Trane Technologies",
+    "title": "2027 Construction Project Management Intern",
+    "location": "Pine Brook, NJ",
+    "url": "https://www.linkedin.com/jobs/view/2027-construction-project-management-intern-at-trane-technologies-4497589219",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-04T12:00:00+00:00",
+    "last_seen": "2026-12-05T18:42:07.072954+00:00"
   },
   {
     "id": "li:4497586414",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-13T12:00:00+00:00",
     "last_seen": "2026-11-13T11:20:23.570946+00:00"
-  },
-  {
-    "id": "li:4490595525",
-    "company": "CRST The Transportation Solution, Inc.",
-    "title": "Operations Intern: Capacity Solutions Brokerage",
-    "location": "Cedar Rapids, IA",
-    "url": "https://www.linkedin.com/jobs/view/operations-intern-capacity-solutions-brokerage-at-crst-the-transportation-solution-inc-4490595525",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-13T12:00:00+00:00",
-    "last_seen": "2026-11-13T11:10:35.213275+00:00"
-  },
-  {
-    "id": "li:4454256395",
-    "company": "TikTok",
-    "title": "Category Management Project Intern (TikTok Shop - US Operation) - 2026 Start",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/category-management-project-intern-tiktok-shop-us-operation-2026-start-at-tiktok-4454256395",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-13T12:00:00+00:00",
-    "last_seen": "2026-11-13T10:40:21.506900+00:00"
   }
 ]
