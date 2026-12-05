@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:bpinternational.wd3.myworkdayjobs.com:job/Oman---Muscat/Intern---Upstream---Operations-Engineer---Oman_RQ118786",
+    "company": "BP",
+    "title": "Intern - Upstream - Operations Engineer - Oman",
+    "location": "Oman - Muscat",
+    "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Operations-Engineer---Oman_RQ118786",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-05T21:01:01.076503+00:00",
+    "last_seen": "2026-12-05T21:01:01.076478+00:00"
+  },
+  {
     "id": "li:4498836630",
     "company": "Federal Express Corporation",
     "title": "Operation Intern - Summer 2027 - Memphis, TN",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-13T12:00:00+00:00",
     "last_seen": "2026-11-13T12:30:34.883651+00:00"
-  },
-  {
-    "id": "li:4481383978",
-    "company": "Americold Logistics, LLC.",
-    "title": "Warehouse Operations Intern- Westgate",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/warehouse-operations-intern-westgate-at-americold-logistics-llc-4481383978",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-13T12:00:00+00:00",
-    "last_seen": "2026-11-13T12:20:19.979797+00:00"
   }
 ]
