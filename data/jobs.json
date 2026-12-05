@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4496146776",
+    "company": "Bosch USA",
+    "title": "Manufacturing Engineering/Operations Co-op - Spring 2027",
+    "location": "Pineville, NC",
+    "url": "https://www.linkedin.com/jobs/view/manufacturing-engineering-operations-co-op-spring-2027-at-bosch-usa-4496146776",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-05T12:00:00+00:00",
+    "last_seen": "2026-12-05T00:20:32.469386+00:00"
+  },
+  {
+    "id": "li:4498844189",
+    "company": "Wurth Canada",
+    "title": "Sales Operations Intern, Guelph, ON",
+    "location": "Guelph, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/sales-operations-intern-guelph-on-at-wurth-canada-4498844189",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-05T12:00:00+00:00",
+    "last_seen": "2026-12-05T00:20:32.469386+00:00"
+  },
+  {
     "id": "simplify:tiktok:product operations project intern - search model data 🎓:san jose, ca",
     "company": "TikTok",
     "title": "Product Operations Project Intern - Search Model Data 🎓",
@@ -94,6 +118,18 @@
     "country": "Canada",
     "first_seen": "2026-12-04T13:41:11.036715+00:00",
     "last_seen": "2026-12-04T13:41:11.036689+00:00"
+  },
+  {
+    "id": "li:4498835342",
+    "company": "Neptune Medical",
+    "title": "Robotics Project Management Co-op",
+    "location": "Burlingame, CA",
+    "url": "https://www.linkedin.com/jobs/view/robotics-project-management-co-op-at-neptune-medical-4498835342",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-04T12:00:00+00:00",
+    "last_seen": "2026-12-05T00:20:32.469386+00:00"
   },
   {
     "id": "li:4498832110",
@@ -11962,41 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-12T20:10:59.236456+00:00",
     "last_seen": "2026-11-12T20:10:59.236441+00:00"
-  },
-  {
-    "id": "wd:roche.wd3.myworkdayjobs.com:job/San-Jose-Costa-Rica/Trilingual-University--Campus-Program-Intern--Spanish--English---Portuguese-_202611-129122",
-    "company": "Roche",
-    "title": "Trilingual University/ Campus Program Intern (Spanish, English & Portuguese)",
-    "location": "San Jose, Costa Rica",
-    "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/San-Jose-Costa-Rica/Trilingual-University--Campus-Program-Intern--Spanish--English---Portuguese-_202611-129122",
-    "source": "Workday",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-12T19:31:49.844439+00:00",
-    "last_seen": "2026-11-12T19:31:49.844416+00:00"
-  },
-  {
-    "id": "wd:vrtx.wd501.myworkdayjobs.com:job/Boston-MA/Spring-2027-Co-op--Global-Regulatory-Affairs---Strategy-and-Operations_REQ-31005-1",
-    "company": "Vrtx",
-    "title": "Spring 2027 Co-op, Global Regulatory Affairs – Strategy and Operations",
-    "location": "Boston, MA",
-    "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Spring-2027-Co-op--Global-Regulatory-Affairs---Strategy-and-Operations_REQ-31005-1",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-12T19:02:41.162966+00:00",
-    "last_seen": "2026-11-12T19:02:41.162966+00:00"
-  },
-  {
-    "id": "wd:entegris.wd1.myworkdayjobs.com:job/Rockrimmon-Colorado-Springs-CO/Product-Management-Intern_REQ-15838",
-    "company": "Entegris",
-    "title": "Product Management Intern",
-    "location": "Rockrimmon, Colorado Springs, CO",
-    "url": "https://entegris.wd1.myworkdayjobs.com/en-US/entegriscareers/job/Rockrimmon-Colorado-Springs-CO/Product-Management-Intern_REQ-15838",
-    "source": "Workday",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-12T18:01:39.864723+00:00",
-    "last_seen": "2026-11-12T18:01:39.864699+00:00"
   }
 ]
