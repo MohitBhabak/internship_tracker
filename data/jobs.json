@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4496400787",
+    "company": "PathQuest",
+    "title": "Supply Chain & Operations Intern",
+    "location": "Sidney, OH",
+    "url": "https://www.linkedin.com/jobs/view/supply-chain-operations-intern-at-pathquest-4496400787",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-06T12:00:00+00:00",
+    "last_seen": "2026-12-06T14:10:25.183726+00:00"
+  },
+  {
     "id": "li:4496414131",
     "company": "Oakline Talent Solutions",
     "title": "Product Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-13T12:00:00+00:00",
     "last_seen": "2026-11-13T19:01:13.253001+00:00"
-  },
-  {
-    "id": "li:4490095544",
-    "company": "Hewlett Packard Enterprise",
-    "title": "Process & Operations Transformation Intern",
-    "location": "Berkeley Heights, NJ",
-    "url": "https://www.linkedin.com/jobs/view/process-operations-transformation-intern-at-hewlett-packard-enterprise-4490095544",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-13T12:00:00+00:00",
-    "last_seen": "2026-11-13T17:50:44.471399+00:00"
   }
 ]
