@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:caci.wd1.myworkdayjobs.com:job/Reston-VA-US/Finance-Operations--Automation-and-AI-Intern---Summer-2027_335566-1",
+    "company": "CACI",
+    "title": "Finance Operations, Automation and AI Intern - Summer 2027",
+    "location": "Reston, VA, US",
+    "url": "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Reston-VA-US/Finance-Operations--Automation-and-AI-Intern---Summer-2027_335566-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-07T16:11:16.540333+00:00",
+    "last_seen": "2026-12-07T16:11:16.540303+00:00"
+  },
+  {
     "id": "wd:roche.wd3.myworkdayjobs.com:job/Rotkreuz/Internship--International-Product-Manager-Intern-in-Neurology--12-months-in-Rotkreuz-_202611-130294",
     "company": "Roche",
     "title": "Internship: International Product Manager Intern in Neurology (12 months in Rotkreuz)",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-13T12:00:00+00:00",
     "last_seen": "2026-11-14T00:20:35.112420+00:00"
-  },
-  {
-    "id": "li:4489841303",
-    "company": "Manulife",
-    "title": "Summer Intern 2027 - Global WAM Marketing Strategy Operations",
-    "location": "Toronto, Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/summer-intern-2027-global-wam-marketing-strategy-operations-at-manulife-4489841303",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-13T12:00:00+00:00",
-    "last_seen": "2026-11-13T23:50:20.218066+00:00"
   }
 ]
