@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:roche.wd3.myworkdayjobs.com:job/Rotkreuz/Internship--International-Product-Manager-Intern-in-Neurology--12-months-in-Rotkreuz-_202611-130294",
+    "company": "Roche",
+    "title": "Internship: International Product Manager Intern in Neurology (12 months in Rotkreuz)",
+    "location": "Rotkreuz",
+    "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Rotkreuz/Internship--International-Product-Manager-Intern-in-Neurology--12-months-in-Rotkreuz-_202611-130294",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-07T15:21:00.074428+00:00",
+    "last_seen": "2026-12-07T15:21:00.074405+00:00"
+  },
+  {
     "id": "wd:nelnet.wd1.myworkdayjobs.com:job/Remote/Implementation-Project-Manager---Financial-Aid-Solutions--Student-Systems_R23443",
     "company": "Nelnet",
     "title": "Implementation Project Manager – Financial Aid Solutions/ Student Systems",
@@ -11984,18 +11996,6 @@
     "source": "LinkedIn",
     "category": "Operations",
     "country": "Canada",
-    "first_seen": "2026-11-13T12:00:00+00:00",
-    "last_seen": "2026-11-13T23:50:20.218066+00:00"
-  },
-  {
-    "id": "li:4489834318",
-    "company": "Spira AI",
-    "title": "AI Agent Product Manager (intern)",
-    "location": "Sunnyvale, CA",
-    "url": "https://www.linkedin.com/jobs/view/ai-agent-product-manager-intern-at-spira-ai-4489834318",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
     "first_seen": "2026-11-13T12:00:00+00:00",
     "last_seen": "2026-11-13T23:50:20.218066+00:00"
   }
