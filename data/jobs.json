@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4498463968",
+    "company": "OPENLANE",
+    "title": "Operations Intern",
+    "location": "Carmel, IN",
+    "url": "https://www.linkedin.com/jobs/view/operations-intern-at-openlane-4498463968",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-07T12:00:00+00:00",
+    "last_seen": "2026-12-07T15:00:53.007097+00:00"
+  },
+  {
     "id": "li:4496468408",
     "company": "Calder Row",
     "title": "Project Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-13T12:00:00+00:00",
     "last_seen": "2026-11-13T23:40:19.959788+00:00"
-  },
-  {
-    "id": "li:4489836296",
-    "company": "Trane Technologies",
-    "title": "Product Management Engineering Co-op",
-    "location": "Pueblo, CO",
-    "url": "https://www.linkedin.com/jobs/view/product-management-engineering-co-op-at-trane-technologies-4489836296",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-13T12:00:00+00:00",
-    "last_seen": "2026-11-13T23:21:02.053963+00:00"
   }
 ]
