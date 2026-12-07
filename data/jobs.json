@@ -72,6 +72,42 @@
     "last_seen": "2026-12-07T15:11:06.747247+00:00"
   },
   {
+    "id": "li:4490696552",
+    "company": "ARCO a Family of Construction Companies",
+    "title": "Construction Project Manager Intern or Co-Op (2027)",
+    "location": "Richmond, VA",
+    "url": "https://www.linkedin.com/jobs/view/construction-project-manager-intern-or-co-op-2027-at-arco-a-family-of-construction-companies-4490696552",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-07T12:00:00+00:00",
+    "last_seen": "2026-12-07T18:50:50.123610+00:00"
+  },
+  {
+    "id": "li:4499403648",
+    "company": "DeBra-Kuempel",
+    "title": "Project Manager Co-op - Summer 2027, Columbus",
+    "location": "Columbus, OH",
+    "url": "https://www.linkedin.com/jobs/view/project-manager-co-op-summer-2027-columbus-at-debra-kuempel-4499403648",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-07T12:00:00+00:00",
+    "last_seen": "2026-12-07T18:50:50.123610+00:00"
+  },
+  {
+    "id": "li:4499411372",
+    "company": "DeBra-Kuempel",
+    "title": "Project Manager Co-op - Summer 2027, Dayton",
+    "location": "Dayton, OH",
+    "url": "https://www.linkedin.com/jobs/view/project-manager-co-op-summer-2027-dayton-at-debra-kuempel-4499411372",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-07T12:00:00+00:00",
+    "last_seen": "2026-12-07T18:50:50.123610+00:00"
+  },
+  {
     "id": "li:4499271576",
     "company": "Copart",
     "title": "Technology Product Analyst Intern",
@@ -11962,41 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-14T12:00:00+00:00",
     "last_seen": "2026-11-14T00:20:35.112420+00:00"
-  },
-  {
-    "id": "simplify:w.w. grainger:gcan field operations analyst intern:thornhill, vaughan, on, canada",
-    "company": "W.W. Grainger",
-    "title": "GCAN Field Operations Analyst Intern",
-    "location": "Thornhill, Vaughan, ON, Canada",
-    "url": "https://jobs.grainger.com/Canada/job/THORNHILL-GCAN-Field-Operations-Analyst-Intern-ON-L3T-7W8/1450732300/?ats=successfactors&utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-14T00:10:10.312335+00:00",
-    "last_seen": "2026-11-14T00:10:10.312138+00:00"
-  },
-  {
-    "id": "simplify:pennsylvania state university:energy savings program intern:university park, state college, pa",
-    "company": "Pennsylvania State University",
-    "title": "Energy Savings Program Intern",
-    "location": "University Park, State College, PA",
-    "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Energy-Savings-Program-Intern_REQ_0000084318-1?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-13T23:40:10.716487+00:00",
-    "last_seen": "2026-11-13T23:40:10.716307+00:00"
-  },
-  {
-    "id": "simplify:addepar:product analyst intern:nyc",
-    "company": "Addepar",
-    "title": "Product Analyst Intern",
-    "location": "NYC",
-    "url": "https://job-boards.greenhouse.io/addepar1/jobs/8910306002?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-13T23:40:10.716478+00:00",
-    "last_seen": "2026-11-13T23:40:10.716307+00:00"
   }
 ]
