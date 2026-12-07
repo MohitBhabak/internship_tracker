@@ -1,5 +1,29 @@
 [
   {
+    "id": "wd:gevernova.wd5.myworkdayjobs.com:job/Queretaro-VERNOVA-QUE-MX-3/ITR-Services-Operations---Intern_R5060267-2",
+    "company": "GE Vernova",
+    "title": "ITR Services Operations - Intern",
+    "location": "2 Locations",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/only_confidential_executive_recruiting/job/Queretaro-VERNOVA-QUE-MX-3/ITR-Services-Operations---Intern_R5060267-2",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-07T18:01:30.571988+00:00",
+    "last_seen": "2026-12-07T18:01:30.571712+00:00"
+  },
+  {
+    "id": "wd:gevernova.wd5.myworkdayjobs.com:job/Queretaro-VERNOVA-QUE-MX-3/ITR-Services-Operations---Intern_R5060267-3",
+    "company": "GE Vernova",
+    "title": "ITR Services Operations - Intern",
+    "location": "2 Locations",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Queretaro-VERNOVA-QUE-MX-3/ITR-Services-Operations---Intern_R5060267-3",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-07T18:01:30.571738+00:00",
+    "last_seen": "2026-12-07T18:01:30.571712+00:00"
+  },
+  {
     "id": "wd:modmed.wd501.myworkdayjobs.com:job/Boca-Raton-FL/Security-Operations-Intern-1_R5359",
     "company": "Modmed",
     "title": "Security Operations Intern-1",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-13T23:40:10.716334+00:00",
     "last_seen": "2026-11-13T23:40:10.716307+00:00"
-  },
-  {
-    "id": "g:addepar1:8910306002",
-    "company": "Addepar",
-    "title": "Summer 2027 Internship - Product Analyst (Navigator)",
-    "location": "New York, NY",
-    "url": "https://job-boards.greenhouse.io/addepar1/jobs/8910306002",
-    "source": "ATS",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-13T23:01:14.998868+00:00",
-    "last_seen": "2026-11-13T23:01:14.998868+00:00"
-  },
-  {
-    "id": "wd:jmfamily.wd1.myworkdayjobs.com:job/Florida---Deerfield-Beach/Fixed-Field-Operations-Intern_JR105129",
-    "company": "Jmfamily",
-    "title": "Fixed Field Operations Intern",
-    "location": "Florida - Deerfield Beach",
-    "url": "https://jmfamily.wd1.myworkdayjobs.com/en-US/jmfamily_external/job/Florida---Deerfield-Beach/Fixed-Field-Operations-Intern_JR105129",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-13T21:41:08.440641+00:00",
-    "last_seen": "2026-11-13T21:41:08.440620+00:00"
   }
 ]
