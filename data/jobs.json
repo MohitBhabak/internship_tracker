@@ -24,6 +24,18 @@
     "last_seen": "2026-12-07T07:10:29.843987+00:00"
   },
   {
+    "id": "wd:mmc.wd1.myworkdayjobs.com:job/Tianjin---International/Senior-Placement-Executive_R_370287-1",
+    "company": "Mmc",
+    "title": "Service and Placement Operations Specialist / Manager",
+    "location": "Tianjin - International",
+    "url": "https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Tianjin---International/Senior-Placement-Executive_R_370287-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-07T09:11:18.487514+00:00",
+    "last_seen": "2026-12-07T09:11:18.487492+00:00"
+  },
+  {
     "id": "simplify:philips:service operations intern:bedford, ma",
     "company": "Philips",
     "title": "Service Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-13T12:00:00+00:00",
     "last_seen": "2026-11-13T20:30:35.892750+00:00"
-  },
-  {
-    "id": "li:4489599776",
-    "company": "GE Vernova",
-    "title": "GE Vernova Top Issues Program Management Internship – 2027",
-    "location": "Schenectady, NY",
-    "url": "https://www.linkedin.com/jobs/view/ge-vernova-top-issues-program-management-internship-%E2%80%93-2027-at-ge-vernova-4489599776",
-    "source": "LinkedIn",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-13T12:00:00+00:00",
-    "last_seen": "2026-11-13T19:01:13.253001+00:00"
   }
 ]
