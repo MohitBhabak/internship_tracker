@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:globalhr.wd5.myworkdayjobs.com:job/US-MA-ANDOVER-AN1--350-Lowell-St--AN1-ESSEX-BLDG/Operations-Engineering-Specialist-Co-Op--Onsite-_01874745",
+    "company": "RTX Global HR",
+    "title": "Operations Engineering Specialist Co-Op (Onsite)",
+    "location": "US-MA-ANDOVER-AN1 ~ 350 Lowell St ~ AN1 ESSEX BLDG",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-ANDOVER-AN1--350-Lowell-St--AN1-ESSEX-BLDG/Operations-Engineering-Specialist-Co-Op--Onsite-_01874745",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-07T19:11:05.872035+00:00",
+    "last_seen": "2026-12-07T19:11:05.872004+00:00"
+  },
+  {
     "id": "wd:gevernova.wd5.myworkdayjobs.com:job/Queretaro-VERNOVA-QUE-MX-3/ITR-Services-Operations---Intern_R5060267-2",
     "company": "GE Vernova",
     "title": "ITR Services Operations - Intern",
@@ -70,6 +82,30 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-07T15:11:06.747275+00:00",
     "last_seen": "2026-12-07T15:11:06.747247+00:00"
+  },
+  {
+    "id": "li:4490901247",
+    "company": "ARCO a Family of Construction Companies",
+    "title": "Construction Project Manager Intern or Co-Op (Summer 2027)",
+    "location": "Houston, TX",
+    "url": "https://www.linkedin.com/jobs/view/construction-project-manager-intern-or-co-op-summer-2027-at-arco-a-family-of-construction-companies-4490901247",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-07T12:00:00+00:00",
+    "last_seen": "2026-12-07T19:10:26.841924+00:00"
+  },
+  {
+    "id": "li:4499298807",
+    "company": "Marvin",
+    "title": "Operations Management Intern",
+    "location": "Minnesota, United States",
+    "url": "https://www.linkedin.com/jobs/view/operations-management-intern-at-marvin-4499298807",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-07T12:00:00+00:00",
+    "last_seen": "2026-12-07T19:10:26.841924+00:00"
   },
   {
     "id": "li:4490696552",
@@ -11962,41 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-14T12:00:00+00:00",
     "last_seen": "2026-11-14T04:40:21.679304+00:00"
-  },
-  {
-    "id": "li:4491014979",
-    "company": "FGL Sports Ltd",
-    "title": "Operations Integration Student, Pro Hockey Life (4 Months) - Winter 2027",
-    "location": "Toronto, Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/operations-integration-student-pro-hockey-life-4-months-winter-2027-at-fgl-sports-ltd-4491014979",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-14T12:00:00+00:00",
-    "last_seen": "2026-11-14T00:50:26.426562+00:00"
-  },
-  {
-    "id": "li:4491018881",
-    "company": "L3Harris Technologies",
-    "title": "Product Management Intern (Lynchburg, VA))",
-    "location": "Lynchburg, VA",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-lynchburg-va-at-l3harris-technologies-4491018881",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-14T12:00:00+00:00",
-    "last_seen": "2026-11-14T00:50:26.426562+00:00"
-  },
-  {
-    "id": "li:4488986810",
-    "company": "Molex",
-    "title": "Molex Product Management Internship 2027 - Aerospace & Defense Solutions",
-    "location": "Georgetown, TX",
-    "url": "https://www.linkedin.com/jobs/view/molex-product-management-internship-2027-aerospace-defense-solutions-at-molex-4488986810",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-14T12:00:00+00:00",
-    "last_seen": "2026-11-14T00:20:35.112420+00:00"
   }
 ]
