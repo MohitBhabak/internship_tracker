@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:micron.wd1.myworkdayjobs.com:job/San-Jose-CA/Intern---CMBU-Product-Management_JR115941",
+    "company": "Micron",
+    "title": "Intern – CMBU Product Management",
+    "location": "San Jose, CA",
+    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/San-Jose-CA/Intern---CMBU-Product-Management_JR115941",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-07T20:01:30.730326+00:00",
+    "last_seen": "2026-12-07T20:01:30.730303+00:00"
+  },
+  {
     "id": "wd:globalhr.wd5.myworkdayjobs.com:job/US-MA-ANDOVER-AN1--350-Lowell-St--AN1-ESSEX-BLDG/Operations-Engineering-Specialist-Co-Op--Onsite-_01874745",
     "company": "RTX Global HR",
     "title": "Operations Engineering Specialist Co-Op (Onsite)",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-14T12:00:00+00:00",
     "last_seen": "2026-11-14T08:00:25.097658+00:00"
-  },
-  {
-    "id": "li:4491049069",
-    "company": "AOA",
-    "title": "Project Management Intern- TN",
-    "location": "Nashville, TN",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-tn-at-aoa-4491049069",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-14T12:00:00+00:00",
-    "last_seen": "2026-11-14T04:40:21.679304+00:00"
   }
 ]
