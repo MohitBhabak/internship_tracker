@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:modmed.wd501.myworkdayjobs.com:job/Boca-Raton-FL/Security-Operations-Intern-1_R5359",
+    "company": "Modmed",
+    "title": "Security Operations Intern-1",
+    "location": "Boca Raton, FL",
+    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Security-Operations-Intern-1_R5359",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-07T16:41:09.417577+00:00",
+    "last_seen": "2026-12-07T16:41:09.417541+00:00"
+  },
+  {
     "id": "wd:caci.wd1.myworkdayjobs.com:job/Reston-VA-US/Finance-Operations--Automation-and-AI-Intern---Summer-2027_335566-1",
     "company": "CACI",
     "title": "Finance Operations, Automation and AI Intern - Summer 2027",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-13T12:00:00+00:00",
     "last_seen": "2026-11-14T10:30:21.281641+00:00"
-  },
-  {
-    "id": "li:4490794730",
-    "company": "Republic Finance",
-    "title": "Branch Operations Intern",
-    "location": "Attalla, AL",
-    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4490794730",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-13T12:00:00+00:00",
-    "last_seen": "2026-11-14T10:00:30.822090+00:00"
   }
 ]
