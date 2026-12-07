@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4499233279",
+    "company": "MyDigitalWork",
+    "title": "Operations Intern",
+    "location": "Salt Lake City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/operations-intern-at-mydigitalwork-4499233279",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-07T12:00:00+00:00",
+    "last_seen": "2026-12-07T09:50:21.458003+00:00"
+  },
+  {
     "id": "li:4499226532",
     "company": "MyDigitalWork",
     "title": "Strategic Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-13T12:00:00+00:00",
     "last_seen": "2026-11-13T23:01:18.112819+00:00"
-  },
-  {
-    "id": "li:4490784359",
-    "company": "Marketeq Talent",
-    "title": "Associate Technical Product Manager - Internship",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/associate-technical-product-manager-internship-at-marketeq-talent-4490784359",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-13T12:00:00+00:00",
-    "last_seen": "2026-11-13T20:30:35.892750+00:00"
   }
 ]
