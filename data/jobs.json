@@ -1,5 +1,17 @@
 [
   {
+    "id": "simplify:rave aerospace:product management intern:brea, ca",
+    "company": "RAVE Aerospace",
+    "title": "Product Management Intern",
+    "location": "Brea, CA",
+    "url": "https://apply.workable.com/raveaerospace/j/3DB5554B06/apply?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-08T22:10:16.359863+00:00",
+    "last_seen": "2026-12-08T22:10:16.359836+00:00"
+  },
+  {
     "id": "wd:aero.wd5.myworkdayjobs.com:job/El-Segundo-CA/XMLNAME-2027-Business-Operations-Intern_R017423",
     "company": "Aero",
     "title": "2027 Business Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-16T12:00:00+00:00",
     "last_seen": "2026-11-16T01:10:32.483637+00:00"
-  },
-  {
-    "id": "simplify:fanatics:product intern:nyc",
-    "company": "Fanatics",
-    "title": "Product Intern",
-    "location": "NYC",
-    "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507676009?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-15T16:10:15.144277+00:00",
-    "last_seen": "2026-11-15T16:10:15.144060+00:00"
   }
 ]
