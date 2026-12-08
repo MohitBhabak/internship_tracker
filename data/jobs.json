@@ -1,5 +1,29 @@
 [
   {
+    "id": "wd:baird.wd1.myworkdayjobs.com:job/WI-Milwaukee/Internship---Operations-Risk---Regulatory--Year-Round-_R20261387-2",
+    "company": "Baird",
+    "title": "Internship - Operations Risk & Regulatory (Year-Round)",
+    "location": "WI-Milwaukee",
+    "url": "https://baird.wd1.myworkdayjobs.com/en-US/careers/job/WI-Milwaukee/Internship---Operations-Risk---Regulatory--Year-Round-_R20261387-2",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-08T23:40:49.068595+00:00",
+    "last_seen": "2026-12-08T23:40:49.068570+00:00"
+  },
+  {
+    "id": "simplify:asml:proto operations engineer intern:wilton, ct",
+    "company": "ASML",
+    "title": "Proto Operations Engineer Intern",
+    "location": "Wilton, CT",
+    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-08T23:40:17.134141+00:00",
+    "last_seen": "2026-12-08T23:40:17.134113+00:00"
+  },
+  {
     "id": "simplify:rave aerospace:product management intern:brea, ca",
     "company": "RAVE Aerospace",
     "title": "Product Management Intern",
@@ -46,6 +70,30 @@
     "country": "United States",
     "first_seen": "2026-12-08T16:50:48.451687+00:00",
     "last_seen": "2026-12-08T16:50:48.451664+00:00"
+  },
+  {
+    "id": "li:4498653590",
+    "company": "Flickmatch",
+    "title": "Sports Operations & Partnerships Intern",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/sports-operations-partnerships-intern-at-flickmatch-4498653590",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-08T12:00:00+00:00",
+    "last_seen": "2026-12-08T23:40:24.029911+00:00"
+  },
+  {
+    "id": "li:4497499456",
+    "company": "Panasonic North America",
+    "title": "Product Management Intern- Device Solutions",
+    "location": "Newark, NJ",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-device-solutions-at-panasonic-north-america-4497499456",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-08T12:00:00+00:00",
+    "last_seen": "2026-12-08T23:40:24.029911+00:00"
   },
   {
     "id": "li:4497484897",
@@ -11950,53 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-16T12:00:00+00:00",
     "last_seen": "2026-11-16T13:10:16.727824+00:00"
-  },
-  {
-    "id": "li:4490610235",
-    "company": "Hewlett Packard Enterprise",
-    "title": "People Care HR AI Agent - Process Improvement Project Management Intern",
-    "location": "Spring, TX",
-    "url": "https://www.linkedin.com/jobs/view/people-care-hr-ai-agent-process-improvement-project-management-intern-at-hewlett-packard-enterprise-4490610235",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-16T12:00:00+00:00",
-    "last_seen": "2026-11-16T13:10:16.727824+00:00"
-  },
-  {
-    "id": "li:4490611201",
-    "company": "Hewlett Packard Enterprise",
-    "title": "Product Management Intern (Master's/MBA)",
-    "location": "Spring, TX",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-master-s-mba-at-hewlett-packard-enterprise-4490611201",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-16T12:00:00+00:00",
-    "last_seen": "2026-11-16T13:10:16.727824+00:00"
-  },
-  {
-    "id": "li:4490298913",
-    "company": "Hewlett Packard Enterprise",
-    "title": "Product Management Intern (Master's/MBA)",
-    "location": "Roseville, CA",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-master-s-mba-at-hewlett-packard-enterprise-4490298913",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-16T12:00:00+00:00",
-    "last_seen": "2026-11-16T13:10:16.727824+00:00"
-  },
-  {
-    "id": "li:4490609259",
-    "company": "Hewlett Packard Enterprise",
-    "title": "Account Operations Management Intern",
-    "location": "Spring, TX",
-    "url": "https://www.linkedin.com/jobs/view/account-operations-management-intern-at-hewlett-packard-enterprise-4490609259",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-16T12:00:00+00:00",
-    "last_seen": "2026-11-16T13:00:38.962824+00:00"
   }
 ]
