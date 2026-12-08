@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4499491606",
+    "company": "Crete Carrier Corporation",
+    "title": "Operations Intern",
+    "location": "Omaha, NE",
+    "url": "https://www.linkedin.com/jobs/view/operations-intern-at-crete-carrier-corporation-4499491606",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-08T12:00:00+00:00",
+    "last_seen": "2026-12-08T04:20:28.943151+00:00"
+  },
+  {
     "id": "li:4499480312",
     "company": "Colonial Group, Inc.",
     "title": "Operations & Engineering 2027 Summer Internship",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-14T12:00:00+00:00",
     "last_seen": "2026-11-15T15:30:21.400270+00:00"
-  },
-  {
-    "id": "li:4489332985",
-    "company": "Elevare Consulting",
-    "title": "Packaging Operations Intern",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/packaging-operations-intern-at-elevare-consulting-4489332985",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-14T12:00:00+00:00",
-    "last_seen": "2026-11-15T13:50:17.052713+00:00"
   }
 ]
