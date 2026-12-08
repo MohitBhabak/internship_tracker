@@ -6732,6 +6732,18 @@
     "last_seen": "2026-11-24T11:11:01.801726+00:00"
   },
   {
+    "id": "wd:pernodricard.wd3.myworkdayjobs.com:job/Global-Trade-Advocacy-Intern_JR-038513-1",
+    "company": "Pernodricard",
+    "title": "Internship : Assistant digital project manager M/F",
+    "location": "",
+    "url": "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Global-Trade-Advocacy-Intern_JR-038513-1",
+    "source": "Workday",
+    "category": "Project Management",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-11-24T09:40:55.553251+00:00",
+    "last_seen": "2026-12-08T09:40:55.553224+00:00"
+  },
+  {
     "id": "simplify:philips:marketing operations analyst intern:cambridge, ma",
     "company": "Philips",
     "title": "Marketing Operations Analyst Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-15T12:00:00+00:00",
     "last_seen": "2026-11-15T13:00:51.691472+00:00"
-  },
-  {
-    "id": "li:4491248169",
-    "company": "Kimball International",
-    "title": "Customer Service Operations Intern- Jasper, IN",
-    "location": "Jasper, IN",
-    "url": "https://www.linkedin.com/jobs/view/customer-service-operations-intern-jasper-in-at-kimball-international-4491248169",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-15T12:00:00+00:00",
-    "last_seen": "2026-11-15T12:40:22.148599+00:00"
   }
 ]
