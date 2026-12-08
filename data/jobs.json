@@ -1,5 +1,17 @@
 [
   {
+    "id": "simplify:smartsheet:product management intern - ai experiences team:bellevue, wa",
+    "company": "Smartsheet",
+    "title": "Product Management Intern - AI Experiences Team",
+    "location": "Bellevue, WA",
+    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-08T00:10:15.131653+00:00",
+    "last_seen": "2026-12-08T00:10:15.131620+00:00"
+  },
+  {
     "id": "wd:trustage.wd1.myworkdayjobs.com:job/Madison-WI/Operations-Analyst--Private-Placements_R-012348-1",
     "company": "Trustage",
     "title": "Operations Analyst, Private Placements",
@@ -106,6 +118,30 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-07T15:11:06.747275+00:00",
     "last_seen": "2026-12-07T15:11:06.747247+00:00"
+  },
+  {
+    "id": "li:4498429355",
+    "company": "Cronin & Company, LLC",
+    "title": "Digital Project Management Intern",
+    "location": "Glastonbury, CT",
+    "url": "https://www.linkedin.com/jobs/view/digital-project-management-intern-at-cronin-company-llc-4498429355",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-07T12:00:00+00:00",
+    "last_seen": "2026-12-08T00:10:28.091624+00:00"
+  },
+  {
+    "id": "li:4499450799",
+    "company": "Medical Mutual",
+    "title": "Project Management Summer Intern",
+    "location": "Cleveland, OH",
+    "url": "https://www.linkedin.com/jobs/view/project-management-summer-intern-at-medical-mutual-4499450799",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-07T12:00:00+00:00",
+    "last_seen": "2026-12-08T00:10:28.091624+00:00"
   },
   {
     "id": "li:4498659511",
@@ -11962,41 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-14T12:00:00+00:00",
     "last_seen": "2026-11-14T23:21:02.663856+00:00"
-  },
-  {
-    "id": "li:4482359303",
-    "company": "TikTok",
-    "title": "Category Management Project Intern (TikTok Shop - US Operation) - 2026 Start",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/category-management-project-intern-tiktok-shop-us-operation-2026-start-at-tiktok-4482359303",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-14T12:00:00+00:00",
-    "last_seen": "2026-11-14T22:50:31.880677+00:00"
-  },
-  {
-    "id": "li:4489346733",
-    "company": "A.Y. McDonald Mfg. Co.",
-    "title": "Foundry Operations Co-Op",
-    "location": "Dickeyville, WI",
-    "url": "https://www.linkedin.com/jobs/view/foundry-operations-co-op-at-a-y-mcdonald-mfg-co-4489346733",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-14T12:00:00+00:00",
-    "last_seen": "2026-11-14T19:50:22.889966+00:00"
-  },
-  {
-    "id": "li:4489352462",
-    "company": "Aether Field",
-    "title": "Product Management Intern",
-    "location": "Mequon, WI",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-aether-field-4489352462",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-14T12:00:00+00:00",
-    "last_seen": "2026-11-14T19:50:22.889966+00:00"
   }
 ]
