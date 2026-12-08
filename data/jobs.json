@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:aero.wd5.myworkdayjobs.com:job/El-Segundo-CA/XMLNAME-2027-Business-Operations-Intern_R017423",
+    "company": "Aero",
+    "title": "2027 Business Operations Intern",
+    "location": "2 Locations",
+    "url": "https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Business-Operations-Intern_R017423",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-08T17:50:55.166038+00:00",
+    "last_seen": "2026-12-08T17:50:55.166016+00:00"
+  },
+  {
     "id": "wd:leidos.wd5.myworkdayjobs.com:job/Huntsville-AL/Finance-and-Business-Operations-Intern_R-00198612-1",
     "company": "Leidos",
     "title": "Finance and Business Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-15T12:00:00+00:00",
     "last_seen": "2026-11-15T18:00:30.925233+00:00"
-  },
-  {
-    "id": "li:4475310812",
-    "company": "Microsoft",
-    "title": "Stagiaire en opérations critiques Centre de données / Critical Environment Ops INTERN Data Center",
-    "location": "Greater Quebec City Metropolitan Area",
-    "url": "https://ca.linkedin.com/jobs/view/stagiaire-en-op%C3%A9rations-critiques-centre-de-donn%C3%A9es-critical-environment-ops-intern-data-center-at-microsoft-4475310812",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-15T12:00:00+00:00",
-    "last_seen": "2026-11-15T17:40:18.849080+00:00"
   }
 ]
