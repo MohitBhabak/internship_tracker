@@ -1,5 +1,65 @@
 [
   {
+    "id": "li:4496884561",
+    "company": "CSM Corporation",
+    "title": "Lodging Operations Intern | Summer 2027",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/lodging-operations-intern-summer-2027-at-csm-corporation-4496884561",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-08T12:00:00+00:00",
+    "last_seen": "2026-12-08T11:00:41.253761+00:00"
+  },
+  {
+    "id": "li:4496896107",
+    "company": "Indie Campers",
+    "title": "Tourism & Operations Intern",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/tourism-operations-intern-at-indie-campers-4496896107",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-08T12:00:00+00:00",
+    "last_seen": "2026-12-08T11:00:41.253761+00:00"
+  },
+  {
+    "id": "li:4496892126",
+    "company": "Indie Campers",
+    "title": "Tourism & Operations Intern - Las Vegas",
+    "location": "Las Vegas, NV",
+    "url": "https://www.linkedin.com/jobs/view/tourism-operations-intern-las-vegas-at-indie-campers-4496892126",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-08T12:00:00+00:00",
+    "last_seen": "2026-12-08T11:00:41.253761+00:00"
+  },
+  {
+    "id": "li:4497429193",
+    "company": "Republic Finance",
+    "title": "Branch Operations Intern",
+    "location": "Slidell, LA",
+    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4497429193",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-08T12:00:00+00:00",
+    "last_seen": "2026-12-08T11:00:41.253761+00:00"
+  },
+  {
+    "id": "li:4497421446",
+    "company": "Republic Finance",
+    "title": "Branch Operations Intern",
+    "location": "Marrero, LA",
+    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4497421446",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-08T12:00:00+00:00",
+    "last_seen": "2026-12-08T11:00:41.253761+00:00"
+  },
+  {
     "id": "li:4499819855",
     "company": "Dell Technologies",
     "title": "Global Operations Procurement Supply Chain Co-op Intern",
@@ -11938,65 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-11-15T12:00:00+00:00",
     "last_seen": "2026-11-15T15:50:30.174478+00:00"
-  },
-  {
-    "id": "li:4491232839",
-    "company": "Kimball International",
-    "title": "Manufacturing Operations Intern- Jasper, IN",
-    "location": "Jasper, IN",
-    "url": "https://www.linkedin.com/jobs/view/manufacturing-operations-intern-jasper-in-at-kimball-international-4491232839",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-15T12:00:00+00:00",
-    "last_seen": "2026-11-15T15:30:21.400270+00:00"
-  },
-  {
-    "id": "li:4491240600",
-    "company": "PPC Partners Inc.",
-    "title": "Intern - Project Management",
-    "location": "New Berlin, WI",
-    "url": "https://www.linkedin.com/jobs/view/intern-project-management-at-ppc-partners-inc-4491240600",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-15T12:00:00+00:00",
-    "last_seen": "2026-11-15T14:20:27.757301+00:00"
-  },
-  {
-    "id": "li:4465361848",
-    "company": "GE HealthCare",
-    "title": "Operations Management Leadership Program - Internship",
-    "location": "Salt Lake City, UT",
-    "url": "https://www.linkedin.com/jobs/view/operations-management-leadership-program-internship-at-ge-healthcare-4465361848",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-15T12:00:00+00:00",
-    "last_seen": "2026-11-15T13:50:17.052713+00:00"
-  },
-  {
-    "id": "li:4456759716",
-    "company": "Precision Castparts",
-    "title": "Operations Co-op",
-    "location": "Toronto, OH",
-    "url": "https://www.linkedin.com/jobs/view/operations-co-op-at-precision-castparts-4456759716",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-15T12:00:00+00:00",
-    "last_seen": "2026-11-15T13:50:17.052713+00:00"
-  },
-  {
-    "id": "li:4490236186",
-    "company": "Pieper Electric, Inc.",
-    "title": "Intern - Project Management",
-    "location": "New Berlin, WI",
-    "url": "https://www.linkedin.com/jobs/view/intern-project-management-at-pieper-electric-inc-4490236186",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-15T12:00:00+00:00",
-    "last_seen": "2026-11-15T13:00:51.691472+00:00"
   }
 ]
