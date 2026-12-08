@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:leidos.wd5.myworkdayjobs.com:job/Huntsville-AL/Finance-and-Business-Operations-Intern_R-00198612-1",
+    "company": "Leidos",
+    "title": "Finance and Business Operations Intern",
+    "location": "Huntsville, AL",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Finance-and-Business-Operations-Intern_R-00198612-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-08T17:11:11.430981+00:00",
+    "last_seen": "2026-12-08T17:11:11.430961+00:00"
+  },
+  {
     "id": "wd:asml.wd3.myworkdayjobs.com:job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449",
     "company": "Asml",
     "title": "Internship - Proto Operations Engineer",
@@ -11986,17 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-11-15T12:00:00+00:00",
     "last_seen": "2026-11-15T17:40:18.849080+00:00"
-  },
-  {
-    "id": "li:4491257453",
-    "company": "Fanatics",
-    "title": "Summer 2027 Intern - Pre-Press & Business Operations",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/summer-2027-intern-pre-press-business-operations-at-fanatics-4491257453",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-15T12:00:00+00:00",
-    "last_seen": "2026-11-15T17:30:46.715707+00:00"
   }
 ]
