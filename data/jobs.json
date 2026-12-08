@@ -36,6 +36,30 @@
     "last_seen": "2026-12-08T16:50:48.451664+00:00"
   },
   {
+    "id": "li:4500046516",
+    "company": "Fanatics",
+    "title": "Summer 2027 Internship - Product Management Intern",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/summer-2027-internship-product-management-intern-at-fanatics-4500046516",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-08T12:00:00+00:00",
+    "last_seen": "2026-12-08T19:10:45.685511+00:00"
+  },
+  {
+    "id": "li:4500039746",
+    "company": "Fanatics",
+    "title": "Summer 2027 Internship - Product Management Intern, Card Tech",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/summer-2027-internship-product-management-intern-card-tech-at-fanatics-4500039746",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-08T12:00:00+00:00",
+    "last_seen": "2026-12-08T19:10:45.685511+00:00"
+  },
+  {
     "id": "li:4490697395",
     "company": "ARCO a Family of Construction Companies",
     "title": "Construction Project Manager Intern or Co-Op (Summer 2027)",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-15T12:00:00+00:00",
     "last_seen": "2026-11-16T04:31:07.794509+00:00"
-  },
-  {
-    "id": "li:4489709207",
-    "company": "Aether Field",
-    "title": "Blu Product Operations Intern",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/blu-product-operations-intern-at-aether-field-4489709207",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-15T12:00:00+00:00",
-    "last_seen": "2026-11-15T20:30:43.842394+00:00"
-  },
-  {
-    "id": "li:4475055879",
-    "company": "Bombardier",
-    "title": "Stagiaire, Opérations (Hiver 2027)",
-    "location": "Montreal, Quebec, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/stagiaire-op%C3%A9rations-hiver-2027-at-bombardier-4475055879",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-15T12:00:00+00:00",
-    "last_seen": "2026-11-15T19:40:20.356261+00:00"
   }
 ]
