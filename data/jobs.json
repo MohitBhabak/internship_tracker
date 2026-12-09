@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:globalhr.wd5.myworkdayjobs.com:job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Integrated-Surface-Sensors---Product-Management-Intern--Summer-2027-_01893751",
+    "company": "RTX Global HR",
+    "title": "Advanced Integrated Surface Sensors - Product Management Intern (Summer 2027)",
+    "location": "US-MA-TEWKSBURY-TB2 ~ 50 Apple Hill Dr ~ SUDBURY BLDG, Tewksbury Tb2 200 Sudbury",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Integrated-Surface-Sensors---Product-Management-Intern--Summer-2027-_01893751",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-09T21:21:00.158526+00:00",
+    "last_seen": "2026-12-09T21:21:00.158498+00:00"
+  },
+  {
     "id": "wd:astrazeneca.wd3.myworkdayjobs.com:job/US---Wilmington---DE/Contract-Operations-Summer-Intern_R-266226",
     "company": "Astrazeneca",
     "title": "Contract Operations Summer Intern",
@@ -11986,17 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-11-16T13:00:35.476070+00:00",
     "last_seen": "2026-11-16T13:00:35.476070+00:00"
-  },
-  {
-    "id": "li:4491543611",
-    "company": "Menasha Corporation",
-    "title": "Operations Management Intern",
-    "location": "Neenah, WI",
-    "url": "https://www.linkedin.com/jobs/view/operations-management-intern-at-menasha-corporation-4491543611",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-16T12:00:00+00:00",
-    "last_seen": "2026-11-17T00:10:32.105396+00:00"
   }
 ]
