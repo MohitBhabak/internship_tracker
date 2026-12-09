@@ -1,5 +1,17 @@
 [
   {
+    "id": "simplify:fieldpulse:ai product manager intern:dallas, tx",
+    "company": "FieldPulse",
+    "title": "AI Product Manager Intern",
+    "location": "Dallas, TX",
+    "url": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-09T00:40:15.257589+00:00",
+    "last_seen": "2026-12-09T00:40:15.257561+00:00"
+  },
+  {
     "id": "simplify:viking forest products:business analytics intern - trading operations:eden prairie, mn",
     "company": "Viking Forest Products",
     "title": "Business Analytics Intern - Trading Operations",
@@ -82,6 +94,18 @@
     "country": "United States",
     "first_seen": "2026-12-08T16:50:48.451687+00:00",
     "last_seen": "2026-12-08T16:50:48.451664+00:00"
+  },
+  {
+    "id": "li:4490689675",
+    "company": "ARCO a Family of Construction Companies",
+    "title": "Construction Project Manager Intern or Co-Op (Summer 2027)",
+    "location": "Memphis, TN",
+    "url": "https://www.linkedin.com/jobs/view/construction-project-manager-intern-or-co-op-summer-2027-at-arco-a-family-of-construction-companies-4490689675",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-08T12:00:00+00:00",
+    "last_seen": "2026-12-09T00:40:24.972979+00:00"
   },
   {
     "id": "li:4498653590",
@@ -562,6 +586,18 @@
     "country": "United States",
     "first_seen": "2026-12-08T12:00:00+00:00",
     "last_seen": "2026-12-08T00:40:20.842735+00:00"
+  },
+  {
+    "id": "simplify:nvidia:product management mba intern - gaming - content creation and pc ai 🎓:canada · santa clara, ca · united states",
+    "company": "NVIDIA",
+    "title": "Product Management MBA Intern - Gaming - Content Creation And PC AI 🎓",
+    "location": "Canada · Santa Clara, CA · United States",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "Canada",
+    "first_seen": "2026-12-08T00:40:15.257759+00:00",
+    "last_seen": "2026-12-09T00:40:15.257561+00:00"
   },
   {
     "id": "simplify:smartsheet:product management intern - ai experiences team:bellevue, wa",
@@ -11962,41 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-16T12:00:00+00:00",
     "last_seen": "2026-11-16T15:00:52.652286+00:00"
-  },
-  {
-    "id": "li:4466713061",
-    "company": "CHS Inc.",
-    "title": "Agronomy Operations intern",
-    "location": "Colton, SD",
-    "url": "https://www.linkedin.com/jobs/view/agronomy-operations-intern-at-chs-inc-4466713061",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-16T12:00:00+00:00",
-    "last_seen": "2026-11-16T13:50:18.151375+00:00"
-  },
-  {
-    "id": "li:4490296907",
-    "company": "Hewlett Packard Enterprise",
-    "title": "Product Management Intern (Master's/MBA)",
-    "location": "Sunnyvale, CA",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-master-s-mba-at-hewlett-packard-enterprise-4490296907",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-16T12:00:00+00:00",
-    "last_seen": "2026-11-16T13:31:06.300716+00:00"
-  },
-  {
-    "id": "li:4490609281",
-    "company": "Hewlett Packard Enterprise",
-    "title": "Product Management Intern (Master's/MBA)",
-    "location": "San Jose, CA",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-master-s-mba-at-hewlett-packard-enterprise-4490609281",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-16T12:00:00+00:00",
-    "last_seen": "2026-11-16T13:31:06.300716+00:00"
   }
 ]
