@@ -1,5 +1,41 @@
 [
   {
+    "id": "wd:trimble.wd1.myworkdayjobs.com:job/US---OH-Dayton/Operations-Management-Intern_R58595-1",
+    "company": "Trimble",
+    "title": "Operations Management Intern",
+    "location": "US - OH, Dayton",
+    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Operations-Management-Intern_R58595-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-09T23:21:09.533603+00:00",
+    "last_seen": "2026-12-09T23:21:09.533317+00:00"
+  },
+  {
+    "id": "wd:trimble.wd1.myworkdayjobs.com:job/US---OH-Dayton/Operations-Management-Intern_R58593",
+    "company": "Trimble",
+    "title": "Operations Management Intern",
+    "location": "US - OH, Dayton",
+    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Operations-Management-Intern_R58593",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-09T23:21:09.533582+00:00",
+    "last_seen": "2026-12-09T23:21:09.533317+00:00"
+  },
+  {
+    "id": "wd:trimble.wd1.myworkdayjobs.com:job/US---OH-Dayton/Operations-Management-Intern_R58594",
+    "company": "Trimble",
+    "title": "Operations Management Intern",
+    "location": "US - OH, Dayton",
+    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Operations-Management-Intern_R58594",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-09T23:21:09.533348+00:00",
+    "last_seen": "2026-12-09T23:21:09.533317+00:00"
+  },
+  {
     "id": "wd:rbc.wd3.myworkdayjobs.com:job/MISSISSAUGA-Ontario-Canada/Client-Services-Operations-Representative--Summer-Student-4--month-contract-_R-0000194536",
     "company": "Rbc",
     "title": "Client Services Operations Representative (Summer Student 4  month contract)",
@@ -94,6 +130,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-09T15:10:51.051719+00:00",
     "last_seen": "2026-12-09T15:10:51.051696+00:00"
+  },
+  {
+    "id": "li:4498319900",
+    "company": "International",
+    "title": "Program Management Intern",
+    "location": "Lisle, IL",
+    "url": "https://www.linkedin.com/jobs/view/program-management-intern-at-international-4498319900",
+    "source": "LinkedIn",
+    "category": "Other",
+    "country": "United States",
+    "first_seen": "2026-12-09T12:00:00+00:00",
+    "last_seen": "2026-12-09T23:20:33.096906+00:00"
   },
   {
     "id": "li:4500462715",
@@ -11950,53 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-16T20:20:59.229911+00:00",
     "last_seen": "2026-11-16T20:20:59.229888+00:00"
-  },
-  {
-    "id": "wd:tmobile.wd1.myworkdayjobs.com:job/Overland-Park-Kansas/Summer-2027-Assoc-Program-Manager-Internship_REQ381566",
-    "company": "Tmobile",
-    "title": "Summer 2027 Assoc Program Manager Internship",
-    "location": "Overland Park, Kansas",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Overland-Park-Kansas/Summer-2027-Assoc-Program-Manager-Internship_REQ381566",
-    "source": "Workday",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-16T16:21:41.137984+00:00",
-    "last_seen": "2026-11-16T16:21:41.137962+00:00"
-  },
-  {
-    "id": "simplify:addepar:technical product management intern - adx:nyc",
-    "company": "Addepar",
-    "title": "Technical Product Management Intern - ADX",
-    "location": "NYC",
-    "url": "https://job-boards.greenhouse.io/addepar1/jobs/8910324002?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-16T16:10:24.982490+00:00",
-    "last_seen": "2026-11-16T16:10:24.982457+00:00"
-  },
-  {
-    "id": "wd:gevernova.wd5.myworkdayjobs.com:job/Clearwater/GE-Vernova-Internship---2027-Project-Management-Office_R5059079-2",
-    "company": "GE Vernova",
-    "title": "GE Vernova Internship – 2027 Project Management Office",
-    "location": "Clearwater",
-    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Clearwater/GE-Vernova-Internship---2027-Project-Management-Office_R5059079-2",
-    "source": "Workday",
-    "category": "Project Management",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-16T15:21:03.567738+00:00",
-    "last_seen": "2026-11-16T15:21:03.567548+00:00"
-  },
-  {
-    "id": "wd:gevernova.wd5.myworkdayjobs.com:job/Clearwater/GE-Vernova-Internship---2027-Project-Management-Office_R5059079-1",
-    "company": "GE Vernova",
-    "title": "GE Vernova Internship – 2027 Project Management Office",
-    "location": "Clearwater",
-    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/only_confidential_executive_recruiting/job/Clearwater/GE-Vernova-Internship---2027-Project-Management-Office_R5059079-1",
-    "source": "Workday",
-    "category": "Project Management",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-16T15:21:03.567571+00:00",
-    "last_seen": "2026-11-16T15:21:03.567548+00:00"
   }
 ]
