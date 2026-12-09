@@ -1,5 +1,29 @@
 [
   {
+    "id": "wd:marvell.wd1.myworkdayjobs.com:job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582-1",
+    "company": "Marvell",
+    "title": "Legal Operations Intern, BS/BA - Summer 2027",
+    "location": "Santa Clara, CA",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-09T19:11:26.866725+00:00",
+    "last_seen": "2026-12-09T19:11:26.866534+00:00"
+  },
+  {
+    "id": "wd:marvell.wd1.myworkdayjobs.com:job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582",
+    "company": "Marvell",
+    "title": "Legal Operations Intern, BS/BA - Summer 2027",
+    "location": "Santa Clara, CA",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-09T19:11:26.866561+00:00",
+    "last_seen": "2026-12-09T19:11:26.866534+00:00"
+  },
+  {
     "id": "wd:kla.wd1.myworkdayjobs.com:job/Ann-Arbor-MI/Operations-Research---Simulation-Intern_2643502-1",
     "company": "Kla",
     "title": "Operations Research & Simulation Intern",
@@ -34,6 +58,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-09T15:10:51.051719+00:00",
     "last_seen": "2026-12-09T15:10:51.051696+00:00"
+  },
+  {
+    "id": "li:4499063504",
+    "company": "Balance2thrive®",
+    "title": "Operations and Supervisory Intern",
+    "location": "Ventura, CA",
+    "url": "https://www.linkedin.com/jobs/view/operations-and-supervisory-intern-at-balance2thrive%C2%AE-4499063504",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-09T12:00:00+00:00",
+    "last_seen": "2026-12-09T19:10:53.032134+00:00"
   },
   {
     "id": "li:4499606043",
@@ -11962,41 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-16T12:00:00+00:00",
     "last_seen": "2026-11-17T00:10:32.105396+00:00"
-  },
-  {
-    "id": "li:4491539655",
-    "company": "Ahold Delhaize USA",
-    "title": "Fall Data Product Management Co-op",
-    "location": "Salisbury, NC",
-    "url": "https://www.linkedin.com/jobs/view/fall-data-product-management-co-op-at-ahold-delhaize-usa-4491539655",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-16T12:00:00+00:00",
-    "last_seen": "2026-11-17T00:00:36.750212+00:00"
-  },
-  {
-    "id": "li:4491536666",
-    "company": "Ahold Delhaize USA",
-    "title": "Fall Product Management Co-op",
-    "location": "Quincy, MA",
-    "url": "https://www.linkedin.com/jobs/view/fall-product-management-co-op-at-ahold-delhaize-usa-4491536666",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-16T12:00:00+00:00",
-    "last_seen": "2026-11-17T00:00:36.750212+00:00"
-  },
-  {
-    "id": "li:4491529786",
-    "company": "Movement Mortgage",
-    "title": "Marketing Project Management Intern",
-    "location": "Mecklenburg County, NC",
-    "url": "https://www.linkedin.com/jobs/view/marketing-project-management-intern-at-movement-mortgage-4491529786",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-16T12:00:00+00:00",
-    "last_seen": "2026-11-16T23:21:05.510228+00:00"
   }
 ]
