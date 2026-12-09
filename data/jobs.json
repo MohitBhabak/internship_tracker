@@ -1,5 +1,17 @@
 [
   {
+    "id": "simplify:sallie mae:college intern - product management - student lending:newark, de",
+    "company": "Sallie Mae",
+    "title": "College Intern - Product Management - Student Lending",
+    "location": "Newark, DE",
+    "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-09T15:32:30.151974+00:00",
+    "last_seen": "2026-12-09T15:32:30.151944+00:00"
+  },
+  {
     "id": "wd:msd.wd5.myworkdayjobs.com:job/CHE---Lucerne---Schachen-Werthenstein/Internship-in-Process---Support-Operations--12-months-_R392847-2",
     "company": "Msd",
     "title": "Internship in Process & Support Operations (12 months)",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-16T12:00:00+00:00",
     "last_seen": "2026-11-16T18:20:24.029610+00:00"
-  },
-  {
-    "id": "li:4490697912",
-    "company": "Manulife",
-    "title": "Summer Intern/Co-op 2027 – Canadian Operations Management (8 Months)",
-    "location": "Toronto, Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/summer-intern-co-op-2027-%E2%80%93-canadian-operations-management-8-months-at-manulife-4490697912",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-16T12:00:00+00:00",
-    "last_seen": "2026-11-16T18:01:17.558908+00:00"
   }
 ]
