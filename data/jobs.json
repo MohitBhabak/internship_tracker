@@ -36,6 +36,30 @@
     "last_seen": "2026-12-09T15:10:51.051696+00:00"
   },
   {
+    "id": "li:4497981793",
+    "company": "Tenvault",
+    "title": "Project Management Intern",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-tenvault-4497981793",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-09T12:00:00+00:00",
+    "last_seen": "2026-12-09T17:10:32.091324+00:00"
+  },
+  {
+    "id": "li:4497988718",
+    "company": "Vexra Engineering",
+    "title": "Project Management Intern",
+    "location": "Irvine, CA",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-vexra-engineering-4497988718",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-09T12:00:00+00:00",
+    "last_seen": "2026-12-09T17:10:32.091324+00:00"
+  },
+  {
     "id": "li:4499385087",
     "company": "TDS®",
     "title": "Utilities Operations Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-16T12:00:00+00:00",
     "last_seen": "2026-11-16T22:50:26.002093+00:00"
-  },
-  {
-    "id": "li:4490123720",
-    "company": "Lewoint",
-    "title": "Supply Chain & Operations Internship",
-    "location": "St Louis, MO",
-    "url": "https://www.linkedin.com/jobs/view/supply-chain-operations-internship-at-lewoint-4490123720",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-16T12:00:00+00:00",
-    "last_seen": "2026-11-16T19:51:04.593731+00:00"
-  },
-  {
-    "id": "li:4490137211",
-    "company": "Boehringer Ingelheim",
-    "title": "IT Co-op - AI Project Manager",
-    "location": "Ridgefield, CT",
-    "url": "https://www.linkedin.com/jobs/view/it-co-op-ai-project-manager-at-boehringer-ingelheim-4490137211",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-16T12:00:00+00:00",
-    "last_seen": "2026-11-16T19:30:42.001175+00:00"
   }
 ]
