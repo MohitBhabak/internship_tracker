@@ -96,6 +96,18 @@
     "last_seen": "2026-12-09T15:10:51.051696+00:00"
   },
   {
+    "id": "li:4499610728",
+    "company": "Seaman Corporation",
+    "title": "Product Management & Pricing Intern",
+    "location": "Wooster, OH",
+    "url": "https://www.linkedin.com/jobs/view/product-management-pricing-intern-at-seaman-corporation-4499610728",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-09T12:00:00+00:00",
+    "last_seen": "2026-12-09T22:10:26.948388+00:00"
+  },
+  {
     "id": "li:4499063504",
     "company": "Balance2thrive®",
     "title": "Operations and Supervisory Intern",
@@ -11986,17 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-11-16T14:21:44.134496+00:00",
     "last_seen": "2026-11-16T14:21:44.134470+00:00"
-  },
-  {
-    "id": "g:neo4j:4729795006",
-    "company": "Neo4j",
-    "title": "Summer Internship - Customer Support Operations & Supportability",
-    "location": "Malmö",
-    "url": "https://boards.greenhouse.io/neo4j/jobs/4729795006?gh_jid=4729795006",
-    "source": "ATS",
-    "category": "Operations",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-16T14:21:03.709386+00:00",
-    "last_seen": "2026-11-16T14:21:03.709386+00:00"
   }
 ]
