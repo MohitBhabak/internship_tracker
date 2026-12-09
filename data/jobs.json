@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:msd.wd5.myworkdayjobs.com:job/CHE---Lucerne---Schachen-Werthenstein/Internship-in-Process---Support-Operations--12-months-_R392847-2",
+    "company": "Msd",
+    "title": "Internship in Process & Support Operations (12 months)",
+    "location": "CHE - Lucerne - Schachen (Werthenstein)",
+    "url": "https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/CHE---Lucerne---Schachen-Werthenstein/Internship-in-Process---Support-Operations--12-months-_R392847-2",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-09T15:10:51.051719+00:00",
+    "last_seen": "2026-12-09T15:10:51.051696+00:00"
+  },
+  {
     "id": "li:4500224488",
     "company": "Republic Finance",
     "title": "Branch Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-16T12:00:00+00:00",
     "last_seen": "2026-11-16T17:50:35.100919+00:00"
-  },
-  {
-    "id": "li:4490903005",
-    "company": "ARCO a Family of Construction Companies",
-    "title": "Construction Project Manager Co-Op (2027)",
-    "location": "Charleston, SC",
-    "url": "https://www.linkedin.com/jobs/view/construction-project-manager-co-op-2027-at-arco-a-family-of-construction-companies-4490903005",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-16T12:00:00+00:00",
-    "last_seen": "2026-11-16T17:40:40.634566+00:00"
   }
 ]
