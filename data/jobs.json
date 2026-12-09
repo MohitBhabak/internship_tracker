@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/MISSISSAUGA-Ontario-Canada/Client-Services-Operations-Representative--Summer-Student-4--month-contract-_R-0000194536",
+    "company": "Rbc",
+    "title": "Client Services Operations Representative (Summer Student 4  month contract)",
+    "location": "MISSISSAUGA, Ontario, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/Client-Services-Operations-Representative--Summer-Student-4--month-contract-_R-0000194536",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-09T22:01:04.388784+00:00",
+    "last_seen": "2026-12-09T22:01:04.388763+00:00"
+  },
+  {
     "id": "wd:globalhr.wd5.myworkdayjobs.com:job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Integrated-Surface-Sensors---Product-Management-Intern--Summer-2027-_01893751",
     "company": "RTX Global HR",
     "title": "Advanced Integrated Surface Sensors - Product Management Intern (Summer 2027)",
@@ -11986,17 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-16T14:21:03.709386+00:00",
     "last_seen": "2026-11-16T14:21:03.709386+00:00"
-  },
-  {
-    "id": "g:hootsuite:8392381",
-    "company": "Hootsuite",
-    "title": "Co-op/Intern, People Team & Operations - Winter 2027",
-    "location": "Vancouver, British Columbia; Toronto, Ontario; Calgary, Alberta; Ottawa, Ontario; Edmonton, Alberta",
-    "url": "https://job-boards.greenhouse.io/hootsuite/jobs/8392381",
-    "source": "ATS",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-16T13:00:35.476070+00:00",
-    "last_seen": "2026-11-16T13:00:35.476070+00:00"
   }
 ]
