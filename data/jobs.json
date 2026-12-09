@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:astrazeneca.wd3.myworkdayjobs.com:job/US---Wilmington---DE/Contract-Operations-Summer-Intern_R-266226",
+    "company": "Astrazeneca",
+    "title": "Contract Operations Summer Intern",
+    "location": "US - Wilmington - DE",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Wilmington---DE/Contract-Operations-Summer-Intern_R-266226",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-09T20:51:21.608419+00:00",
+    "last_seen": "2026-12-09T20:51:21.608379+00:00"
+  },
+  {
     "id": "wd:marvell.wd1.myworkdayjobs.com:job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582-1",
     "company": "Marvell",
     "title": "Legal Operations Intern, BS/BA - Summer 2027",
@@ -11983,18 +11995,6 @@
     "url": "https://www.linkedin.com/jobs/view/operations-management-intern-at-menasha-corporation-4491543611",
     "source": "LinkedIn",
     "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-16T12:00:00+00:00",
-    "last_seen": "2026-11-17T00:10:32.105396+00:00"
-  },
-  {
-    "id": "li:4491532728",
-    "company": "T-Mobile",
-    "title": "Summer 2027 Assoc Program Manager Internship",
-    "location": "Overland Park, KS",
-    "url": "https://www.linkedin.com/jobs/view/summer-2027-assoc-program-manager-internship-at-t-mobile-4491532728",
-    "source": "LinkedIn",
-    "category": "Other",
     "country": "United States",
     "first_seen": "2026-11-16T12:00:00+00:00",
     "last_seen": "2026-11-17T00:10:32.105396+00:00"
