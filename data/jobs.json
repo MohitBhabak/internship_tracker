@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Business-Support--4-Months_R-0000194828-3",
+    "company": "Rbc",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Business Support, 4 Months",
+    "location": "5 Locations",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Business-Support--4-Months_R-0000194828-3",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-10T20:41:09.973606+00:00",
+    "last_seen": "2026-12-10T20:41:09.973581+00:00"
+  },
+  {
     "id": "wd:slihrms.wd3.myworkdayjobs.com:job/CAONKincardine665-Sutton-Park-Place/Project-Coordinator--CO-OP-_R-172495-1",
     "company": "Slihrms",
     "title": "Project Coordinator (CO-OP)",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-17T12:00:00+00:00",
     "last_seen": "2026-11-17T18:50:29.638116+00:00"
-  },
-  {
-    "id": "li:4490498017",
-    "company": "Robynex Automation",
-    "title": "Project Management Intern",
-    "location": "Irvine, CA",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-robynex-automation-4490498017",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T18:40:19.307717+00:00"
   }
 ]
