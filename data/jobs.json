@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4499625800",
+    "company": "Sports Excitement",
+    "title": "Non Paid Internship Project Management Technology",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/non-paid-internship-project-management-technology-at-sports-excitement-4499625800",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-10T12:00:00+00:00",
+    "last_seen": "2026-12-10T00:40:22.777490+00:00"
+  },
+  {
+    "id": "simplify:smartsheet:product management intern - vsactual team:bellevue, wa",
+    "company": "Smartsheet",
+    "title": "Product Management Intern - Vsactual Team",
+    "location": "Bellevue, WA",
+    "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8471315?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-10T00:40:15.746965+00:00",
+    "last_seen": "2026-12-10T00:40:15.746929+00:00"
+  },
+  {
     "id": "wd:trimble.wd1.myworkdayjobs.com:job/US---OH-Dayton/Operations-Management-Intern_R58596",
     "company": "Trimble",
     "title": "Operations Management Intern",
@@ -11974,29 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-17T05:01:12.575156+00:00",
     "last_seen": "2026-12-01T05:01:12.575135+00:00"
-  },
-  {
-    "id": "simplify:great american insurance company:technical product management intern - summer 2027:cincinnati, oh",
-    "company": "Great American Insurance Company",
-    "title": "Technical Product Management Intern - Summer 2027",
-    "location": "Cincinnati, OH",
-    "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Product-Management-Intern---Summer-2027_R9883-1?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-17T01:36:53.666133+00:00",
-    "last_seen": "2026-11-28T01:36:53.665810+00:00"
-  },
-  {
-    "id": "simplify:servicenow:inbound product manager intern 🎓:san diego, ca",
-    "company": "ServiceNow",
-    "title": "Inbound Product Manager Intern 🎓",
-    "location": "San Diego, CA",
-    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161885234?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-17T00:10:16.319268+00:00",
-    "last_seen": "2026-11-17T00:10:16.319044+00:00"
   }
 ]
