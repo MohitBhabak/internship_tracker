@@ -1,5 +1,29 @@
 [
   {
+    "id": "wd:zebra.wd501.myworkdayjobs.com:job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648",
+    "company": "Zebra",
+    "title": "2027 Summer Internship (US) - Product Management, Advanced Data Capture",
+    "location": "Holtsville, New York",
+    "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-10T16:31:01.476847+00:00",
+    "last_seen": "2026-12-10T16:31:01.476599+00:00"
+  },
+  {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Cyber-Security-Analyst--8-12-Months_R-0000194771",
+    "company": "Rbc",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Cyber Security Analyst, 8-12 Months",
+    "location": "TORONTO, Ontario, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Cyber-Security-Analyst--8-12-Months_R-0000194771",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-10T16:31:01.476622+00:00",
+    "last_seen": "2026-12-10T16:31:01.476599+00:00"
+  },
+  {
     "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764",
     "company": "Rbc",
     "title": "2027 Summer Student Opportunities Technology & Operations - Data Specialists, 4-12 months",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-17T12:00:00+00:00",
     "last_seen": "2026-11-17T11:40:19.718405+00:00"
-  },
-  {
-    "id": "li:4490985580",
-    "company": "Atrium Health Navicent",
-    "title": "Enterprise Internship, Health Care Administration & Operations Undergraduate Hybrid Macon, GA",
-    "location": "Macon, GA",
-    "url": "https://www.linkedin.com/jobs/view/enterprise-internship-health-care-administration-operations-undergraduate-hybrid-macon-ga-at-atrium-health-navicent-4490985580",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T11:02:05.261408+00:00"
-  },
-  {
-    "id": "li:4490408392",
-    "company": "Synerga Partners",
-    "title": "Supply Chain & Operations Intern",
-    "location": "St. Louis City County, MO",
-    "url": "https://www.linkedin.com/jobs/view/supply-chain-operations-intern-at-synerga-partners-4490408392",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T09:30:41.510110+00:00"
   }
 ]
