@@ -1,5 +1,29 @@
 [
   {
+    "id": "wd:slihrms.wd3.myworkdayjobs.com:job/CAONKincardine665-Sutton-Park-Place/Project-Coordinator--CO-OP-_R-172495-1",
+    "company": "Slihrms",
+    "title": "Project Coordinator (CO-OP)",
+    "location": "CA.ON.Kincardine.665 Sutton Park Place",
+    "url": "https://slihrms.wd3.myworkdayjobs.com/en-US/careers/job/CAONKincardine665-Sutton-Park-Place/Project-Coordinator--CO-OP-_R-172495-1",
+    "source": "Workday",
+    "category": "Project Management",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-10T19:50:55.369415+00:00",
+    "last_seen": "2026-12-10T19:50:55.369152+00:00"
+  },
+  {
+    "id": "wd:manulife.wd3.myworkdayjobs.com:job/Boston-Massachusetts/Summer-Intern-2027---Marketing-Operations_JR26091965",
+    "company": "Manulife",
+    "title": "Summer Intern 2027 - Marketing Operations",
+    "location": "Boston, Massachusetts",
+    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Boston-Massachusetts/Summer-Intern-2027---Marketing-Operations_JR26091965",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-10T19:50:55.369176+00:00",
+    "last_seen": "2026-12-10T19:50:55.369152+00:00"
+  },
+  {
     "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Winter-Student-Opportunities-Technology---Operations---Quality-Engineering---Automation--4-12-Months_R-0000184801",
     "company": "Rbc",
     "title": "2027 Winter Student Opportunities Technology & Operations - Quality Engineering & Automation, 4-12 Months",
@@ -118,6 +142,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-10T14:01:11.202601+00:00",
     "last_seen": "2026-12-10T14:01:11.202577+00:00"
+  },
+  {
+    "id": "li:4499712401",
+    "company": "AstraZeneca",
+    "title": "Contract Operations Summer Intern",
+    "location": "Wilmington, DE",
+    "url": "https://www.linkedin.com/jobs/view/contract-operations-summer-intern-at-astrazeneca-4499712401",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-10T12:00:00+00:00",
+    "last_seen": "2026-12-10T19:50:25.499906+00:00"
   },
   {
     "id": "li:4500882561",
@@ -11962,41 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-17T12:00:00+00:00",
     "last_seen": "2026-11-17T18:40:19.307717+00:00"
-  },
-  {
-    "id": "li:4457185711",
-    "company": "ARCO Design/Build",
-    "title": "Construction Project Manager Intern or Co-Op (2027)",
-    "location": "Richmond, VA",
-    "url": "https://www.linkedin.com/jobs/view/construction-project-manager-intern-or-co-op-2027-at-arco-design-build-4457185711",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T18:21:06.948175+00:00"
-  },
-  {
-    "id": "li:4491191885",
-    "company": "PROJXON",
-    "title": "Operations Specialist (Intern)",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/operations-specialist-intern-at-projxon-4491191885",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T18:00:39.521424+00:00"
-  },
-  {
-    "id": "li:4490455922",
-    "company": "Alstom",
-    "title": "Intern in Project Management Systems & Tools Development Support (SUMMER 2027)",
-    "location": "Saint-Bruno, Quebec, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/intern-in-project-management-systems-tools-development-support-summer-2027-at-alstom-4490455922",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "Canada",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T16:50:37.890532+00:00"
   }
 ]
