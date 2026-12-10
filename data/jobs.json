@@ -1,5 +1,29 @@
 [
   {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Winter-Student-Opportunities-Technology---Operations---Quality-Engineering---Automation--4-12-Months_R-0000184801",
+    "company": "Rbc",
+    "title": "2027 Winter Student Opportunities Technology & Operations - Quality Engineering & Automation, 4-12 Months",
+    "location": "3 Locations",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Winter-Student-Opportunities-Technology---Operations---Quality-Engineering---Automation--4-12-Months_R-0000184801",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-10T19:21:09.441627+00:00",
+    "last_seen": "2026-12-10T19:21:09.441426+00:00"
+  },
+  {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Quality-Engineering---Automation--4-8-Months_R-0000194816",
+    "company": "Rbc",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Quality Engineering & Automation, 4-8 Months",
+    "location": "3 Locations",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Quality-Engineering---Automation--4-8-Months_R-0000194816",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-10T19:21:09.441455+00:00",
+    "last_seen": "2026-12-10T19:21:09.441426+00:00"
+  },
+  {
     "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814",
     "company": "Rbc",
     "title": "2027 Summer Student Opportunities Technology & Operations - Technical Systems Analyst, 8-12 Months",
@@ -11972,30 +11996,6 @@
     "source": "LinkedIn",
     "category": "Project Management",
     "country": "Canada",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T16:50:37.890532+00:00"
-  },
-  {
-    "id": "li:4490473129",
-    "company": "Alstom",
-    "title": "Stagiaire en Support au Développement des Systèmes & Outils de Gestion de Projet (ÉTÉ 2027)",
-    "location": "Saint-Bruno, Quebec, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/stagiaire-en-support-au-d%C3%A9veloppement-des-syst%C3%A8mes-outils-de-gestion-de-projet-%C3%A9t%C3%A9-2027-at-alstom-4490473129",
-    "source": "LinkedIn",
-    "category": "Other",
-    "country": "Canada",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T16:50:37.890532+00:00"
-  },
-  {
-    "id": "li:4490470250",
-    "company": "Oakline Talent Solutions",
-    "title": "Product Management Intern",
-    "location": "Aurora, CO",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-oakline-talent-solutions-4490470250",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
     "first_seen": "2026-11-17T12:00:00+00:00",
     "last_seen": "2026-11-17T16:50:37.890532+00:00"
   }
