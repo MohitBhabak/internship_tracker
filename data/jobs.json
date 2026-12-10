@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Business-Support--8-12-Months_R-0000194784-3",
+    "company": "Rbc",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Business Support, 8-12 Months",
+    "location": "2 Locations",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Business-Support--8-12-Months_R-0000194784-3",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-10T17:20:58.131303+00:00",
+    "last_seen": "2026-12-10T17:20:58.131283+00:00"
+  },
+  {
     "id": "wd:zebra.wd501.myworkdayjobs.com:job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648",
     "company": "Zebra",
     "title": "2027 Summer Internship (US) - Product Management, Advanced Data Capture",
@@ -70,6 +82,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-10T14:01:11.202601+00:00",
     "last_seen": "2026-12-10T14:01:11.202577+00:00"
+  },
+  {
+    "id": "li:4498766478",
+    "company": "DICK'S Sporting Goods",
+    "title": "Product Management - Summer 2027 Corporate Internship",
+    "location": "Coraopolis, PA",
+    "url": "https://www.linkedin.com/jobs/view/product-management-summer-2027-corporate-internship-at-dick-s-sporting-goods-4498766478",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-10T12:00:00+00:00",
+    "last_seen": "2026-12-10T17:20:27.630246+00:00"
   },
   {
     "id": "li:4498760409",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-17T12:00:00+00:00",
     "last_seen": "2026-11-17T13:51:03.761495+00:00"
-  },
-  {
-    "id": "li:4490462048",
-    "company": "Focus Loom",
-    "title": "Product Management Intern",
-    "location": "Peachtree City, GA",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-focus-loom-4490462048",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T13:40:38.050338+00:00"
-  },
-  {
-    "id": "li:4491163449",
-    "company": "Wyda Packaging USA",
-    "title": "Production Planning & Operations Intern",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/production-planning-operations-intern-at-wyda-packaging-usa-4491163449",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T13:30:32.596907+00:00"
   }
 ]
