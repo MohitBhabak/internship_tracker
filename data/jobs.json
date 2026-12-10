@@ -108,6 +108,18 @@
     "last_seen": "2026-12-10T00:40:22.777490+00:00"
   },
   {
+    "id": "wd:lbg.wd3.myworkdayjobs.com:job/Edinburgh/Digital-Product-Manager-Apprentice---Edinburgh_165549",
+    "company": "Lbg",
+    "title": "Digital Product Manager Apprentice - Edinburgh",
+    "location": "Edinburgh",
+    "url": "https://lbg.wd3.myworkdayjobs.com/en-US/LBG_Careers/job/Edinburgh/Digital-Product-Manager-Apprentice---Edinburgh_165549",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-10T11:01:12.838885+00:00",
+    "last_seen": "2026-12-10T11:01:12.838829+00:00"
+  },
+  {
     "id": "wd:astrazeneca.wd3.myworkdayjobs.com:job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Workplace-Services-Operations-Intern_R-266235",
     "company": "Astrazeneca",
     "title": "Summer 2027 Workplace Services Operations Intern",
@@ -11981,18 +11993,6 @@
     "title": "Enterprise Internship, Health Care Administration & Operations Undergraduate Rome, GA",
     "location": "Rome, GA",
     "url": "https://www.linkedin.com/jobs/view/enterprise-internship-health-care-administration-operations-undergraduate-rome-ga-at-atrium-health-floyd-4490986580",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T05:00:44.271746+00:00"
-  },
-  {
-    "id": "li:4490979658",
-    "company": "Atrium Health Floyd",
-    "title": "Enterprise Internship, Rome GA Health Care Administration & Operations Undergraduate",
-    "location": "Rome, GA",
-    "url": "https://www.linkedin.com/jobs/view/enterprise-internship-rome-ga-health-care-administration-operations-undergraduate-at-atrium-health-floyd-4490979658",
     "source": "LinkedIn",
     "category": "Operations",
     "country": "United States",
