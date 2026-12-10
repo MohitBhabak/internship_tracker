@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:snc.wd1.myworkdayjobs.com:job/Sparks-NV/Project-Management-Intern_R0031102",
+    "company": "Snc",
+    "title": "Project Management Intern",
+    "location": "Sparks, NV",
+    "url": "https://snc.wd1.myworkdayjobs.com/en-US/snc_external_career_site/job/Sparks-NV/Project-Management-Intern_R0031102",
+    "source": "Workday",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-10T15:21:07.985520+00:00",
+    "last_seen": "2026-12-10T15:21:07.985498+00:00"
+  },
+  {
     "id": "wd:roche.wd3.myworkdayjobs.com:job/Basel/Intern---Patient-Access---Digital-Operations--6-months--Basel-_202612-131435",
     "company": "Roche",
     "title": "Intern – Patient Access & Digital Operations (6 months, Basel)",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-17T12:00:00+00:00",
     "last_seen": "2026-11-17T06:20:33.981968+00:00"
-  },
-  {
-    "id": "li:4490190690",
-    "company": "Anduril Industries",
-    "title": "2027 Mission Operations Engineer Intern",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/2027-mission-operations-engineer-intern-at-anduril-industries-4490190690",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T06:10:16.137979+00:00"
   }
 ]
