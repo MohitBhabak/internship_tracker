@@ -168,6 +168,42 @@
     "last_seen": "2026-12-10T14:01:11.202577+00:00"
   },
   {
+    "id": "li:4501064102",
+    "company": "Bradesco Bank",
+    "title": "Product Management Internship",
+    "location": "Coral Gables, FL",
+    "url": "https://www.linkedin.com/jobs/view/product-management-internship-at-bradesco-bank-4501064102",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-10T12:00:00+00:00",
+    "last_seen": "2026-12-10T23:20:22.235740+00:00"
+  },
+  {
+    "id": "li:4499763814",
+    "company": "Celestica",
+    "title": "Student Intern, Engineering Project Management (Technology Accelerators)",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/student-intern-engineering-project-management-technology-accelerators-at-celestica-4499763814",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "Canada",
+    "first_seen": "2026-12-10T12:00:00+00:00",
+    "last_seen": "2026-12-10T23:20:22.235740+00:00"
+  },
+  {
+    "id": "li:4498793397",
+    "company": "International",
+    "title": "Red Arrow Program Management Intern",
+    "location": "Lisle, IL",
+    "url": "https://www.linkedin.com/jobs/view/red-arrow-program-management-intern-at-international-4498793397",
+    "source": "LinkedIn",
+    "category": "Other",
+    "country": "United States",
+    "first_seen": "2026-12-10T12:00:00+00:00",
+    "last_seen": "2026-12-10T23:20:22.235740+00:00"
+  },
+  {
     "id": "li:4501048137",
     "company": "AtkinsRéalis",
     "title": "Project Coordinator (CO-OP)",
@@ -11962,41 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-17T12:00:00+00:00",
     "last_seen": "2026-11-17T23:10:23.736636+00:00"
-  },
-  {
-    "id": "li:4491437653",
-    "company": "TikTok",
-    "title": "Scaled Growth Project Intern, Monetization Strategy & Operations - 2027 Start",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/scaled-growth-project-intern-monetization-strategy-operations-2027-start-at-tiktok-4491437653",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T23:10:23.736636+00:00"
-  },
-  {
-    "id": "li:4491769003",
-    "company": "Republic Finance",
-    "title": "Branch Operations Intern",
-    "location": "Cookeville, TN",
-    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4491769003",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T23:00:52.901610+00:00"
-  },
-  {
-    "id": "li:4490166813",
-    "company": "CAIA Association Rocky Mountain Chapter",
-    "title": "Revenue Operations/Commercial Center of Excellence Intern",
-    "location": "Amherst, MA",
-    "url": "https://www.linkedin.com/jobs/view/revenue-operations-commercial-center-of-excellence-intern-at-caia-association-rocky-mountain-chapter-4490166813",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T22:41:04.090061+00:00"
   }
 ]
