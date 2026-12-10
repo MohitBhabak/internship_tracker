@@ -24,6 +24,18 @@
     "last_seen": "2026-12-10T00:40:22.777490+00:00"
   },
   {
+    "id": "wd:astrazeneca.wd3.myworkdayjobs.com:job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Workplace-Services-Operations-Intern_R-266235",
+    "company": "Astrazeneca",
+    "title": "Summer 2027 Workplace Services Operations Intern",
+    "location": "US - Cambridge Kendall SQ - MA",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Workplace-Services-Operations-Intern_R-266235",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-10T03:40:48.765999+00:00",
+    "last_seen": "2026-12-10T03:40:48.765973+00:00"
+  },
+  {
     "id": "wd:astrazeneca.wd3.myworkdayjobs.com:job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Engineering---Facilities-Operations-Project-Support-Intern_R-266233",
     "company": "Astrazeneca",
     "title": "Summer 2027 Engineering & Facilities Operations Project Support Intern",
@@ -11986,17 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-11-17T12:00:00+00:00",
     "last_seen": "2026-11-17T00:50:44.420963+00:00"
-  },
-  {
-    "id": "li:4491560021",
-    "company": "Sallie Mae",
-    "title": "Project Management Intern - Business Transformation Office",
-    "location": "Newark, DE",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-business-transformation-office-at-sallie-mae-4491560021",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T00:30:42.447792+00:00"
   }
 ]
