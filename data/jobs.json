@@ -144,6 +144,30 @@
     "last_seen": "2026-12-09T15:10:51.051696+00:00"
   },
   {
+    "id": "li:4500603088",
+    "company": "Lowes Foods",
+    "title": "Internship - Store Operations",
+    "location": "Winston-Salem, NC",
+    "url": "https://www.linkedin.com/jobs/view/internship-store-operations-at-lowes-foods-4500603088",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-09T12:00:00+00:00",
+    "last_seen": "2026-12-10T00:00:56.437400+00:00"
+  },
+  {
+    "id": "li:4499634246",
+    "company": "Versiti Blood Center of Illinois",
+    "title": "Summer 2027 Student Internship - Healthcare Operations",
+    "location": "Aurora, IL",
+    "url": "https://www.linkedin.com/jobs/view/summer-2027-student-internship-healthcare-operations-at-versiti-blood-center-of-illinois-4499634246",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-09T12:00:00+00:00",
+    "last_seen": "2026-12-10T00:00:56.437400+00:00"
+  },
+  {
     "id": "li:4500489929",
     "company": "Businessolver",
     "title": "Product Manager Internship, Accounting Majors (Remote)",
@@ -11973,30 +11997,6 @@
     "category": "Product Management (PM)",
     "country": "United States",
     "first_seen": "2026-11-17T00:10:16.319268+00:00",
-    "last_seen": "2026-11-17T00:10:16.319044+00:00"
-  },
-  {
-    "id": "simplify:bound:product management intern:ames, ia",
-    "company": "Bound",
-    "title": "Product Management Intern",
-    "location": "Ames, IA",
-    "url": "https://ats.rippling.com/bound/jobs/40a62113-cdcc-4fad-a3e6-008597702316?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-17T00:10:16.319242+00:00",
-    "last_seen": "2026-11-17T00:10:16.319044+00:00"
-  },
-  {
-    "id": "simplify:duetti:product intern 🎓:nyc",
-    "company": "Duetti",
-    "title": "Product Intern 🎓",
-    "location": "NYC",
-    "url": "https://jobs.lever.co/duetti/cbc1ad6f-ec3d-42d8-8a53-9cd2712787b2/apply?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-17T00:10:16.319073+00:00",
     "last_seen": "2026-11-17T00:10:16.319044+00:00"
   }
 ]
