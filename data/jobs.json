@@ -168,6 +168,54 @@
     "last_seen": "2026-12-10T14:01:11.202577+00:00"
   },
   {
+    "id": "li:4498792477",
+    "company": "International",
+    "title": "Red Arrow Program Management Intern",
+    "location": "Lisle, IL",
+    "url": "https://www.linkedin.com/jobs/view/red-arrow-program-management-intern-at-international-4498792477",
+    "source": "LinkedIn",
+    "category": "Other",
+    "country": "United States",
+    "first_seen": "2026-12-10T12:00:00+00:00",
+    "last_seen": "2026-12-10T23:40:28.125446+00:00"
+  },
+  {
+    "id": "li:4501056675",
+    "company": "Republic Finance",
+    "title": "Branch Operations Intern",
+    "location": "Gastonia, NC",
+    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4501056675",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-10T12:00:00+00:00",
+    "last_seen": "2026-12-10T23:40:28.125446+00:00"
+  },
+  {
+    "id": "li:4501046965",
+    "company": "Republic Finance",
+    "title": "Branch Operations Intern",
+    "location": "New Iberia, LA",
+    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4501046965",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-10T12:00:00+00:00",
+    "last_seen": "2026-12-10T23:40:28.125446+00:00"
+  },
+  {
+    "id": "li:4501061538",
+    "company": "UMB Bank",
+    "title": "Data Product Management Intern",
+    "location": "Kansas City, MO",
+    "url": "https://www.linkedin.com/jobs/view/data-product-management-intern-at-umb-bank-4501061538",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-10T12:00:00+00:00",
+    "last_seen": "2026-12-10T23:40:28.125446+00:00"
+  },
+  {
     "id": "li:4501062082",
     "company": "Mackenzie Investments",
     "title": "Summer Intern 2027 - Operations Support Services (Toronto Office)",
@@ -11950,53 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-11-17T12:00:00+00:00",
     "last_seen": "2026-11-18T01:41:03.216005+00:00"
-  },
-  {
-    "id": "li:4491450265",
-    "company": "Eversource Energy",
-    "title": "2027 Gas Project Management Co-op",
-    "location": "Westborough, MA",
-    "url": "https://www.linkedin.com/jobs/view/2027-gas-project-management-co-op-at-eversource-energy-4491450265",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-18T00:11:05.023001+00:00"
-  },
-  {
-    "id": "li:4491444548",
-    "company": "Eversource Energy",
-    "title": "2027 Gas Project Management Co-op",
-    "location": "Berlin, CT",
-    "url": "https://www.linkedin.com/jobs/view/2027-gas-project-management-co-op-at-eversource-energy-4491444548",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-18T00:11:05.023001+00:00"
-  },
-  {
-    "id": "li:4491770157",
-    "company": "Republic Finance",
-    "title": "Branch Operations Intern",
-    "location": "Fort Myers, FL",
-    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4491770157",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T23:31:07.112751+00:00"
-  },
-  {
-    "id": "li:4491746847",
-    "company": "ABB",
-    "title": "Project Management Intern-Winter 2027",
-    "location": "Saint-Laurent, Quebec, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/project-management-intern-winter-2027-at-abb-4491746847",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "Canada",
-    "first_seen": "2026-11-17T12:00:00+00:00",
-    "last_seen": "2026-11-17T23:20:43.226575+00:00"
   }
 ]
