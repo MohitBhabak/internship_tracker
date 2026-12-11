@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4501087690",
+    "company": "AtkinsRéalis",
+    "title": "Jr. Project Coordinator - Co-Op",
+    "location": "Kincardine, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/jr-project-coordinator-co-op-at-atkinsr%C3%A9alis-4501087690",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "Canada",
+    "first_seen": "2026-12-11T12:00:00+00:00",
+    "last_seen": "2026-12-11T05:40:21.801729+00:00"
+  },
+  {
     "id": "li:4501090599",
     "company": "AtkinsRéalis",
     "title": "Jr. Project Coordinator - Co-Op",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-17T22:31:26.908445+00:00",
     "last_seen": "2026-11-17T22:31:26.908421+00:00"
-  },
-  {
-    "id": "wd:lumentum.wd5.myworkdayjobs.com:job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729",
-    "company": "Lumentum",
-    "title": "Internship - SW Developer Support - Program Management Office",
-    "location": "USA - CA - San Jose (Ridder)",
-    "url": "https://lumentum.wd5.myworkdayjobs.com/en-US/LITE/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729",
-    "source": "Workday",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-17T22:01:50.585537+00:00",
-    "last_seen": "2026-11-17T22:01:50.585515+00:00"
   }
 ]
