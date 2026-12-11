@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4499794682",
+    "company": "HII",
+    "title": "PROJECT MANAGEMENT ANALYST SKILLBRIDGE INTERN",
+    "location": "Newport News, VA",
+    "url": "https://www.linkedin.com/jobs/view/project-management-analyst-skillbridge-intern-at-hii-4499794682",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-11T12:00:00+00:00",
+    "last_seen": "2026-12-11T05:50:32.314258+00:00"
+  },
+  {
+    "id": "li:4501314456",
+    "company": "Proofpoint",
+    "title": "Technical Program Manager Intern",
+    "location": "Sunnyvale, CA",
+    "url": "https://www.linkedin.com/jobs/view/technical-program-manager-intern-at-proofpoint-4501314456",
+    "source": "LinkedIn",
+    "category": "Technical Program Management (TPM)",
+    "country": "United States",
+    "first_seen": "2026-12-11T12:00:00+00:00",
+    "last_seen": "2026-12-11T05:50:32.314258+00:00"
+  },
+  {
     "id": "li:4501087690",
     "company": "AtkinsRéalis",
     "title": "Jr. Project Coordinator - Co-Op",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-17T23:40:12.257044+00:00",
     "last_seen": "2026-11-17T23:40:12.256842+00:00"
-  },
-  {
-    "id": "simplify:apex analytix:product management intern - devops:greensboro, nc",
-    "company": "APEX Analytix",
-    "title": "Product Management Intern - DevOps",
-    "location": "Greensboro, NC",
-    "url": "https://ats.rippling.com/apexanalytix-careers/jobs/101ae05c-1f3c-4d80-9f71-216aa078c164?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-17T23:40:12.256868+00:00",
-    "last_seen": "2026-11-17T23:40:12.256842+00:00"
-  },
-  {
-    "id": "wd:globalhr.wd5.myworkdayjobs.com:job/US-IL-ROCKFORD-P1--2421-11th-St--2421-11TH-ST-P1/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01876912",
-    "company": "RTX Global HR",
-    "title": "Manufacturing Engineering Ops Co-Op (Spring/Summer 2027)",
-    "location": "US-IL-ROCKFORD-P1 ~ 2421 11th St ~ 2421 11TH ST-P1",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IL-ROCKFORD-P1--2421-11th-St--2421-11TH-ST-P1/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01876912",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-17T22:31:26.908445+00:00",
-    "last_seen": "2026-11-17T22:31:26.908421+00:00"
   }
 ]
