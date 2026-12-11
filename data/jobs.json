@@ -11052,6 +11052,18 @@
     "last_seen": "2026-11-19T18:40:56.688007+00:00"
   },
   {
+    "id": "wd:highmarkhealth.wd1.myworkdayjobs.com:job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159",
+    "company": "Highmarkhealth",
+    "title": "Summer 2027 Product Management and Development Intern",
+    "location": "51 Locations",
+    "url": "https://highmarkhealth.wd1.myworkdayjobs.com/en-US/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-11-19T18:40:51.536358+00:00",
+    "last_seen": "2026-12-11T18:40:51.536338+00:00"
+  },
+  {
     "id": "wd:ngc.wd1.myworkdayjobs.com:job/United-States-Maryland-Linthicum/XMLNAME-2027-Project-management-Intern---Linthicum-MD_R10261472",
     "company": "Northrop Grumman",
     "title": "2027 Project management Intern - Linthicum MD",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-18T12:00:00+00:00",
     "last_seen": "2026-11-18T16:21:14.560731+00:00"
-  },
-  {
-    "id": "li:4490899775",
-    "company": "Alstom",
-    "title": "Training Centre Project Intern",
-    "location": "Toronto, Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/training-centre-project-intern-at-alstom-4490899775",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "Canada",
-    "first_seen": "2026-11-18T12:00:00+00:00",
-    "last_seen": "2026-11-18T16:11:13.793514+00:00"
   }
 ]
