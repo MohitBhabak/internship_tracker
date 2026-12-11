@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4499773487",
+    "company": "Coastal Elite Pro",
+    "title": "Logistics Operations Management Trainee",
+    "location": "Garden Acres, CA",
+    "url": "https://www.linkedin.com/jobs/view/logistics-operations-management-trainee-at-coastal-elite-pro-4499773487",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-11T12:00:00+00:00",
+    "last_seen": "2026-12-11T00:40:37.667738+00:00"
+  },
+  {
     "id": "simplify:sphere entertainment co.:technology operations graduate student associate intern:burbank, ca",
     "company": "Sphere Entertainment Co.",
     "title": "Technology Operations Graduate Student Associate Intern",
@@ -598,6 +610,42 @@
     "country": "United States",
     "first_seen": "2026-12-10T01:40:57.691726+00:00",
     "last_seen": "2026-12-10T01:40:57.691705+00:00"
+  },
+  {
+    "id": "simplify:royal bank of canada:technology & operations intern:toronto, on, canada · halifax regional municipality, ns, canada",
+    "company": "Royal Bank of Canada",
+    "title": "Technology & Operations Intern",
+    "location": "Toronto, ON, Canada · Halifax Regional Municipality, NS, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-10T00:40:21.612711+00:00",
+    "last_seen": "2026-12-11T00:40:21.612389+00:00"
+  },
+  {
+    "id": "simplify:umb:data product management intern:kansas city, mo",
+    "company": "UMB",
+    "title": "Data Product Management Intern",
+    "location": "Kansas City, MO",
+    "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-10T00:40:21.612681+00:00",
+    "last_seen": "2026-12-11T00:40:21.612389+00:00"
+  },
+  {
+    "id": "simplify:royal bank of canada:technology & operations co-op - technical systems analyst:toronto, on, canada",
+    "company": "Royal Bank of Canada",
+    "title": "Technology & Operations Co-op - Technical Systems Analyst",
+    "location": "Toronto, ON, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-10T00:40:21.612455+00:00",
+    "last_seen": "2026-12-11T00:40:21.612389+00:00"
   },
   {
     "id": "simplify:smartsheet:product management intern - vsactual team:bellevue, wa",
@@ -11950,53 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-17T19:30:26.368285+00:00",
     "last_seen": "2026-11-17T19:30:26.368285+00:00"
-  },
-  {
-    "id": "a:Crusoe:5180783d-08fa-4da5-a967-baae5c26aada",
-    "company": "Crusoe",
-    "title": "Marketing Operations Intern",
-    "location": "San Francisco, CA - US",
-    "url": "https://jobs.ashbyhq.com/Crusoe/5180783d-08fa-4da5-a967-baae5c26aada",
-    "source": "ATS",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-17T19:30:26.368285+00:00",
-    "last_seen": "2026-11-17T19:30:26.368285+00:00"
-  },
-  {
-    "id": "wd:manulife.wd3.myworkdayjobs.com:job/Boston-Massachusetts/Operations-Analyst-Intern_JR26091464",
-    "company": "Manulife",
-    "title": "Operations Analyst Intern",
-    "location": "Boston, Massachusetts",
-    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Operations-Analyst-Intern_JR26091464",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-17T17:54:53.847120+00:00",
-    "last_seen": "2026-11-17T17:54:53.847095+00:00"
-  },
-  {
-    "id": "wd:caci.wd1.myworkdayjobs.com:job/Ashburn-VA-US/Junior-Operations-and-Technology-Intern---Spring-2027_334935",
-    "company": "CACI",
-    "title": "Junior Operations and Technology Intern - Spring 2027",
-    "location": "2 Locations",
-    "url": "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Ashburn-VA-US/Junior-Operations-and-Technology-Intern---Spring-2027_334935",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-17T17:51:14.363914+00:00",
-    "last_seen": "2026-11-17T17:51:14.363893+00:00"
-  },
-  {
-    "id": "wd:eversource.wd1.myworkdayjobs.com:job/Berlin-CT/XMLNAME-2027-Gas-Project-Management-Co-op_R-032514",
-    "company": "Eversource",
-    "title": "2027 Gas Project Management Co-op",
-    "location": "2 Locations",
-    "url": "https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Berlin-CT/XMLNAME-2027-Gas-Project-Management-Co-op_R-032514",
-    "source": "Workday",
-    "category": "Project Management",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-17T16:41:09.728273+00:00",
-    "last_seen": "2026-11-17T16:41:09.728235+00:00"
   }
 ]
