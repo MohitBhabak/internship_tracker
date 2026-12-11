@@ -192,6 +192,18 @@
     "last_seen": "2026-12-10T14:01:11.202577+00:00"
   },
   {
+    "id": "li:4501053020",
+    "company": "AtkinsRéalis",
+    "title": "Project Coordinator (CO-OP)",
+    "location": "Kincardine, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/project-coordinator-co-op-at-atkinsr%C3%A9alis-4501053020",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "Canada",
+    "first_seen": "2026-12-10T12:00:00+00:00",
+    "last_seen": "2026-12-11T01:10:20.906868+00:00"
+  },
+  {
     "id": "li:4498788726",
     "company": "Anderon",
     "title": "Quantum Business Operations Intern 2027",
@@ -11986,17 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-11-17T21:40:20.541920+00:00",
     "last_seen": "2026-11-17T21:40:20.541920+00:00"
-  },
-  {
-    "id": "a:Crusoe:5855c2d8-492e-44a0-88ba-6b67c08194ef",
-    "company": "Crusoe",
-    "title": "Marketing Operations Intern",
-    "location": "Bellevue, WA - US",
-    "url": "https://jobs.ashbyhq.com/Crusoe/5855c2d8-492e-44a0-88ba-6b67c08194ef",
-    "source": "ATS",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-17T19:30:26.368285+00:00",
-    "last_seen": "2026-11-17T19:30:26.368285+00:00"
   }
 ]
