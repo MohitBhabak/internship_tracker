@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:aoins.wd5.myworkdayjobs.com:job/Lansing-MI/Construction-Project-Internship---Summer-2027_R_14382",
+    "company": "Auto-Owners Insurance",
+    "title": "Construction Project Internship - Summer 2027",
+    "location": "Lansing, MI",
+    "url": "https://aoins.wd5.myworkdayjobs.com/en-US/AutoOwners/job/Lansing-MI/Construction-Project-Internship---Summer-2027_R_14382",
+    "source": "Workday",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-11T14:01:27.608570+00:00",
+    "last_seen": "2026-12-11T14:01:27.608548+00:00"
+  },
+  {
     "id": "li:4499146985",
     "company": "Growth Mesh",
     "title": "Product Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-18T12:00:00+00:00",
     "last_seen": "2026-11-18T04:20:14.858014+00:00"
-  },
-  {
-    "id": "li:4491765810",
-    "company": "Carnival Cruise Line",
-    "title": "Intern, Fleet Housekeeping & Laundry Operations (CCL)",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/intern-fleet-housekeeping-laundry-operations-ccl-at-carnival-cruise-line-4491765810",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-18T12:00:00+00:00",
-    "last_seen": "2026-11-18T04:10:28.328780+00:00"
   }
 ]
