@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:manulife.wd3.myworkdayjobs.com:job/Toronto-Ontario/Operations-Analyst-Intern_JR26100501",
+    "company": "Manulife",
+    "title": "Operations Analyst Intern",
+    "location": "Toronto, Ontario",
+    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Operations-Analyst-Intern_JR26100501",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-11T21:11:01.373490+00:00",
+    "last_seen": "2026-12-11T21:11:01.373463+00:00"
+  },
+  {
     "id": "wd:psu.wd1.myworkdayjobs.com:job/Penn-State-University-Park/Part-Time-GTAN-Operation-Intern_REQ_0000084996-1",
     "company": "Psu",
     "title": "Part-Time GTAN Operation Intern",
@@ -34,6 +46,18 @@
     "country": "United States",
     "first_seen": "2026-12-11T14:01:27.608570+00:00",
     "last_seen": "2026-12-11T14:01:27.608548+00:00"
+  },
+  {
+    "id": "li:4501522620",
+    "company": "Pike Corporation",
+    "title": "Student Intern: Assistant Project Manager",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/student-intern-assistant-project-manager-at-pike-corporation-4501522620",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-11T12:00:00+00:00",
+    "last_seen": "2026-12-11T21:10:27.958311+00:00"
   },
   {
     "id": "li:4501504946",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-18T12:00:00+00:00",
     "last_seen": "2026-11-18T18:20:26.484509+00:00"
-  },
-  {
-    "id": "li:4491301993",
-    "company": "Trivelo Marketing",
-    "title": "Project Management Intern",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-trivelo-marketing-4491301993",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-18T12:00:00+00:00",
-    "last_seen": "2026-11-18T17:20:53.984889+00:00"
-  },
-  {
-    "id": "li:4491873214",
-    "company": "Westinghouse Electric Company",
-    "title": "Summer Intern - Project Management",
-    "location": "Cranberry Township, PA",
-    "url": "https://www.linkedin.com/jobs/view/summer-intern-project-management-at-westinghouse-electric-company-4491873214",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-18T12:00:00+00:00",
-    "last_seen": "2026-11-18T17:20:53.984889+00:00"
   }
 ]
