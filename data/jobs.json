@@ -12,6 +12,30 @@
     "last_seen": "2026-12-11T14:01:27.608548+00:00"
   },
   {
+    "id": "li:4466591113",
+    "company": "Mercury Systems",
+    "title": "2027 Operations, Supply Chain Co-Op",
+    "location": "Hudson, NH",
+    "url": "https://www.linkedin.com/jobs/view/2027-operations-supply-chain-co-op-at-mercury-systems-4466591113",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-11T12:00:00+00:00",
+    "last_seen": "2026-12-11T16:30:47.595507+00:00"
+  },
+  {
+    "id": "li:4499174435",
+    "company": "Thermiq Systems",
+    "title": "Project Management Intern",
+    "location": "Irvine, CA",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-thermiq-systems-4499174435",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-11T12:00:00+00:00",
+    "last_seen": "2026-12-11T16:30:47.595507+00:00"
+  },
+  {
     "id": "li:4501363979",
     "company": "Bird Construction",
     "title": "National Operations Services Student",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-18T12:00:00+00:00",
     "last_seen": "2026-11-18T11:10:23.267545+00:00"
-  },
-  {
-    "id": "li:4490848863",
-    "company": "Convergent Research",
-    "title": "Mass Spectrometry Lab Operations Co-op",
-    "location": "Watertown, MA",
-    "url": "https://www.linkedin.com/jobs/view/mass-spectrometry-lab-operations-co-op-at-convergent-research-4490848863",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-18T12:00:00+00:00",
-    "last_seen": "2026-11-18T06:30:46.226759+00:00"
-  },
-  {
-    "id": "li:4491770573",
-    "company": "PCB Piezotronics, Inc.",
-    "title": "Product Management & Sales Intern",
-    "location": "Depew, NY",
-    "url": "https://www.linkedin.com/jobs/view/product-management-sales-intern-at-pcb-piezotronics-inc-4491770573",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-18T12:00:00+00:00",
-    "last_seen": "2026-11-18T06:30:46.226759+00:00"
   }
 ]
