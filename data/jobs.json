@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4499146985",
+    "company": "Growth Mesh",
+    "title": "Product Management Intern",
+    "location": "Mequon, WI",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-growth-mesh-4499146985",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-11T12:00:00+00:00",
+    "last_seen": "2026-12-11T13:50:26.931666+00:00"
+  },
+  {
     "id": "li:4501070085",
     "company": "Menasha Corporation",
     "title": "Operation Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-18T12:00:00+00:00",
     "last_seen": "2026-11-18T04:10:28.328780+00:00"
-  },
-  {
-    "id": "li:4491470934",
-    "company": "targetjobs UK",
-    "title": "Project Operations Internship",
-    "location": "Didsbury, Alberta, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/project-operations-internship-at-targetjobs-uk-4491470934",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "Canada",
-    "first_seen": "2026-11-18T12:00:00+00:00",
-    "last_seen": "2026-11-18T03:20:21.395654+00:00"
   }
 ]
