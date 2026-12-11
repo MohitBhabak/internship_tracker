@@ -84,6 +84,18 @@
     "last_seen": "2026-12-11T00:40:37.667738+00:00"
   },
   {
+    "id": "wd:gevernova.wd5.myworkdayjobs.com:job/Budapest-HU-26/Digital-Technology-Development-Program-Intern_R5061039",
+    "company": "GE Vernova",
+    "title": "Digital Technology Development Program Intern",
+    "location": "2 Locations",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Budapest-HU-26/Digital-Technology-Development-Program-Intern_R5061039",
+    "source": "Workday",
+    "category": "Other",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-11T10:40:55.751613+00:00",
+    "last_seen": "2026-12-11T10:40:55.751587+00:00"
+  },
+  {
     "id": "simplify:tiktok:machine learning engineer project intern - global monetization product and technology:san jose, ca",
     "company": "TikTok",
     "title": "Machine Learning Engineer Project Intern - Global Monetization Product and Technology",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-18T12:00:00+00:00",
     "last_seen": "2026-11-18T01:20:26.102076+00:00"
-  },
-  {
-    "id": "li:4491768989",
-    "company": "Tesla",
-    "title": "Internship, Robotics Technical Program Manager, Optimus Hardware (Summer 2027)",
-    "location": "Palo Alto, CA",
-    "url": "https://www.linkedin.com/jobs/view/internship-robotics-technical-program-manager-optimus-hardware-summer-2027-at-tesla-4491768989",
-    "source": "LinkedIn",
-    "category": "Technical Program Management (TPM)",
-    "country": "United States",
-    "first_seen": "2026-11-18T12:00:00+00:00",
-    "last_seen": "2026-11-18T00:30:40.682632+00:00"
   }
 ]
