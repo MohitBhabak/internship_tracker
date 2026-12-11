@@ -11976,6 +11976,18 @@
     "last_seen": "2026-11-18T00:30:40.682632+00:00"
   },
   {
+    "id": "wd:theirc.wd1.myworkdayjobs.com:job/Youth-Education-Program-Intern_JR00006076-2",
+    "company": "Theirc",
+    "title": "Youth Education Program Intern",
+    "location": "",
+    "url": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/Youth-Education-Program-Intern_JR00006076-2",
+    "source": "Workday",
+    "category": "Other",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-11-18T07:01:04.035351+00:00",
+    "last_seen": "2026-12-11T07:01:04.035329+00:00"
+  },
+  {
     "id": "simplify:smarty:product management intern:orem, ut",
     "company": "Smarty",
     "title": "Product Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-18T03:10:11.273265+00:00",
     "last_seen": "2026-11-18T03:10:11.273235+00:00"
-  },
-  {
-    "id": "simplify:uber:product management intern:sf",
-    "company": "Uber",
-    "title": "Product Management Intern",
-    "location": "SF",
-    "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304983?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-18T00:10:11.665616+00:00",
-    "last_seen": "2026-11-18T00:10:11.665577+00:00"
   }
 ]
