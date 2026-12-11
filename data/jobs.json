@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4492511500",
+    "company": "Trimble Inc.",
+    "title": "Program Management Analyst Intern",
+    "location": "Westminster, CO",
+    "url": "https://www.linkedin.com/jobs/view/program-management-analyst-intern-at-trimble-inc-4492511500",
+    "source": "LinkedIn",
+    "category": "Other",
+    "country": "United States",
+    "first_seen": "2026-12-11T12:00:00+00:00",
+    "last_seen": "2026-12-11T10:00:27.445094+00:00"
+  },
+  {
     "id": "li:4501301874",
     "company": "BioMarin Pharmaceutical Inc.",
     "title": "Intern, Regulatory Project Management",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-18T12:00:00+00:00",
     "last_seen": "2026-11-18T00:30:40.682632+00:00"
-  },
-  {
-    "id": "wd:theirc.wd1.myworkdayjobs.com:job/Youth-Education-Program-Intern_JR00006076-2",
-    "company": "Theirc",
-    "title": "Youth Education Program Intern",
-    "location": "",
-    "url": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/Youth-Education-Program-Intern_JR00006076-2",
-    "source": "Workday",
-    "category": "Other",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-18T07:01:04.035351+00:00",
-    "last_seen": "2026-12-11T07:01:04.035329+00:00"
   }
 ]
