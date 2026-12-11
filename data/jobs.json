@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:psu.wd1.myworkdayjobs.com:job/Penn-State-University-Park/Part-Time-GTAN-Operation-Intern_REQ_0000084996-1",
+    "company": "Psu",
+    "title": "Part-Time GTAN Operation Intern",
+    "location": "Penn State University Park",
+    "url": "https://psu.wd1.myworkdayjobs.com/en-US/PSU_Staff/job/Penn-State-University-Park/Part-Time-GTAN-Operation-Intern_REQ_0000084996-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-11T18:50:52.345625+00:00",
+    "last_seen": "2026-12-11T18:50:52.345579+00:00"
+  },
+  {
     "id": "wd:tmobile.wd1.myworkdayjobs.com:job/Norton-Massachusetts/Summer-2027-Project-Manager--Development-Internship_REQ385506",
     "company": "Tmobile",
     "title": "Summer 2027 Project Manager, Development Internship",
@@ -11984,18 +11996,6 @@
     "source": "LinkedIn",
     "category": "Project Management",
     "country": "Canada",
-    "first_seen": "2026-11-18T12:00:00+00:00",
-    "last_seen": "2026-11-18T16:21:14.560731+00:00"
-  },
-  {
-    "id": "li:4491867021",
-    "company": "KCH Transportation",
-    "title": "Operations Intern",
-    "location": "Chattanooga, TN",
-    "url": "https://www.linkedin.com/jobs/view/operations-intern-at-kch-transportation-4491867021",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
     "first_seen": "2026-11-18T12:00:00+00:00",
     "last_seen": "2026-11-18T16:21:14.560731+00:00"
   }
