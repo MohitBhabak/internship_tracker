@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4501592501",
+    "company": "Pinterest",
+    "title": "Product Manager Intern 2027 (USA)",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/product-manager-intern-2027-usa-at-pinterest-4501592501",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-12T12:00:00+00:00",
+    "last_seen": "2026-12-12T07:00:49.887185+00:00"
+  },
+  {
     "id": "li:4500557331",
     "company": "NVIDIA",
     "title": "AI Operations Technical Program Management Intern - Summer 2027",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-19T00:10:11.292921+00:00",
     "last_seen": "2026-11-19T00:10:11.292894+00:00"
-  },
-  {
-    "id": "wd:axos.wd5.myworkdayjobs.com:job/HQ---San-Diego-CA/Product-Intern_JR5648",
-    "company": "Axos",
-    "title": "Product Intern",
-    "location": "HQ - San Diego, CA",
-    "url": "https://axos.wd5.myworkdayjobs.com/en-US/Axos/job/HQ---San-Diego-CA/Product-Intern_JR5648",
-    "source": "Workday",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-18T22:31:22.234677+00:00",
-    "last_seen": "2026-11-18T22:31:22.234654+00:00"
   }
 ]
