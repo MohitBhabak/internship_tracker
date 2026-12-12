@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:generalmotors.wd5.myworkdayjobs.com:job/GM-Global-Technical-Center---Cole-Engineering-Center-Podium/XMLNAME-2027-Summer-Intern---Warehouse-Operations-Intern_JR-202619684",
+    "company": "Generalmotors",
+    "title": "2027 Summer Intern - Warehouse Operations Intern",
+    "location": "3 Locations",
+    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/GM-Global-Technical-Center---Cole-Engineering-Center-Podium/XMLNAME-2027-Summer-Intern---Warehouse-Operations-Intern_JR-202619684",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-12T18:01:24.742352+00:00",
+    "last_seen": "2026-12-12T18:01:24.742289+00:00"
+  },
+  {
     "id": "li:4499574023",
     "company": "Blue Ventis",
     "title": "Manufacturing Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-19T12:00:00+00:00",
     "last_seen": "2026-11-19T05:40:19.569070+00:00"
-  },
-  {
-    "id": "li:4492274451",
-    "company": "Lucid Software",
-    "title": "Product Management Internship - Summer 2027",
-    "location": "Salt Lake City, UT",
-    "url": "https://www.linkedin.com/jobs/view/product-management-internship-summer-2027-at-lucid-software-4492274451",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-19T12:00:00+00:00",
-    "last_seen": "2026-11-19T04:33:08.754575+00:00"
   }
 ]
