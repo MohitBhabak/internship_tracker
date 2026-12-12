@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4501594387",
+    "company": "BioSpace",
+    "title": "Intern, Regulatory Project Management",
+    "location": "San Rafael, CA",
+    "url": "https://www.linkedin.com/jobs/view/intern-regulatory-project-management-at-biospace-4501594387",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-12T12:00:00+00:00",
+    "last_seen": "2026-12-12T06:00:38.547274+00:00"
+  },
+  {
     "id": "li:4501594349",
     "company": "BioSpace",
     "title": "Undergrad Intern - Biosimilar GMAT Program Management (Summer 2027)",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-18T18:01:27.315667+00:00",
     "last_seen": "2026-11-18T18:01:27.315646+00:00"
-  },
-  {
-    "id": "wd:crowdstrike.wd5.myworkdayjobs.com:job/USA---Sunnyvale-CA/MBA-Product-Manager-Intern_R30957",
-    "company": "CrowdStrike",
-    "title": "MBA Product Manager Intern",
-    "location": "2 Locations",
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/MBA-Product-Manager-Intern_R30957",
-    "source": "Workday",
-    "category": "Product Management (PM)",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-18T17:21:24.678536+00:00",
-    "last_seen": "2026-11-18T17:21:24.678513+00:00"
   }
 ]
