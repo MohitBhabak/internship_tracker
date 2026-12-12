@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4500531498",
+    "company": "Atoms",
+    "title": "MBA Technical Strategy and Operations Intern",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/mba-technical-strategy-and-operations-intern-at-atoms-4500531498",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-12T12:00:00+00:00",
+    "last_seen": "2026-12-12T00:20:43.984207+00:00"
+  },
+  {
+    "id": "g:pinterest:8443069",
+    "company": "Pinterest",
+    "title": "Product Manager Intern 2027 (USA)",
+    "location": "San Francisco, CA, US",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
+    "source": "ATS",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-12T00:20:42.166758+00:00",
+    "last_seen": "2026-12-12T00:20:42.166758+00:00"
+  },
+  {
     "id": "simplify:space kinetic:software engineering development program intern - 3 months - path to hire:el segundo, ca",
     "company": "Space Kinetic",
     "title": "Software Engineering Development Program Intern - 3 Months - Path to Hire",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-18T12:00:00+00:00",
     "last_seen": "2026-11-18T23:20:46.121761+00:00"
-  },
-  {
-    "id": "li:4492231162",
-    "company": "iCapital",
-    "title": "Transactional Operations - Summer 2027 Intern",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/transactional-operations-summer-2027-intern-at-icapital-4492231162",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-18T12:00:00+00:00",
-    "last_seen": "2026-11-18T23:10:33.678595+00:00"
-  },
-  {
-    "id": "li:4492228030",
-    "company": "Republic Finance",
-    "title": "Branch Operations Intern",
-    "location": "Greenville, NC",
-    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4492228030",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-18T12:00:00+00:00",
-    "last_seen": "2026-11-18T23:10:33.678595+00:00"
   }
 ]
