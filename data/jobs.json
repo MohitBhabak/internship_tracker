@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4500557331",
+    "company": "NVIDIA",
+    "title": "AI Operations Technical Program Management Intern - Summer 2027",
+    "location": "Santa Clara, CA",
+    "url": "https://www.linkedin.com/jobs/view/ai-operations-technical-program-management-intern-summer-2027-at-nvidia-4500557331",
+    "source": "LinkedIn",
+    "category": "Technical Program Management (TPM)",
+    "country": "United States",
+    "first_seen": "2026-12-12T12:00:00+00:00",
+    "last_seen": "2026-12-12T06:40:21.871302+00:00"
+  },
+  {
+    "id": "li:4500552519",
+    "company": "NVIDIA",
+    "title": "Technical Program Management Intern, Tools Automation and Agentic Workflows - Summer 2027",
+    "location": "Santa Clara, CA",
+    "url": "https://www.linkedin.com/jobs/view/technical-program-management-intern-tools-automation-and-agentic-workflows-summer-2027-at-nvidia-4500552519",
+    "source": "LinkedIn",
+    "category": "Technical Program Management (TPM)",
+    "country": "United States",
+    "first_seen": "2026-12-12T12:00:00+00:00",
+    "last_seen": "2026-12-12T06:40:21.871302+00:00"
+  },
+  {
     "id": "li:4500537691",
     "company": "Ascension",
     "title": "Business Intern - Project Coordinator",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-18T22:31:22.234677+00:00",
     "last_seen": "2026-11-18T22:31:22.234654+00:00"
-  },
-  {
-    "id": "wd:target.wd5.myworkdayjobs.com:job/1-Walker-Way-West-JeffersonOH-43162-9406/Operations-Manager-Intern--Starting-Summer-2027--Regional-Distribution-Center--West-Jefferson--OH_R0000450139",
-    "company": "Target",
-    "title": "Operations Manager Intern (Starting Summer 2027) Regional Distribution Center, West Jefferson, OH",
-    "location": "1 Walker Way, West Jefferson,OH 43162-9406",
-    "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/1-Walker-Way-West-JeffersonOH-43162-9406/Operations-Manager-Intern--Starting-Summer-2027--Regional-Distribution-Center--West-Jefferson--OH_R0000450139",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-18T21:41:11.829911+00:00",
-    "last_seen": "2026-11-18T21:41:11.829891+00:00"
-  },
-  {
-    "id": "wd:mymvw.wd5.myworkdayjobs.com:job/MVW-Headquarters/Corporate-Intern-Information-Technology-Project-Management_JR96090",
-    "company": "Mymvw",
-    "title": "Corporate Intern-Information Technology Project Management",
-    "location": "MVW Headquarters",
-    "url": "https://mymvw.wd5.myworkdayjobs.com/en-US/mvw/job/MVW-Headquarters/Corporate-Intern-Information-Technology-Project-Management_JR96090",
-    "source": "Workday",
-    "category": "Project Management",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-18T19:31:45.266176+00:00",
-    "last_seen": "2026-11-18T19:31:45.266134+00:00"
   }
 ]
