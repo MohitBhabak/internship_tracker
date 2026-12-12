@@ -144,6 +144,18 @@
     "last_seen": "2026-12-12T00:20:43.984207+00:00"
   },
   {
+    "id": "wd:parsons.wd5.myworkdayjobs.com:job/US---Remote-Any-Location/Business-Intern---Project-Management--Winter-2026-_R189560",
+    "company": "Parsons",
+    "title": "Business Intern - Project Management (Winter 2026)",
+    "location": "",
+    "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Business-Intern---Project-Management--Winter-2026-_R189560",
+    "source": "Workday",
+    "category": "Project Management",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-12T09:40:43.679876+00:00",
+    "last_seen": "2026-12-12T09:40:43.679876+00:00"
+  },
+  {
     "id": "simplify:pinterest:product manager intern:sf",
     "company": "Pinterest",
     "title": "Product Manager Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-19T01:36:53.665840+00:00",
     "last_seen": "2026-11-28T01:36:53.665810+00:00"
-  },
-  {
-    "id": "simplify:lucid:product management intern:raleigh, nc",
-    "company": "Lucid",
-    "title": "Product Management Intern",
-    "location": "Raleigh, NC",
-    "url": "https://job-boards.greenhouse.io/lucidsoftware/jobs/6239818004?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-19T00:10:11.293123+00:00",
-    "last_seen": "2026-11-19T00:10:11.292894+00:00"
   }
 ]
