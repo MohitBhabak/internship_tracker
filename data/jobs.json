@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4500537691",
+    "company": "Ascension",
+    "title": "Business Intern - Project Coordinator",
+    "location": "St Louis, MO",
+    "url": "https://www.linkedin.com/jobs/view/business-intern-project-coordinator-at-ascension-4500537691",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-12T12:00:00+00:00",
+    "last_seen": "2026-12-12T06:20:27.801815+00:00"
+  },
+  {
     "id": "li:4501594387",
     "company": "BioSpace",
     "title": "Intern, Regulatory Project Management",
@@ -11986,17 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-18T19:31:45.266176+00:00",
     "last_seen": "2026-11-18T19:31:45.266134+00:00"
-  },
-  {
-    "id": "wd:astrazeneca.wd3.myworkdayjobs.com:job/US---Gaithersburg---MD/Portfolio--Capacity---AI-Enabled-Business-Operations-Intern_R-264635",
-    "company": "Astrazeneca",
-    "title": "Portfolio, Capacity & AI-Enabled Business Operations Intern",
-    "location": "US - Gaithersburg - MD",
-    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Gaithersburg---MD/Portfolio--Capacity---AI-Enabled-Business-Operations-Intern_R-264635",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-18T18:01:27.315667+00:00",
-    "last_seen": "2026-11-18T18:01:27.315646+00:00"
   }
 ]
