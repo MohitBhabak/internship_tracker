@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4500905068",
+    "company": "Coastal Elite Pro",
+    "title": "Logistics Operations Management Trainee",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/logistics-operations-management-trainee-at-coastal-elite-pro-4500905068",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-13T12:00:00+00:00",
+    "last_seen": "2026-12-13T13:40:18.482208+00:00"
+  },
+  {
     "id": "li:4459838629",
     "company": "Vertiv",
     "title": "Operations Intern Associate I (Summer 2027)",
@@ -70,6 +82,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-12T18:01:24.742352+00:00",
     "last_seen": "2026-12-12T18:01:24.742289+00:00"
+  },
+  {
+    "id": "li:4499585133",
+    "company": "TD SYNNEX North America",
+    "title": "Summer 2027 Internship Program | Commercial, High Growth Track: • Sales • Marketing • Vendor Management • Business Development • Product Management • Data Analytics",
+    "location": "Greenville, SC",
+    "url": "https://www.linkedin.com/jobs/view/summer-2027-internship-program-commercial-high-growth-track-%E2%80%A2-sales-%E2%80%A2-marketing-%E2%80%A2-vendor-management-%E2%80%A2-business-development-%E2%80%A2-product-management-%E2%80%A2-data-analytics-at-td-synnex-north-america-4499585133",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-12T12:00:00+00:00",
+    "last_seen": "2026-12-13T13:40:18.482208+00:00"
   },
   {
     "id": "li:4499568010",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-19T12:00:00+00:00",
     "last_seen": "2026-11-19T18:20:38.092931+00:00"
-  },
-  {
-    "id": "li:4492472503",
-    "company": "Viasat",
-    "title": "Program Management Intern",
-    "location": "Duluth, GA",
-    "url": "https://www.linkedin.com/jobs/view/program-management-intern-at-viasat-4492472503",
-    "source": "LinkedIn",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-19T12:00:00+00:00",
-    "last_seen": "2026-11-19T18:11:03.856589+00:00"
-  },
-  {
-    "id": "li:4491618487",
-    "company": "TechMore",
-    "title": "Packaging Operations Intern",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/packaging-operations-intern-at-techmore-4491618487",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-19T12:00:00+00:00",
-    "last_seen": "2026-11-19T17:21:05.000112+00:00"
   }
 ]
