@@ -1,5 +1,17 @@
 [
   {
+    "id": "a:clera:027793ae-6421-4eed-b57f-f2a7ff181696",
+    "company": "Clera",
+    "title": "Operations Intern",
+    "location": "remote",
+    "url": "https://jobs.ashbyhq.com/Clera/027793ae-6421-4eed-b57f-f2a7ff181696",
+    "source": "ATS",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-13T17:10:25.012522+00:00",
+    "last_seen": "2026-12-13T17:10:25.012522+00:00"
+  },
+  {
     "id": "li:4499555960",
     "company": "Vantatel",
     "title": "Product Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-19T12:00:00+00:00",
     "last_seen": "2026-11-19T22:30:42.102158+00:00"
-  },
-  {
-    "id": "li:4483066640",
-    "company": "BAE Systems, Inc.",
-    "title": "Business Operations Intern II (Fall 2026 - Spring 2027) Part-Time",
-    "location": "Reston, VA",
-    "url": "https://www.linkedin.com/jobs/view/business-operations-intern-ii-fall-2026-spring-2027-part-time-at-bae-systems-inc-4483066640",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-19T12:00:00+00:00",
-    "last_seen": "2026-11-19T19:40:39.481460+00:00"
   }
 ]
