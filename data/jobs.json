@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:graco.wd501.myworkdayjobs.com:job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering--Operational-Technology--Co-op--January---August-2027-_R0023574",
+    "company": "Graco",
+    "title": "Manufacturing Operation Technology Co-op (May- December 2027)",
+    "location": "Rogers, Minnesota, USA (David Koch Center)",
+    "url": "https://graco.wd501.myworkdayjobs.com/en-US/Graco_Careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering--Operational-Technology--Co-op--January---August-2027-_R0023574",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-14T16:31:24.552587+00:00",
+    "last_seen": "2026-12-14T16:31:24.552559+00:00"
+  },
+  {
     "id": "simplify:royal bank of canada:product management analyst intern - chief data office:toronto, on, canada",
     "company": "Royal Bank of Canada",
     "title": "Product Management Analyst Intern - Chief Data Office",
@@ -58,6 +70,18 @@
     "country": "Canada",
     "first_seen": "2026-12-14T14:11:07.758423+00:00",
     "last_seen": "2026-12-14T14:11:07.758398+00:00"
+  },
+  {
+    "id": "li:4499996870",
+    "company": "United Educators",
+    "title": "Product Management Intern",
+    "location": "Bethesda, MD",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-united-educators-4499996870",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-14T12:00:00+00:00",
+    "last_seen": "2026-12-14T16:30:46.000639+00:00"
   },
   {
     "id": "li:4500301692",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-20T12:00:00+00:00",
     "last_seen": "2026-11-20T16:41:07.279239+00:00"
-  },
-  {
-    "id": "li:4492953296",
-    "company": "AriensCo",
-    "title": "Product Management Intern",
-    "location": "Brillion, WI",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-ariensco-4492953296",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-20T12:00:00+00:00",
-    "last_seen": "2026-11-20T16:30:27.517414+00:00"
-  },
-  {
-    "id": "li:4491948020",
-    "company": "Brackwell Hiring Network",
-    "title": "Technical Operations Packaging Co-Op",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/technical-operations-packaging-co-op-at-brackwell-hiring-network-4491948020",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-20T12:00:00+00:00",
-    "last_seen": "2026-11-20T16:30:27.517414+00:00"
   }
 ]
