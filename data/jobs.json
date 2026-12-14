@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4501946325",
+    "company": "RBC",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Business Support, 4 Months",
+    "location": "Halifax, Nova Scotia, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/2027-summer-student-opportunities-technology-operations-business-support-4-months-at-rbc-4501946325",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-14T12:00:00+00:00",
+    "last_seen": "2026-12-14T10:00:36.963771+00:00"
+  },
+  {
+    "id": "li:4501946294",
+    "company": "RBC",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Business Support, 8-12 Months",
+    "location": "Vancouver, British Columbia, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/2027-summer-student-opportunities-technology-operations-business-support-8-12-months-at-rbc-4501946294",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-14T12:00:00+00:00",
+    "last_seen": "2026-12-14T10:00:36.963771+00:00"
+  },
+  {
     "id": "li:4499944407",
     "company": "Talentrift",
     "title": "Product Management Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-20T12:00:00+00:00",
     "last_seen": "2026-11-20T00:20:38.053799+00:00"
-  },
-  {
-    "id": "simplify:plains all american pipeline:operations management system intern - digital & ai innovation:houston, tx",
-    "company": "Plains All American Pipeline",
-    "title": "Operations Management System Intern - Digital & AI Innovation",
-    "location": "Houston, TX",
-    "url": "https://plains.wd1.myworkdayjobs.com/plains/job/Houston-TX/Intern--Operations-Management-System--Digital---AI-Innovation_R0015266-1?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-20T10:40:16.090422+00:00",
-    "last_seen": "2026-11-24T10:40:16.090390+00:00"
-  },
-  {
-    "id": "simplify:cas:chemist intern - content operations:columbus, oh",
-    "company": "CAS",
-    "title": "Chemist Intern - Content Operations",
-    "location": "Columbus, OH",
-    "url": "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=edd053a0-276c-4c40-895a-a28c09759e93&utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-20T08:10:11.563021+00:00",
-    "last_seen": "2026-11-20T08:10:11.562798+00:00"
   }
 ]
