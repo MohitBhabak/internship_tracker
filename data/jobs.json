@@ -1,5 +1,17 @@
 [
   {
+    "id": "simplify:hightower advisors:enterprise data governance and operations intern:chicago, il",
+    "company": "HighTower Advisors",
+    "title": "Enterprise Data Governance and Operations Intern",
+    "location": "Chicago, IL",
+    "url": "https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-14T18:40:15.570574+00:00",
+    "last_seen": "2026-12-14T18:40:15.570541+00:00"
+  },
+  {
     "id": "wd:archgroup.wd1.myworkdayjobs.com:job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1139",
     "company": "Archgroup",
     "title": "Digital Product Management UI/UX Intern",
@@ -142,6 +154,18 @@
     "country": "Canada",
     "first_seen": "2026-12-14T14:11:07.758423+00:00",
     "last_seen": "2026-12-14T14:11:07.758398+00:00"
+  },
+  {
+    "id": "li:4502216831",
+    "company": "ProCogia",
+    "title": "Product Management Intern",
+    "location": "Vancouver, British Columbia, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/product-management-intern-at-procogia-4502216831",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "Canada",
+    "first_seen": "2026-12-14T12:00:00+00:00",
+    "last_seen": "2026-12-14T18:40:23.027884+00:00"
   },
   {
     "id": "li:4501254899",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-20T12:00:00+00:00",
     "last_seen": "2026-11-20T22:30:24.002306+00:00"
-  },
-  {
-    "id": "li:4492995433",
-    "company": "Method",
-    "title": "Residency Internship Program - Product Management",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/residency-internship-program-product-management-at-method-4492995433",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-20T12:00:00+00:00",
-    "last_seen": "2026-11-20T20:51:09.513491+00:00"
-  },
-  {
-    "id": "li:4492976952",
-    "company": "Method",
-    "title": "Residency Internship Program - Product Management",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/residency-internship-program-product-management-at-method-4492976952",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-20T12:00:00+00:00",
-    "last_seen": "2026-11-20T20:51:09.513491+00:00"
   }
 ]
