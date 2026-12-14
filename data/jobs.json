@@ -1,5 +1,29 @@
 [
   {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773",
+    "company": "Rbc",
+    "title": "2027 Summer - CDO, Product Management Analyst Intern (4 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "Canada",
+    "first_seen": "2026-12-14T14:11:07.758598+00:00",
+    "last_seen": "2026-12-14T14:11:07.758398+00:00"
+  },
+  {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1",
+    "company": "Rbc",
+    "title": "2027 Summer - CDO, Product Management Analyst Intern (4 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "Canada",
+    "first_seen": "2026-12-14T14:11:07.758423+00:00",
+    "last_seen": "2026-12-14T14:11:07.758398+00:00"
+  },
+  {
     "id": "li:4499984623",
     "company": "Stratagem One",
     "title": "Supply Chain & Operations Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-20T12:00:00+00:00",
     "last_seen": "2026-11-20T13:10:27.345510+00:00"
-  },
-  {
-    "id": "li:4464428977",
-    "company": "Merck",
-    "title": "2027 Future Talent Program - Global Supplier Management Group Business Ops - Co-op",
-    "location": "Rahway, NJ",
-    "url": "https://www.linkedin.com/jobs/view/2027-future-talent-program-global-supplier-management-group-business-ops-co-op-at-merck-4464428977",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-20T12:00:00+00:00",
-    "last_seen": "2026-11-20T12:40:45.436812+00:00"
-  },
-  {
-    "id": "li:4459633397",
-    "company": "Precision Castparts",
-    "title": "Manufacturing Operations Co-Op",
-    "location": "Groton, CT",
-    "url": "https://www.linkedin.com/jobs/view/manufacturing-operations-co-op-at-precision-castparts-4459633397",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-20T12:00:00+00:00",
-    "last_seen": "2026-11-20T11:40:21.473021+00:00"
   }
 ]
