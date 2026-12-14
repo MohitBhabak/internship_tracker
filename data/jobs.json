@@ -1,5 +1,17 @@
 [
   {
+    "id": "simplify:procogia:product management intern:vancouver, bc, canada",
+    "company": "ProCogia",
+    "title": "Product Management Intern",
+    "location": "Vancouver, BC, Canada",
+    "url": "https://procogia.com/about-us/careers/?gh_jid=5510009008&utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "Canada",
+    "first_seen": "2026-12-14T23:40:16.782230+00:00",
+    "last_seen": "2026-12-14T23:40:16.782201+00:00"
+  },
+  {
     "id": "wd:adobe.wd5.myworkdayjobs.com:job/Seattle/XMLNAME-2027-Intern---Design-Program-Manager--Internal-Communications_R173608",
     "company": "Adobe",
     "title": "2027 Intern - Design Program Manager, Internal Communications",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-20T14:11:19.038230+00:00",
     "last_seen": "2026-11-20T14:11:19.038204+00:00"
-  },
-  {
-    "id": "li:4493207520",
-    "company": "Genentech",
-    "title": "Summer 2027 - Genentech Community College Internship Program - Operations",
-    "location": "South San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/summer-2027-genentech-community-college-internship-program-operations-at-genentech-4493207520",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-20T12:00:00+00:00",
-    "last_seen": "2026-11-21T17:20:31.835350+00:00"
   }
 ]
