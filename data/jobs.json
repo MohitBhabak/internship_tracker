@@ -48,6 +48,54 @@
     "last_seen": "2026-12-14T02:30:26.168773+00:00"
   },
   {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Business-Support--8-12-Months_R-0000194784-1",
+    "company": "Rbc",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Business Support, 8-12 Months",
+    "location": "2 Locations",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Business-Support--8-12-Months_R-0000194784-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-14T06:31:02.316920+00:00",
+    "last_seen": "2026-12-14T06:31:02.316670+00:00"
+  },
+  {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Business-Support--8-12-Months_R-0000194784",
+    "company": "Rbc",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Business Support, 8-12 Months",
+    "location": "2 Locations",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Business-Support--8-12-Months_R-0000194784",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-14T06:31:02.316899+00:00",
+    "last_seen": "2026-12-14T06:31:02.316670+00:00"
+  },
+  {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Business-Support--4-Months_R-0000194828-1",
+    "company": "Rbc",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Business Support, 4 Months",
+    "location": "5 Locations",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Business-Support--4-Months_R-0000194828-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-14T06:31:02.316873+00:00",
+    "last_seen": "2026-12-14T06:31:02.316670+00:00"
+  },
+  {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Business-Support--4-Months_R-0000194828",
+    "company": "Rbc",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Business Support, 4 Months",
+    "location": "5 Locations",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Business-Support--4-Months_R-0000194828",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-14T06:31:02.316698+00:00",
+    "last_seen": "2026-12-14T06:31:02.316670+00:00"
+  },
+  {
     "id": "a:clera:027793ae-6421-4eed-b57f-f2a7ff181696",
     "company": "Clera",
     "title": "Operations Intern",
@@ -11950,53 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-20T05:21:09.388407+00:00",
     "last_seen": "2026-11-22T05:21:09.388386+00:00"
-  },
-  {
-    "id": "simplify:csaa insurance group:product strategy & development intern:arizona",
-    "company": "CSAA Insurance Group",
-    "title": "Product Strategy & Development Intern",
-    "location": "Arizona",
-    "url": "https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Arizona---Home-Teleworkers/PS-D-Innovation-Intern_R8004?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-20T03:10:16.440467+00:00",
-    "last_seen": "2026-11-23T03:10:16.440441+00:00"
-  },
-  {
-    "id": "simplify:state street:product internship - data intelligence:cambridge, ma",
-    "company": "State Street",
-    "title": "Product Internship - Data Intelligence",
-    "location": "Cambridge, MA",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/State-Street-Product-Team---Data-Intelligence---2027-Summer-Internship_R-801340?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-20T01:10:15.162100+00:00",
-    "last_seen": "2026-11-28T01:10:15.161848+00:00"
-  },
-  {
-    "id": "wd:leidos.wd5.myworkdayjobs.com:job/Shiloh-IL/Network-Engineering---Operations-Intern_R-00197385",
-    "company": "Leidos",
-    "title": "Network Engineering & Operations Intern",
-    "location": "Shiloh, IL",
-    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Shiloh-IL/Network-Engineering---Operations-Intern_R-00197385",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-19T19:01:25.868500+00:00",
-    "last_seen": "2026-11-19T19:01:25.868476+00:00"
-  },
-  {
-    "id": "wd:xcelenergy.wd1.myworkdayjobs.com:job/Brighton-CO-80601/Gas-Operations-Technical-Specialist-Trainee_JR117572-1",
-    "company": "Xcelenergy",
-    "title": "Gas Operations Technical Specialist Trainee",
-    "location": "Brighton, CO, 80601",
-    "url": "https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Brighton-CO-80601/Gas-Operations-Technical-Specialist-Trainee_JR117572-1",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-19T18:40:56.688029+00:00",
-    "last_seen": "2026-11-19T18:40:56.688007+00:00"
   }
 ]
