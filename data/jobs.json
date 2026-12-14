@@ -1,5 +1,17 @@
 [
   {
+    "id": "simplify:royal bank of canada:product management analyst intern - chief data office:toronto, on, canada",
+    "company": "Royal Bank of Canada",
+    "title": "Product Management Analyst Intern - Chief Data Office",
+    "location": "Toronto, ON, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "Canada",
+    "first_seen": "2026-12-14T16:10:22.329535+00:00",
+    "last_seen": "2026-12-14T16:10:22.329496+00:00"
+  },
+  {
     "id": "simplify:royal bank of canada:product management analyst intern - cdo:toronto, on, canada",
     "company": "Royal Bank of Canada",
     "title": "Product Management Analyst Intern - CDO",
@@ -46,6 +58,18 @@
     "country": "Canada",
     "first_seen": "2026-12-14T14:11:07.758423+00:00",
     "last_seen": "2026-12-14T14:11:07.758398+00:00"
+  },
+  {
+    "id": "li:4501992265",
+    "company": "RBC",
+    "title": "2027 Summer - CDO, Product Management Analyst Intern (4 Months)",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/2027-summer-cdo-product-management-analyst-intern-4-months-at-rbc-4501992265",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "Canada",
+    "first_seen": "2026-12-14T12:00:00+00:00",
+    "last_seen": "2026-12-14T16:10:30.295179+00:00"
   },
   {
     "id": "li:4499997170",
@@ -11974,29 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-11-20T12:00:00+00:00",
     "last_seen": "2026-11-20T15:50:30.405514+00:00"
-  },
-  {
-    "id": "li:4466241175",
-    "company": "J.B. Hunt Transport Services, Inc.",
-    "title": "Operations Internship, Fall 2026",
-    "location": "Akron, OH",
-    "url": "https://www.linkedin.com/jobs/view/operations-internship-fall-2026-at-j-b-hunt-transport-services-inc-4466241175",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-20T12:00:00+00:00",
-    "last_seen": "2026-11-20T15:20:44.631621+00:00"
-  },
-  {
-    "id": "li:4491942057",
-    "company": "Novareth",
-    "title": "Project Management Intern",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-novareth-4491942057",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-20T12:00:00+00:00",
-    "last_seen": "2026-11-20T15:20:44.631621+00:00"
   }
 ]
