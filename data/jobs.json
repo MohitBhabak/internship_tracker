@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4499944407",
+    "company": "Talentrift",
+    "title": "Product Management Intern",
+    "location": "Mequon, WI",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-talentrift-4499944407",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-14T12:00:00+00:00",
+    "last_seen": "2026-12-14T08:10:33.596687+00:00"
+  },
+  {
     "id": "li:4501912955",
     "company": "IG Wealth Management",
     "title": "Summer Intern 2027 - Operations Support Services (Winnipeg Office)",
@@ -46,6 +58,30 @@
     "country": "United States",
     "first_seen": "2026-12-14T12:00:00+00:00",
     "last_seen": "2026-12-14T02:30:26.168773+00:00"
+  },
+  {
+    "id": "simplify:invenergy:data engineer intern - operations engineering:chicago, il",
+    "company": "Invenergy",
+    "title": "Data Engineer Intern - Operations Engineering",
+    "location": "Chicago, IL",
+    "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-14T08:10:23.595508+00:00",
+    "last_seen": "2026-12-14T08:10:23.595303+00:00"
+  },
+  {
+    "id": "simplify:royal bank of canada:technical operations co-op - pco national office:4 locationsmontreal, qc, canada · toronto, on, canada · mississauga, on, canada · vancouver, bc, canada",
+    "company": "Royal Bank of Canada",
+    "title": "Technical Operations Co-op - PCO National Office",
+    "location": "4 locationsMontreal, QC, Canada · Toronto, ON, Canada · Mississauga, ON, Canada · Vancouver, BC, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027--PCO-National-Office---Technical-Operations_R-0000190455-2?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-14T08:10:23.595334+00:00",
+    "last_seen": "2026-12-14T08:10:23.595303+00:00"
   },
   {
     "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Business-Support--8-12-Months_R-0000194784-1",
@@ -11962,41 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-20T08:10:11.563021+00:00",
     "last_seen": "2026-11-20T08:10:11.562798+00:00"
-  },
-  {
-    "id": "simplify:cas:product management intern:columbus, oh",
-    "company": "CAS",
-    "title": "Product Management Intern",
-    "location": "Columbus, OH",
-    "url": "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=446d0048-3a4f-48d6-afd7-7cc59e589336&utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-20T08:10:11.563003+00:00",
-    "last_seen": "2026-11-20T08:10:11.562798+00:00"
-  },
-  {
-    "id": "simplify:cas:product management in ai for chemistry fellow:columbus, oh",
-    "company": "CAS",
-    "title": "Product Management in AI for Chemistry Fellow",
-    "location": "Columbus, OH",
-    "url": "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f0600bf5-5242-4565-9d1a-021544b8fca1&utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-20T08:10:11.562830+00:00",
-    "last_seen": "2026-11-20T08:10:11.562798+00:00"
-  },
-  {
-    "id": "wd:trimble.wd1.myworkdayjobs.com:job/US---CO-Westminster/Program-Management-Analyst-Intern_R58472",
-    "company": "Trimble",
-    "title": "Program Management Analyst Intern",
-    "location": "US - CO, Westminster",
-    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Program-Management-Analyst-Intern_R58472",
-    "source": "Workday",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-20T05:21:09.388407+00:00",
-    "last_seen": "2026-11-22T05:21:09.388386+00:00"
   }
 ]
