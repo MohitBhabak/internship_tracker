@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:archgroup.wd1.myworkdayjobs.com:job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1139",
+    "company": "Archgroup",
+    "title": "Digital Product Management UI/UX Intern",
+    "location": "Greensboro, NC United States of America",
+    "url": "https://archgroup.wd1.myworkdayjobs.com/en-US/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1139",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-14T18:31:23.230826+00:00",
+    "last_seen": "2026-12-14T18:31:23.230801+00:00"
+  },
+  {
     "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-2",
     "company": "Rbc",
     "title": "2027 Summer Student Opportunities Technology & Operations - Data Specialists, 4-12 months",
@@ -130,6 +142,18 @@
     "country": "Canada",
     "first_seen": "2026-12-14T14:11:07.758423+00:00",
     "last_seen": "2026-12-14T14:11:07.758398+00:00"
+  },
+  {
+    "id": "li:4501254899",
+    "company": "Sierra Madre Golf",
+    "title": "Part-Time Operations Intern",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/part-time-operations-intern-at-sierra-madre-golf-4501254899",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-14T12:00:00+00:00",
+    "last_seen": "2026-12-14T18:30:47.618993+00:00"
   },
   {
     "id": "li:4500308974",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-20T12:00:00+00:00",
     "last_seen": "2026-11-20T20:51:09.513491+00:00"
-  },
-  {
-    "id": "li:4492993567",
-    "company": "Method",
-    "title": "Residency Internship Program - Program Management",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/residency-internship-program-program-management-at-method-4492993567",
-    "source": "LinkedIn",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-20T12:00:00+00:00",
-    "last_seen": "2026-11-20T20:01:16.491686+00:00"
-  },
-  {
-    "id": "li:4492985730",
-    "company": "Method",
-    "title": "Residency Internship Program - Program Management",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/residency-internship-program-program-management-at-method-4492985730",
-    "source": "LinkedIn",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-20T12:00:00+00:00",
-    "last_seen": "2026-11-20T19:50:32.923084+00:00"
   }
 ]
