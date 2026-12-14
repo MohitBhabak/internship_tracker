@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:adobe.wd5.myworkdayjobs.com:job/Seattle/XMLNAME-2027-Intern---Design-Program-Manager--Internal-Communications_R173608",
+    "company": "Adobe",
+    "title": "2027 Intern - Design Program Manager, Internal Communications",
+    "location": "2 Locations",
+    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-Intern---Design-Program-Manager--Internal-Communications_R173608",
+    "source": "Workday",
+    "category": "Other",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-14T19:41:01.453302+00:00",
+    "last_seen": "2026-12-14T19:41:01.453279+00:00"
+  },
+  {
     "id": "simplify:hightower advisors:enterprise data governance and operations intern:chicago, il",
     "company": "HighTower Advisors",
     "title": "Enterprise Data Governance and Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-20T12:00:00+00:00",
     "last_seen": "2026-11-20T23:20:43.842690+00:00"
-  },
-  {
-    "id": "li:4493207540",
-    "company": "FreshDirect",
-    "title": "Product Intern",
-    "location": "Bronx, NY",
-    "url": "https://www.linkedin.com/jobs/view/product-intern-at-freshdirect-4493207540",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-20T12:00:00+00:00",
-    "last_seen": "2026-11-20T23:01:14.966296+00:00"
   }
 ]
