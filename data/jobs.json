@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:flextronics.wd1.myworkdayjobs.com:job/USA-TX-Austin/Sales-Ops-Co-Op_WD236826",
+    "company": "Flextronics",
+    "title": "Sales Ops Co-Op",
+    "location": "USA, TX, Austin",
+    "url": "https://flextronics.wd1.myworkdayjobs.com/en-US/Careers/job/USA-TX-Austin/Sales-Ops-Co-Op_WD236826",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-15T15:20:55.663341+00:00",
+    "last_seen": "2026-12-15T15:20:55.663313+00:00"
+  },
+  {
     "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CRE--Financial-Operations-Intern--4-Months-_R-0000195151",
     "company": "Rbc",
     "title": "2027 Summer - CRE, Financial Operations Intern (4 Months)",
@@ -250,6 +262,18 @@
     "country": "Canada",
     "first_seen": "2026-12-14T14:11:07.758423+00:00",
     "last_seen": "2026-12-14T14:11:07.758398+00:00"
+  },
+  {
+    "id": "li:4502244277",
+    "company": "Bird Construction",
+    "title": "Student Project Coordinator",
+    "location": "Vancouver, British Columbia, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/student-project-coordinator-at-bird-construction-4502244277",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "Canada",
+    "first_seen": "2026-12-14T12:00:00+00:00",
+    "last_seen": "2026-12-15T15:20:20.026942+00:00"
   },
   {
     "id": "li:4502264021",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-20T23:40:15.636132+00:00",
     "last_seen": "2026-11-20T23:40:15.636099+00:00"
-  },
-  {
-    "id": "wd:modernatx.wd1.myworkdayjobs.com:job/Cambridge-Massachusetts/XMLNAME-2027-Intern--TMF-Systems---Operations_R20220",
-    "company": "Modernatx",
-    "title": "2027 Intern, TMF Systems & Operations",
-    "location": "",
-    "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--TMF-Systems---Operations_R20220",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-20T19:21:53.503613+00:00",
-    "last_seen": "2026-11-20T19:21:53.503408+00:00"
-  },
-  {
-    "id": "wd:aaaie.wd1.myworkdayjobs.com:job/Arizona---Home-Teleworkers/PS-D-Innovation-Intern_R8004",
-    "company": "Aaaie",
-    "title": "Product Strategy & Development Intern",
-    "location": "Arizona - Home Teleworkers",
-    "url": "https://aaaie.wd1.myworkdayjobs.com/en-US/CSAACareers2/job/Arizona---Home-Teleworkers/PS-D-Innovation-Intern_R8004",
-    "source": "Workday",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-20T19:21:53.503437+00:00",
-    "last_seen": "2026-11-20T19:21:53.503408+00:00"
   }
 ]
