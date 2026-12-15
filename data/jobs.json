@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:astrazeneca.wd3.myworkdayjobs.com:job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Lab-Operations---Insights-Intern_R-266653",
+    "company": "Astrazeneca",
+    "title": "Summer 2027 Lab Operations & Insights Intern",
+    "location": "US - Cambridge Kendall SQ - MA",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Lab-Operations---Insights-Intern_R-266653",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-15T22:30:54.343874+00:00",
+    "last_seen": "2026-12-15T22:30:54.343849+00:00"
+  },
+  {
     "id": "wd:msd.wd5.myworkdayjobs.com:job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---3DT-Operations---Co-op_R416101",
     "company": "Msd",
     "title": "2027 Future Talent Program - 3DT Operations - Co-op",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-21T12:00:00+00:00",
     "last_seen": "2026-11-21T23:00:41.950261+00:00"
-  },
-  {
-    "id": "li:4491986906",
-    "company": "REGENT",
-    "title": "Program Management Intern",
-    "location": "North Kingstown, RI",
-    "url": "https://www.linkedin.com/jobs/view/program-management-intern-at-regent-4491986906",
-    "source": "LinkedIn",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-21T12:00:00+00:00",
-    "last_seen": "2026-11-21T22:00:31.053824+00:00"
   }
 ]
