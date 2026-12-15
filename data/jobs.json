@@ -84,6 +84,30 @@
     "last_seen": "2026-12-15T14:30:53.259638+00:00"
   },
   {
+    "id": "li:4501812443",
+    "company": "GE Vernova",
+    "title": "Product Management Leadership Program - Summer Internship",
+    "location": "Schenectady, NY",
+    "url": "https://www.linkedin.com/jobs/view/product-management-leadership-program-summer-internship-at-ge-vernova-4501812443",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-15T12:00:00+00:00",
+    "last_seen": "2026-12-15T18:30:26.895080+00:00"
+  },
+  {
+    "id": "li:4500754578",
+    "company": "Marlow Gate",
+    "title": "Supply Chain & Operations Intern",
+    "location": "Sidney, OH",
+    "url": "https://www.linkedin.com/jobs/view/supply-chain-operations-intern-at-marlow-gate-4500754578",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-15T12:00:00+00:00",
+    "last_seen": "2026-12-15T18:30:26.895080+00:00"
+  },
+  {
     "id": "li:4502728751",
     "company": "Bestow",
     "title": "Business Operations and AI Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-21T12:00:00+00:00",
     "last_seen": "2026-11-21T14:40:24.093329+00:00"
-  },
-  {
-    "id": "li:4492322033",
-    "company": "TechVyne",
-    "title": "Project Management Intern",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-techvyne-4492322033",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-21T12:00:00+00:00",
-    "last_seen": "2026-11-21T13:40:23.182182+00:00"
-  },
-  {
-    "id": "li:4493232482",
-    "company": "Cogent Analytics",
-    "title": "Operations Administration Intern- Fall of 2026",
-    "location": "Greensboro, NC",
-    "url": "https://www.linkedin.com/jobs/view/operations-administration-intern-fall-of-2026-at-cogent-analytics-4493232482",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-21T12:00:00+00:00",
-    "last_seen": "2026-11-21T13:10:25.710178+00:00"
   }
 ]
