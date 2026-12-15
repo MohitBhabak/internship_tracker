@@ -84,6 +84,30 @@
     "last_seen": "2026-12-15T14:30:53.259638+00:00"
   },
   {
+    "id": "li:4502721580",
+    "company": "Laminar",
+    "title": "Operations & Supply Chain Internship",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/operations-supply-chain-internship-at-laminar-4502721580",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-15T12:00:00+00:00",
+    "last_seen": "2026-12-15T18:10:23.506359+00:00"
+  },
+  {
+    "id": "li:4502723527",
+    "company": "Samsung Electronics America",
+    "title": "Product Management Intern",
+    "location": "Plano, TX",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-samsung-electronics-america-4502723527",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-15T12:00:00+00:00",
+    "last_seen": "2026-12-15T18:10:23.506359+00:00"
+  },
+  {
     "id": "li:4502706930",
     "company": "Anduril Industries",
     "title": "2027 Program Manager Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-21T12:00:00+00:00",
     "last_seen": "2026-11-21T12:30:39.818619+00:00"
-  },
-  {
-    "id": "li:4485116201",
-    "company": "EF",
-    "title": "Operations Support Co-Op",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/operations-support-co-op-at-ef-4485116201",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-21T12:00:00+00:00",
-    "last_seen": "2026-11-21T09:40:26.163471+00:00"
-  },
-  {
-    "id": "li:4493263418",
-    "company": "Target",
-    "title": "Operation Manager Intern (Starting Summer 2027) Regional Distribution Center - Phoenix, AZ",
-    "location": "Phoenix, AZ",
-    "url": "https://www.linkedin.com/jobs/view/operation-manager-intern-starting-summer-2027-regional-distribution-center-phoenix-az-at-target-4493263418",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-21T12:00:00+00:00",
-    "last_seen": "2026-11-21T06:21:07.525696+00:00"
   }
 ]
