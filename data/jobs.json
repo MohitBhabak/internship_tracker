@@ -1,5 +1,53 @@
 [
   {
+    "id": "wd:gevernova.wd5.myworkdayjobs.com:job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2",
+    "company": "GE Vernova",
+    "title": "Product Management Leadership Program - Summer Internship",
+    "location": "Schenectady",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-15T16:20:56.317346+00:00",
+    "last_seen": "2026-12-15T16:20:56.317113+00:00"
+  },
+  {
+    "id": "wd:gevernova.wd5.myworkdayjobs.com:job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3",
+    "company": "GE Vernova",
+    "title": "Product Management Leadership Program - Summer Internship",
+    "location": "Schenectady",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-15T16:20:56.317328+00:00",
+    "last_seen": "2026-12-15T16:20:56.317113+00:00"
+  },
+  {
+    "id": "wd:crowdstrike.wd5.myworkdayjobs.com:job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625",
+    "company": "CrowdStrike",
+    "title": "Rev Ops Launch Intern (Summer 2027)",
+    "location": "USA - Sunnyvale, CA",
+    "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-15T16:20:56.317139+00:00",
+    "last_seen": "2026-12-15T16:20:56.317113+00:00"
+  },
+  {
+    "id": "g:andurilindustries:5286702007",
+    "company": "Anduril",
+    "title": "2027 Program Manager Intern",
+    "location": "Honolulu, Hawaii, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007",
+    "source": "ATS",
+    "category": "Other",
+    "country": "United States",
+    "first_seen": "2026-12-15T16:20:21.422489+00:00",
+    "last_seen": "2026-12-15T16:20:21.422489+00:00"
+  },
+  {
     "id": "wd:flextronics.wd1.myworkdayjobs.com:job/USA-TX-Austin/Sales-Ops-Co-Op_WD236826",
     "company": "Flextronics",
     "title": "Sales Ops Co-Op",
@@ -11950,53 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-21T12:00:00+00:00",
     "last_seen": "2026-11-21T00:21:07.875114+00:00"
-  },
-  {
-    "id": "simplify:icapital network:product management intern:nyc",
-    "company": "iCapital Network",
-    "title": "Product Management Intern",
-    "location": "NYC",
-    "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-21T00:10:14.165426+00:00",
-    "last_seen": "2026-11-21T00:10:14.165222+00:00"
-  },
-  {
-    "id": "simplify:method:product management intern:5 locationsremote in usa · santa clara, ca · charlotte, nc · nyc · remote in canada",
-    "company": "Method",
-    "title": "Product Management Intern",
-    "location": "5 locationsRemote in USA · Santa Clara, CA · Charlotte, NC · NYC · Remote in Canada",
-    "url": "https://job-boards.greenhouse.io/method/jobs/8207585003?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "Canada",
-    "first_seen": "2026-11-21T00:10:14.165252+00:00",
-    "last_seen": "2026-11-21T00:10:14.165222+00:00"
-  },
-  {
-    "id": "simplify:mackenzie investments:ai program intern:toronto, on, canada",
-    "company": "Mackenzie Investments",
-    "title": "AI Program Intern",
-    "location": "Toronto, ON, Canada",
-    "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6446/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Other",
-    "country": "Canada",
-    "first_seen": "2026-11-20T23:40:15.636367+00:00",
-    "last_seen": "2026-11-20T23:40:15.636099+00:00"
-  },
-  {
-    "id": "simplify:jewelers mutual group:product intern:neenah, wi",
-    "company": "Jewelers Mutual Group",
-    "title": "Product Intern",
-    "location": "Neenah, WI",
-    "url": "https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=73e636fd-4bf6-45be-9b83-3f5d3a9315ea&utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-20T23:40:15.636342+00:00",
-    "last_seen": "2026-11-20T23:40:15.636099+00:00"
   }
 ]
