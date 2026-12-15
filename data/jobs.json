@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:msd.wd5.myworkdayjobs.com:job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---3DT-Operations---Co-op_R416101",
+    "company": "Msd",
+    "title": "2027 Future Talent Program - 3DT Operations - Co-op",
+    "location": "USA - Pennsylvania - West Point",
+    "url": "https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---3DT-Operations---Co-op_R416101",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-15T21:10:52.257738+00:00",
+    "last_seen": "2026-12-15T21:10:52.257710+00:00"
+  },
+  {
     "id": "g:oscar:8484122",
     "company": "Oscar Health",
     "title": "Technical Product Manager Intern",
@@ -11983,18 +11995,6 @@
     "url": "https://ca.linkedin.com/jobs/view/intern-program-management-office-global-challenger-avionics-winter-2027-at-bombardier-4477889993",
     "source": "LinkedIn",
     "category": "Other",
-    "country": "Canada",
-    "first_seen": "2026-11-21T12:00:00+00:00",
-    "last_seen": "2026-11-21T19:40:25.383427+00:00"
-  },
-  {
-    "id": "li:4477492950",
-    "company": "Bombardier",
-    "title": "Intern, Project Management - Production Support (Winter 2027)",
-    "location": "Pointe-Claire, Quebec, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/intern-project-management-production-support-winter-2027-at-bombardier-4477492950",
-    "source": "LinkedIn",
-    "category": "Project Management",
     "country": "Canada",
     "first_seen": "2026-11-21T12:00:00+00:00",
     "last_seen": "2026-11-21T19:40:25.383427+00:00"
