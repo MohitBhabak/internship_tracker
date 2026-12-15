@@ -12,6 +12,18 @@
     "last_seen": "2026-12-15T00:10:21.944295+00:00"
   },
   {
+    "id": "simplify:carnival corporation:ecommerce product intern:fort lauderdale, fl",
+    "company": "Carnival Corporation",
+    "title": "Ecommerce Product Intern",
+    "location": "Fort Lauderdale, FL",
+    "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-15T02:40:14.517835+00:00",
+    "last_seen": "2026-12-15T02:40:14.517804+00:00"
+  },
+  {
     "id": "simplify:procogia:product management intern:vancouver, bc, canada",
     "company": "ProCogia",
     "title": "Product Management Intern",
@@ -11985,18 +11997,6 @@
     "category": "Operations",
     "country": "Remote / Flexible",
     "first_seen": "2026-11-20T16:31:05.796421+00:00",
-    "last_seen": "2026-11-20T16:31:05.796189+00:00"
-  },
-  {
-    "id": "wd:rockwellautomation.wd1.myworkdayjobs.com:job/Chelmsford-Massachusetts-United-States/Intern--Commercial-Operations--LCS-_R26-5067-1",
-    "company": "Rockwellautomation",
-    "title": "Intern, Commercial Operations (LCS)",
-    "location": "2 Locations",
-    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External-Rockwell-Automation-Early-Careers/job/Chelmsford-Massachusetts-United-States/Intern--Commercial-Operations--LCS-_R26-5067-1",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-20T16:31:05.796213+00:00",
     "last_seen": "2026-11-20T16:31:05.796189+00:00"
   }
 ]
