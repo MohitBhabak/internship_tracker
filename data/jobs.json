@@ -180,6 +180,30 @@
     "last_seen": "2026-12-14T14:11:07.758398+00:00"
   },
   {
+    "id": "li:4500361272",
+    "company": "Molex",
+    "title": "Program Management Intern",
+    "location": "Lisle, IL",
+    "url": "https://www.linkedin.com/jobs/view/program-management-intern-at-molex-4500361272",
+    "source": "LinkedIn",
+    "category": "Other",
+    "country": "United States",
+    "first_seen": "2026-12-14T12:00:00+00:00",
+    "last_seen": "2026-12-15T00:01:09.516550+00:00"
+  },
+  {
+    "id": "li:4502266170",
+    "company": "Republic Finance",
+    "title": "Branch Operations Intern",
+    "location": "Mobile, AL",
+    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4502266170",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-14T12:00:00+00:00",
+    "last_seen": "2026-12-15T00:01:09.516550+00:00"
+  },
+  {
     "id": "li:4500347639",
     "company": "Leidos",
     "title": "Project Management Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-20T14:41:05.705088+00:00",
     "last_seen": "2026-11-20T14:41:05.704870+00:00"
-  },
-  {
-    "id": "wd:bristolmyerssquibb.wd5.myworkdayjobs.com:job/Princeton---NJ---US/Technology-Rotational-Development-Program-Intern-Summer-2027_R1608752",
-    "company": "Bristolmyerssquibb",
-    "title": "Technology Rotational Development Program Intern-Summer 2027",
-    "location": "Princeton - NJ - US",
-    "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Princeton---NJ---US/Technology-Rotational-Development-Program-Intern-Summer-2027_R1608752",
-    "source": "Workday",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-20T14:41:05.704897+00:00",
-    "last_seen": "2026-11-20T14:41:05.704870+00:00"
-  },
-  {
-    "id": "wd:rb.wd5.myworkdayjobs.com:job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---Facilities-Operations-Intern_R-0000033882",
-    "company": "Rb",
-    "title": "2027 Summer Internship Program - Facilities Operations Intern",
-    "location": "Atlanta, GA",
-    "url": "https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---Facilities-Operations-Intern_R-0000033882",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-20T14:11:19.038230+00:00",
-    "last_seen": "2026-11-20T14:11:19.038204+00:00"
   }
 ]
