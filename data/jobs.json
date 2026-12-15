@@ -6792,6 +6792,18 @@
     "last_seen": "2026-12-01T15:21:12.383169+00:00"
   },
   {
+    "id": "wd:highmarkhealth.wd1.myworkdayjobs.com:job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Digital-Operations-Business-Analyst-enGen-Undergraduate-Intern_J289843",
+    "company": "Highmarkhealth",
+    "title": "Summer 2027 Digital Operations Business Analyst enGen Undergraduate Intern",
+    "location": "Pittsburgh PA, 15222, PAP, Penn Avenue Place",
+    "url": "https://highmarkhealth.wd1.myworkdayjobs.com/en-US/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Digital-Operations-Business-Analyst-enGen-Undergraduate-Intern_J289843",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-01T15:01:20.605894+00:00",
+    "last_seen": "2026-12-15T15:01:20.605864+00:00"
+  },
+  {
     "id": "simplify:tiktok:ai agent research engineer project intern - tiktok generalized arch 🎓:san jose, ca",
     "company": "TikTok",
     "title": "AI Agent Research Engineer Project Intern - TikTok Generalized Arch 🎓",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-20T19:21:53.503437+00:00",
     "last_seen": "2026-11-20T19:21:53.503408+00:00"
-  },
-  {
-    "id": "wd:generalmotors.wd5.myworkdayjobs.com:job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Cybersecurity-Education---Awareness-Program-Intern_JR-202624606",
-    "company": "Generalmotors",
-    "title": "2027 Summer Intern - Cybersecurity Education & Awareness Program Intern",
-    "location": "Warren, Michigan, United States of America",
-    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Cybersecurity-Education---Awareness-Program-Intern_JR-202624606",
-    "source": "Workday",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-20T18:21:13.445699+00:00",
-    "last_seen": "2026-11-20T18:21:13.445675+00:00"
   }
 ]
