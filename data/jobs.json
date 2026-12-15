@@ -2676,6 +2676,18 @@
     "last_seen": "2026-12-10T11:01:12.838829+00:00"
   },
   {
+    "id": "simplify:seaman corporation:product management & pricing intern:wooster, oh",
+    "company": "Seaman Corporation",
+    "title": "Product Management & Pricing Intern",
+    "location": "Wooster, OH",
+    "url": "https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4207?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-10T04:10:16.169552+00:00",
+    "last_seen": "2026-12-15T04:10:16.169529+00:00"
+  },
+  {
     "id": "wd:astrazeneca.wd3.myworkdayjobs.com:job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Workplace-Services-Operations-Intern_R-266235",
     "company": "Astrazeneca",
     "title": "Summer 2027 Workplace Services Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-20T17:20:47.394041+00:00",
     "last_seen": "2026-11-20T17:20:47.394020+00:00"
-  },
-  {
-    "id": "wd:tmobile.wd1.myworkdayjobs.com:job/Overland-Park-Kansas/Summer-2027-Fiber-Technical-Engineering-Operations-Internship_REQ383611",
-    "company": "Tmobile",
-    "title": "Summer 2027 Fiber Technical Engineering Operations Internship",
-    "location": "Overland Park, Kansas",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Overland-Park-Kansas/Summer-2027-Fiber-Technical-Engineering-Operations-Internship_REQ383611",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-20T16:41:42.022107+00:00",
-    "last_seen": "2026-11-20T16:41:42.022075+00:00"
   }
 ]
