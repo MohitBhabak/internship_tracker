@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4501408256",
+    "company": "Coach USA",
+    "title": "Product Management Intern",
+    "location": "Paramus, NJ",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-coach-usa-4501408256",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-15T12:00:00+00:00",
+    "last_seen": "2026-12-15T00:10:21.944295+00:00"
+  },
+  {
     "id": "simplify:procogia:product management intern:vancouver, bc, canada",
     "company": "ProCogia",
     "title": "Product Management Intern",
@@ -838,6 +850,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-14T06:31:02.316698+00:00",
     "last_seen": "2026-12-14T06:31:02.316670+00:00"
+  },
+  {
+    "id": "simplify:royal bank of canada:technology & operations intern - data specialists:toronto, on, canada · halifax regional municipality, ns, canada",
+    "company": "Royal Bank of Canada",
+    "title": "Technology & Operations Intern - Data Specialists",
+    "location": "Toronto, ON, Canada · Halifax Regional Municipality, NS, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-3?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-14T00:10:15.036820+00:00",
+    "last_seen": "2026-12-15T00:10:15.036788+00:00"
   },
   {
     "id": "a:clera:027793ae-6421-4eed-b57f-f2a7ff181696",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-20T15:40:16.523812+00:00",
     "last_seen": "2026-11-21T15:40:16.523604+00:00"
-  },
-  {
-    "id": "simplify:walmart:mba product manager intern - mba 🎓:bentonville, ar",
-    "company": "Walmart",
-    "title": "MBA Product Manager Intern - MBA 🎓",
-    "location": "Bentonville, AR",
-    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-20T15:40:16.523632+00:00",
-    "last_seen": "2026-11-21T15:40:16.523604+00:00"
-  },
-  {
-    "id": "wd:stryker.wd1.myworkdayjobs.com:job/San-Jose-California/Summer-2027-Internship---Sales-Operations-Intern---San-Jose--CA_R572806",
-    "company": "Stryker",
-    "title": "Summer 2027 Internship - Sales Operations Intern - San Jose, CA",
-    "location": "San Jose, California",
-    "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/San-Jose-California/Summer-2027-Internship---Sales-Operations-Intern---San-Jose--CA_R572806",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-20T14:41:05.705088+00:00",
-    "last_seen": "2026-11-20T14:41:05.704870+00:00"
   }
 ]
