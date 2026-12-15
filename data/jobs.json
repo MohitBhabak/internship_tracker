@@ -192,6 +192,18 @@
     "last_seen": "2026-12-14T14:11:07.758398+00:00"
   },
   {
+    "id": "li:4502252576",
+    "company": "Republic Finance",
+    "title": "Branch Operations Intern",
+    "location": "Cleveland, MS",
+    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4502252576",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-14T12:00:00+00:00",
+    "last_seen": "2026-12-15T02:20:32.394186+00:00"
+  },
+  {
     "id": "li:4501296508",
     "company": "Chapter Renovation",
     "title": "Construction Project Manager Intern",
@@ -11986,17 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-20T16:31:05.796213+00:00",
     "last_seen": "2026-11-20T16:31:05.796189+00:00"
-  },
-  {
-    "id": "wd:amgen.wd1.myworkdayjobs.com:job/United-States---Remote/Graduate-Intern---R-D-Execution--Operations---Strategy--R-D-EOS--summer-2027-_R-260018",
-    "company": "Amgen",
-    "title": "Graduate Intern – R&D Execution, Operations & Strategy (R&D EOS)(summer 2027)",
-    "location": "United States - Remote",
-    "url": "https://amgen.wd1.myworkdayjobs.com/en-US/careers/job/United-States---Remote/Graduate-Intern---R-D-Execution--Operations---Strategy--R-D-EOS--summer-2027-_R-260018",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-20T15:51:06.981092+00:00",
-    "last_seen": "2026-11-20T15:51:06.981069+00:00"
   }
 ]
