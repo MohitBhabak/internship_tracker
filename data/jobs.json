@@ -156,6 +156,18 @@
     "last_seen": "2026-12-15T14:30:53.259638+00:00"
   },
   {
+    "id": "li:4502754901",
+    "company": "Bird Construction",
+    "title": "Student Project Coordinator",
+    "location": "Mississauga, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/student-project-coordinator-at-bird-construction-4502754901",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "Canada",
+    "first_seen": "2026-12-15T12:00:00+00:00",
+    "last_seen": "2026-12-16T00:00:48.826490+00:00"
+  },
+  {
     "id": "li:4502697946",
     "company": "Republic Finance",
     "title": "Branch Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-21T17:30:28.806147+00:00",
     "last_seen": "2026-11-21T17:30:28.806147+00:00"
-  },
-  {
-    "id": "li:4460384315",
-    "company": "Tractor Supply Company",
-    "title": "Distribution Center Ops Intern | Macon, GA | Summer 2027",
-    "location": "Macon, GA",
-    "url": "https://www.linkedin.com/jobs/view/distribution-center-ops-intern-macon-ga-summer-2027-at-tractor-supply-company-4460384315",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-21T12:00:00+00:00",
-    "last_seen": "2026-11-22T18:50:33.336600+00:00"
   }
 ]
