@@ -1,5 +1,29 @@
 [
   {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3",
+    "company": "Rbc",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Technical Systems Analyst, 8-12 Months",
+    "location": "TORONTO, Ontario, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-16T15:21:11.196905+00:00",
+    "last_seen": "2026-12-16T15:21:11.196722+00:00"
+  },
+  {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1",
+    "company": "Rbc",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Technical Systems Analyst, 8-12 Months",
+    "location": "TORONTO, Ontario, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-16T15:21:11.196744+00:00",
+    "last_seen": "2026-12-16T15:21:11.196722+00:00"
+  },
+  {
     "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Quality-Engineering---Automation--4-8-Months_R-0000194816-1",
     "company": "Rbc",
     "title": "2027 Summer Student Opportunities Technology & Operations - Quality Engineering & Automation, 4-8 Months",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-22T12:00:00+00:00",
     "last_seen": "2026-11-22T19:10:31.628607+00:00"
-  },
-  {
-    "id": "li:4460382297",
-    "company": "Tractor Supply Company",
-    "title": "Distribution Center Ops Intern | Pendleton, IN | Summer 2027",
-    "location": "Pendleton, IN",
-    "url": "https://www.linkedin.com/jobs/view/distribution-center-ops-intern-pendleton-in-summer-2027-at-tractor-supply-company-4460382297",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-22T12:00:00+00:00",
-    "last_seen": "2026-11-22T19:10:31.628607+00:00"
-  },
-  {
-    "id": "li:4492344869",
-    "company": "RoboNexis",
-    "title": "Blu Product Operations Intern",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/blu-product-operations-intern-at-robonexis-4492344869",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-22T12:00:00+00:00",
-    "last_seen": "2026-11-22T18:20:19.813019+00:00"
   }
 ]
