@@ -96,6 +96,18 @@
     "last_seen": "2026-12-16T14:21:02.987794+00:00"
   },
   {
+    "id": "li:4501180956",
+    "company": "DrewFeig",
+    "title": "Product Management Intern",
+    "location": "Georgia, United States",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-drewfeig-4501180956",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-16T12:00:00+00:00",
+    "last_seen": "2026-12-16T17:20:31.055582+00:00"
+  },
+  {
     "id": "li:4503207687",
     "company": "Microsoft",
     "title": "Construction Project Management INTERN",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-23T01:10:15.162161+00:00",
     "last_seen": "2026-11-28T01:10:15.161848+00:00"
-  },
-  {
-    "id": "wd:manulife.wd3.myworkdayjobs.com:job/Toronto-Ontario/Summer-Intern-2027---Canadian-Operations-Management--8-Months-_JR26100180",
-    "company": "Manulife",
-    "title": "Summer Intern 2027 - Canadian Operations Management (8 Months)",
-    "location": "Toronto, Ontario",
-    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Canadian-Operations-Management--8-Months-_JR26100180",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-23T01:01:50.005674+00:00",
-    "last_seen": "2026-11-23T01:01:50.005631+00:00"
   }
 ]
