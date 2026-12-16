@@ -1,5 +1,17 @@
 [
   {
+    "id": "simplify:salesforce:finance intern - finance operations associate:indianapolis, in · atlanta, ga",
+    "company": "Salesforce",
+    "title": "Finance Intern - Finance Operations Associate",
+    "location": "Indianapolis, IN · Atlanta, GA",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-16T19:40:14.185738+00:00",
+    "last_seen": "2026-12-16T19:40:14.185704+00:00"
+  },
+  {
     "id": "wd:amgen.wd1.myworkdayjobs.com:job/US---Ohio---New-Albany/Grad-Co-op---Operations---New-Albany--OH--Spring-Semester-2027-_R-264925",
     "company": "Amgen",
     "title": "Grad Co-op - Operations - New Albany, OH (Spring Semester 2027)",
@@ -118,6 +130,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-16T14:21:02.987834+00:00",
     "last_seen": "2026-12-16T14:21:02.987794+00:00"
+  },
+  {
+    "id": "li:4503238724",
+    "company": "Driven Brands Inc.",
+    "title": "Maaco Operations Summer Intern",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/maaco-operations-summer-intern-at-driven-brands-inc-4503238724",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-16T12:00:00+00:00",
+    "last_seen": "2026-12-16T19:40:28.898086+00:00"
   },
   {
     "id": "li:4503256222",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-23T12:00:00+00:00",
     "last_seen": "2026-11-23T15:41:09.003038+00:00"
-  },
-  {
-    "id": "li:4492615623",
-    "company": "TechMore",
-    "title": "Project Management Intern",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-techmore-4492615623",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-23T12:00:00+00:00",
-    "last_seen": "2026-11-23T15:41:09.003038+00:00"
-  },
-  {
-    "id": "li:4414299682",
-    "company": "Precision Castparts",
-    "title": "Spring 2027 Production Operations Student Co-Op",
-    "location": "Muskegon, MI",
-    "url": "https://www.linkedin.com/jobs/view/spring-2027-production-operations-student-co-op-at-precision-castparts-4414299682",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-23T12:00:00+00:00",
-    "last_seen": "2026-11-23T13:01:05.574941+00:00"
   }
 ]
