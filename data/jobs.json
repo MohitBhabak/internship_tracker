@@ -1,5 +1,29 @@
 [
   {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Quality-Engineering---Automation--4-8-Months_R-0000194816-1",
+    "company": "Rbc",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Quality Engineering & Automation, 4-8 Months",
+    "location": "3 Locations",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Quality-Engineering---Automation--4-8-Months_R-0000194816-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-16T15:10:53.313716+00:00",
+    "last_seen": "2026-12-16T15:10:53.313533+00:00"
+  },
+  {
+    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Quality-Engineering---Automation--4-8-Months_R-0000194816-2",
+    "company": "Rbc",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Quality Engineering & Automation, 4-8 Months",
+    "location": "3 Locations",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Quality-Engineering---Automation--4-8-Months_R-0000194816-2",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-16T15:10:53.313556+00:00",
+    "last_seen": "2026-12-16T15:10:53.313533+00:00"
+  },
+  {
     "id": "wd:caresource.wd1.myworkdayjobs.com:job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
     "company": "Caresource",
     "title": "2027 Summer Internship Program - AI Healthcare Operations",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-22T12:00:00+00:00",
     "last_seen": "2026-11-22T18:20:19.813019+00:00"
-  },
-  {
-    "id": "li:4493319721",
-    "company": "MyDigitalWork",
-    "title": "Operations Intern",
-    "location": "Salt Lake City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/operations-intern-at-mydigitalwork-4493319721",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-22T12:00:00+00:00",
-    "last_seen": "2026-11-22T18:10:18.009499+00:00"
-  },
-  {
-    "id": "li:4492363393",
-    "company": "Veltrana Group",
-    "title": "Project Management Intern",
-    "location": "Peachtree City, GA",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-veltrana-group-4492363393",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-22T12:00:00+00:00",
-    "last_seen": "2026-11-22T17:40:19.113485+00:00"
   }
 ]
