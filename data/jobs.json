@@ -132,6 +132,30 @@
     "last_seen": "2026-12-16T14:21:02.987794+00:00"
   },
   {
+    "id": "li:4503246921",
+    "company": "Anduril Industries",
+    "title": "2027 Mission Operations Engineer Intern",
+    "location": "Washington, DC",
+    "url": "https://www.linkedin.com/jobs/view/2027-mission-operations-engineer-intern-at-anduril-industries-4503246921",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-16T12:00:00+00:00",
+    "last_seen": "2026-12-16T19:50:22.128148+00:00"
+  },
+  {
+    "id": "li:4503260168",
+    "company": "Anduril Industries",
+    "title": "2027 Technical Program Manager Intern",
+    "location": "Washington, DC",
+    "url": "https://www.linkedin.com/jobs/view/2027-technical-program-manager-intern-at-anduril-industries-4503260168",
+    "source": "LinkedIn",
+    "category": "Technical Program Management (TPM)",
+    "country": "United States",
+    "first_seen": "2026-12-16T12:00:00+00:00",
+    "last_seen": "2026-12-16T19:50:22.128148+00:00"
+  },
+  {
     "id": "li:4503238724",
     "company": "Driven Brands Inc.",
     "title": "Maaco Operations Summer Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-23T12:00:00+00:00",
     "last_seen": "2026-11-23T16:20:37.550595+00:00"
-  },
-  {
-    "id": "li:4494005782",
-    "company": "Pike Corporation",
-    "title": "Student Intern: Assistant Project Manager",
-    "location": "Palm Beach Gardens, FL",
-    "url": "https://www.linkedin.com/jobs/view/student-intern-assistant-project-manager-at-pike-corporation-4494005782",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-23T12:00:00+00:00",
-    "last_seen": "2026-11-23T16:20:37.550595+00:00"
-  },
-  {
-    "id": "li:4492611769",
-    "company": "Case Xchange",
-    "title": "Project Management Intern",
-    "location": "Philadelphia, PA",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-case-xchange-4492611769",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-23T12:00:00+00:00",
-    "last_seen": "2026-11-23T15:41:09.003038+00:00"
   }
 ]
