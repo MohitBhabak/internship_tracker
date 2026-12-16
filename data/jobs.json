@@ -1,5 +1,29 @@
 [
   {
+    "id": "wd:salesforce.wd12.myworkdayjobs.com:job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2",
+    "company": "Salesforce",
+    "title": "Summer 2027 Intern - Finance Operations Associate",
+    "location": "2 Locations",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-16T16:01:07.270861+00:00",
+    "last_seen": "2026-12-16T16:01:07.270623+00:00"
+  },
+  {
+    "id": "wd:salesforce.wd12.myworkdayjobs.com:job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1",
+    "company": "Salesforce",
+    "title": "Summer 2027 Intern - Finance Operations Associate",
+    "location": "2 Locations",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-16T16:01:07.270646+00:00",
+    "last_seen": "2026-12-16T16:01:07.270623+00:00"
+  },
+  {
     "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3",
     "company": "Rbc",
     "title": "2027 Summer Student Opportunities Technology & Operations - Technical Systems Analyst, 8-12 Months",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-22T12:00:00+00:00",
     "last_seen": "2026-11-23T04:00:39.030042+00:00"
-  },
-  {
-    "id": "li:4485948524",
-    "company": "Invesco",
-    "title": "Early Career Intern - Operations (Fund Reporting)",
-    "location": "Houston, TX",
-    "url": "https://www.linkedin.com/jobs/view/early-career-intern-operations-fund-reporting-at-invesco-4485948524",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-22T12:00:00+00:00",
-    "last_seen": "2026-11-23T04:00:39.030042+00:00"
-  },
-  {
-    "id": "li:4466631603",
-    "company": "Martin Brower",
-    "title": "Distribution Operations/Supply Chain Intern",
-    "location": "Enfield, CT",
-    "url": "https://www.linkedin.com/jobs/view/distribution-operations-supply-chain-intern-at-martin-brower-4466631603",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-22T12:00:00+00:00",
-    "last_seen": "2026-11-23T01:01:14.735487+00:00"
   }
 ]
