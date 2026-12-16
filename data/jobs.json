@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:labcorp.wd1.myworkdayjobs.com:job/USA---NC---Durham---10-Moore-Drive/Intern---Commercial-Sales-Operations_2634552",
+    "company": "Labcorp",
+    "title": "Intern - Commercial Sales Operations",
+    "location": "2 Locations",
+    "url": "https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/USA---NC---Durham---10-Moore-Drive/Intern---Commercial-Sales-Operations_2634552",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-16T17:31:07.013711+00:00",
+    "last_seen": "2026-12-16T17:31:07.013688+00:00"
+  },
+  {
     "id": "simplify:caresource:ai healthcare operations intern:remote in usa",
     "company": "CareSource",
     "title": "AI Healthcare Operations Intern",
@@ -94,6 +106,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-16T14:21:02.987834+00:00",
     "last_seen": "2026-12-16T14:21:02.987794+00:00"
+  },
+  {
+    "id": "li:4501191643",
+    "company": "IEEE",
+    "title": "Summer Intern - Product Management",
+    "location": "Piscataway, NJ",
+    "url": "https://www.linkedin.com/jobs/view/summer-intern-product-management-at-ieee-4501191643",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-16T12:00:00+00:00",
+    "last_seen": "2026-12-16T17:30:33.654181+00:00"
   },
   {
     "id": "li:4501180956",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-23T03:10:14.682788+00:00",
     "last_seen": "2026-11-24T03:10:14.682556+00:00"
-  },
-  {
-    "id": "simplify:illumio:product manager intern:sunnyvale, ca",
-    "company": "Illumio",
-    "title": "Product Manager Intern",
-    "location": "Sunnyvale, CA",
-    "url": "https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3/application?embed=true&utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-23T03:10:14.682583+00:00",
-    "last_seen": "2026-11-24T03:10:14.682556+00:00"
-  },
-  {
-    "id": "simplify:state employees' credit union:product strategy business intelligence analyst intern:north carolina",
-    "company": "State Employees' Credit Union",
-    "title": "Product Strategy Business Intelligence Analyst Intern",
-    "location": "North Carolina",
-    "url": "https://ncsecu.wd1.myworkdayjobs.com/secu/job/North-Carolina/Intern---Product-Strategy-Business-Intelligence-Analyst_JR-16978?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-23T01:10:15.162161+00:00",
-    "last_seen": "2026-11-28T01:10:15.161848+00:00"
   }
 ]
