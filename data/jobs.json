@@ -108,6 +108,30 @@
     "last_seen": "2026-12-16T14:21:02.987794+00:00"
   },
   {
+    "id": "li:4490693579",
+    "company": "ARCO a Family of Construction Companies",
+    "title": "Construction Project Manager Intern (Summer 2027)",
+    "location": "Fort Lauderdale, FL",
+    "url": "https://www.linkedin.com/jobs/view/construction-project-manager-intern-summer-2027-at-arco-a-family-of-construction-companies-4490693579",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-16T12:00:00+00:00",
+    "last_seen": "2026-12-16T18:10:38.089955+00:00"
+  },
+  {
+    "id": "li:4502175293",
+    "company": "ARCO National Construction Company",
+    "title": "Construction Project Manager Intern",
+    "location": "Riverside, MO",
+    "url": "https://www.linkedin.com/jobs/view/construction-project-manager-intern-at-arco-national-construction-company-4502175293",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-16T12:00:00+00:00",
+    "last_seen": "2026-12-16T18:10:38.089955+00:00"
+  },
+  {
     "id": "li:4503237426",
     "company": "Medical Associates Clinic",
     "title": "Project Management/Process Improvement Internship",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-23T12:00:00+00:00",
     "last_seen": "2026-11-23T00:30:24.412559+00:00"
-  },
-  {
-    "id": "simplify:first resonance:product management intern:el segundo, ca",
-    "company": "First Resonance",
-    "title": "Product Management Intern",
-    "location": "El Segundo, CA",
-    "url": "https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741/application?embed=true&utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-23T08:10:16.016454+00:00",
-    "last_seen": "2026-11-23T08:10:16.016425+00:00"
-  },
-  {
-    "id": "simplify:illumio:technical product management intern:sunnyvale, ca",
-    "company": "Illumio",
-    "title": "Technical Product Management Intern",
-    "location": "Sunnyvale, CA",
-    "url": "https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af/application?embed=true&utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-23T03:10:14.682812+00:00",
-    "last_seen": "2026-11-24T03:10:14.682556+00:00"
   }
 ]
