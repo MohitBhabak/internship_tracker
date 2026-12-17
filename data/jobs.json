@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:manulife.wd3.myworkdayjobs.com:job/Toronto-Ontario/Product-Intern_JR26080567",
+    "company": "Manulife",
+    "title": "Product Intern",
+    "location": "Toronto, Ontario",
+    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Product-Intern_JR26080567",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "Canada",
+    "first_seen": "2026-12-17T21:11:11.851376+00:00",
+    "last_seen": "2026-12-17T21:11:11.851353+00:00"
+  },
+  {
     "id": "wd:aaaie.wd1.myworkdayjobs.com:job/Arizona---Home-Teleworkers/Insurance-Product-Analyst-Intern_R7999",
     "company": "Aaaie",
     "title": "Insurance Product Analyst Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-24T12:00:00+00:00",
     "last_seen": "2026-11-24T06:30:46.331789+00:00"
-  },
-  {
-    "id": "li:4494099857",
-    "company": "Illumio",
-    "title": "Product Manager Intern",
-    "location": "San Jose, CA",
-    "url": "https://www.linkedin.com/jobs/view/product-manager-intern-at-illumio-4494099857",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T06:10:20.808290+00:00"
   }
 ]
