@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:vanguard.wd5.myworkdayjobs.com:job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969",
+    "company": "Vanguard",
+    "title": "College to Corporate IT Internship - Technical Product Manager",
+    "location": "3 Locations",
+    "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-17T18:01:24.011543+00:00",
+    "last_seen": "2026-12-17T18:01:24.011522+00:00"
+  },
+  {
     "id": "simplify:the home depot:business operations & management intern:atlanta, ga",
     "company": "The Home Depot",
     "title": "Business Operations & Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-24T09:40:55.553251+00:00",
     "last_seen": "2026-12-08T09:40:55.553224+00:00"
-  },
-  {
-    "id": "simplify:philips:marketing operations analyst intern:cambridge, ma",
-    "company": "Philips",
-    "title": "Marketing Operations Analyst Intern",
-    "location": "Cambridge, MA",
-    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Intern---Marketing-Operations---Cambridge--MA---Summer-2027_593642?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-24T02:40:14.885292+00:00",
-    "last_seen": "2026-11-28T02:40:14.885261+00:00"
   }
 ]
