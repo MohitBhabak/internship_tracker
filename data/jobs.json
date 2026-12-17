@@ -144,6 +144,54 @@
     "last_seen": "2026-12-17T15:50:55.709645+00:00"
   },
   {
+    "id": "li:4502042172",
+    "company": "AmeriGas",
+    "title": "CES Operations - Intern, Spring 2027",
+    "location": "Greater Philadelphia",
+    "url": "https://www.linkedin.com/jobs/view/ces-operations-intern-spring-2027-at-amerigas-4502042172",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-17T12:00:00+00:00",
+    "last_seen": "2026-12-17T23:30:28.855218+00:00"
+  },
+  {
+    "id": "li:4503795231",
+    "company": "Dallas Mavericks",
+    "title": "Basketball Operations Intern",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/basketball-operations-intern-at-dallas-mavericks-4503795231",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-17T12:00:00+00:00",
+    "last_seen": "2026-12-17T23:30:28.855218+00:00"
+  },
+  {
+    "id": "li:4502021997",
+    "company": "J.B. Hunt Transport Services, Inc.",
+    "title": "DCS Operations Internship, Summer 2027",
+    "location": "Salt Lake City, UT",
+    "url": "https://www.linkedin.com/jobs/view/dcs-operations-internship-summer-2027-at-j-b-hunt-transport-services-inc-4502021997",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-17T12:00:00+00:00",
+    "last_seen": "2026-12-17T23:30:28.855218+00:00"
+  },
+  {
+    "id": "li:4503794367",
+    "company": "Vanguard",
+    "title": "College to Corporate IT Internship - Technical Product Manager",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/college-to-corporate-it-internship-technical-product-manager-at-vanguard-4503794367",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-17T12:00:00+00:00",
+    "last_seen": "2026-12-17T23:30:28.855218+00:00"
+  },
+  {
     "id": "li:4503793392",
     "company": "Vanguard",
     "title": "College to Corporate IT Internship - Technical Product Manager",
@@ -11950,53 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-24T12:00:00+00:00",
     "last_seen": "2026-11-24T17:50:44.206492+00:00"
-  },
-  {
-    "id": "li:4494714002",
-    "company": "Manulife",
-    "title": "Winter Co-op 2027 - Canadian Operations Analyst (8 Months)",
-    "location": "Toronto, Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/winter-co-op-2027-canadian-operations-analyst-8-months-at-manulife-4494714002",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T17:40:45.295199+00:00"
-  },
-  {
-    "id": "li:4493020979",
-    "company": "Pomerleau",
-    "title": "Intern, Project Coordinator",
-    "location": "Toronto, Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/intern-project-coordinator-at-pomerleau-4493020979",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "Canada",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T17:40:45.295199+00:00"
-  },
-  {
-    "id": "li:4494175287",
-    "company": "Veolia | North America",
-    "title": "Project Management Office Co-Op",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/project-management-office-co-op-at-veolia-north-america-4494175287",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T17:11:08.796064+00:00"
-  },
-  {
-    "id": "li:4494164154",
-    "company": "Polar Semiconductor",
-    "title": "Project Management Intern",
-    "location": "Bloomington, MN",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-polar-semiconductor-4494164154",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T16:10:41.805181+00:00"
   }
 ]
