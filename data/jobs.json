@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:aaaie.wd1.myworkdayjobs.com:job/Arizona---Home-Teleworkers/Insurance-Product-Analyst-Intern_R7999",
+    "company": "Aaaie",
+    "title": "Insurance Product Analyst Intern",
+    "location": "Arizona - Home Teleworkers",
+    "url": "https://aaaie.wd1.myworkdayjobs.com/en-US/CSAACareers2/job/Arizona---Home-Teleworkers/Insurance-Product-Analyst-Intern_R7999",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-17T20:30:58.688383+00:00",
+    "last_seen": "2026-12-17T20:30:58.688347+00:00"
+  },
+  {
     "id": "wd:3m.wd1.myworkdayjobs.com:job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747",
     "company": "3M",
     "title": "Internship - 2027 MBA Product Management Intern - Transportation & Electronics Business Group (TEBG)",
@@ -118,6 +130,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-17T15:50:55.709666+00:00",
     "last_seen": "2026-12-17T15:50:55.709645+00:00"
+  },
+  {
+    "id": "li:4502466553",
+    "company": "FORTÉ",
+    "title": "Project Management Intern",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-fort%C3%A9-4502466553",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-17T12:00:00+00:00",
+    "last_seen": "2026-12-17T20:30:26.141650+00:00"
   },
   {
     "id": "li:4503748570",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-24T12:00:00+00:00",
     "last_seen": "2026-11-24T06:10:20.808290+00:00"
-  },
-  {
-    "id": "li:4493978954",
-    "company": "BioSpace",
-    "title": "Undergrad Intern R&D EOS | Global Program Management (Summer 2027)",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/undergrad-intern-r-d-eos-global-program-management-summer-2027-at-biospace-4493978954",
-    "source": "LinkedIn",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T05:50:22.924771+00:00"
-  },
-  {
-    "id": "li:4493982677",
-    "company": "BioSpace",
-    "title": "Undergrad Intern R&D Execution, Operations & Strategy (Summer 2027)",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/undergrad-intern-r-d-execution-operations-strategy-summer-2027-at-biospace-4493982677",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T05:50:22.924771+00:00"
   }
 ]
