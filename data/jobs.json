@@ -12,6 +12,18 @@
     "last_seen": "2026-12-17T15:50:55.709645+00:00"
   },
   {
+    "id": "li:4502442348",
+    "company": "Nidec Motor Corporation",
+    "title": "Marketing Operations Co-Op",
+    "location": "St Louis, MO",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-co-op-at-nidec-motor-corporation-4502442348",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-17T12:00:00+00:00",
+    "last_seen": "2026-12-17T16:51:04.043725+00:00"
+  },
+  {
     "id": "li:4502431167",
     "company": "Cyclic Materials",
     "title": "Operations Intern - Metallurgy Hub500",
@@ -11986,17 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-23T17:51:23.939281+00:00",
     "last_seen": "2026-11-23T17:51:23.939255+00:00"
-  },
-  {
-    "id": "wd:leidos.wd5.myworkdayjobs.com:job/Shiloh-IL/Network-Engineering---Operations-Intern_R-00197462",
-    "company": "Leidos",
-    "title": "Network Engineering & Operations Intern",
-    "location": "Shiloh, IL",
-    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Shiloh-IL/Network-Engineering---Operations-Intern_R-00197462",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-23T15:11:04.394605+00:00",
-    "last_seen": "2026-11-23T15:11:04.394577+00:00"
   }
 ]
