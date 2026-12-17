@@ -216,6 +216,30 @@
     "last_seen": "2026-12-16T14:21:02.987794+00:00"
   },
   {
+    "id": "li:4503267569",
+    "company": "BELL Construction",
+    "title": "Project Management Intern (Building) - Nashville, TN",
+    "location": "Brentwood, TN",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-building-nashville-tn-at-bell-construction-4503267569",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-16T12:00:00+00:00",
+    "last_seen": "2026-12-17T03:50:17.535694+00:00"
+  },
+  {
+    "id": "li:4503259794",
+    "company": "BELL Construction",
+    "title": "Project Management Intern (Heavy Highway/Civil) - Nashville, TN",
+    "location": "Brentwood, TN",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-heavy-highway-civil-nashville-tn-at-bell-construction-4503259794",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-16T12:00:00+00:00",
+    "last_seen": "2026-12-17T03:50:17.535694+00:00"
+  },
+  {
     "id": "li:4503298330",
     "company": "Daktronics",
     "title": "Project Management Student",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-23T12:00:00+00:00",
     "last_seen": "2026-11-23T22:40:32.795095+00:00"
-  },
-  {
-    "id": "li:4494062807",
-    "company": "Americold Logistics, LLC.",
-    "title": "Warehouse Operations Intern- Ontario, OR",
-    "location": "Ontario, OR",
-    "url": "https://www.linkedin.com/jobs/view/warehouse-operations-intern-ontario-or-at-americold-logistics-llc-4494062807",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-23T12:00:00+00:00",
-    "last_seen": "2026-11-23T22:10:38.995170+00:00"
-  },
-  {
-    "id": "li:4494071408",
-    "company": "Nuro",
-    "title": "Technical Program Manager, Systems Intern",
-    "location": "Mountain View, CA",
-    "url": "https://www.linkedin.com/jobs/view/technical-program-manager-systems-intern-at-nuro-4494071408",
-    "source": "LinkedIn",
-    "category": "Technical Program Management (TPM)",
-    "country": "United States",
-    "first_seen": "2026-11-23T12:00:00+00:00",
-    "last_seen": "2026-11-23T22:10:38.995170+00:00"
   }
 ]
