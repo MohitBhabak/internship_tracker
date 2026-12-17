@@ -108,6 +108,30 @@
     "last_seen": "2026-12-17T15:50:55.709645+00:00"
   },
   {
+    "id": "li:4503707642",
+    "company": "rag & bone",
+    "title": "Spring 2027 Internship - Retail Operations",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/spring-2027-internship-retail-operations-at-rag-bone-4503707642",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-17T12:00:00+00:00",
+    "last_seen": "2026-12-17T18:30:39.976330+00:00"
+  },
+  {
+    "id": "li:4503760061",
+    "company": "State Street",
+    "title": "Project Manager - Summer Internship-CRD",
+    "location": "Burlington, MA",
+    "url": "https://www.linkedin.com/jobs/view/project-manager-summer-internship-crd-at-state-street-4503760061",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-17T12:00:00+00:00",
+    "last_seen": "2026-12-17T18:30:39.976330+00:00"
+  },
+  {
     "id": "li:4503737676",
     "company": "Antunes",
     "title": "Project Management Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-24T12:00:00+00:00",
     "last_seen": "2026-11-24T02:20:31.124448+00:00"
-  },
-  {
-    "id": "li:4492655882",
-    "company": "Leonardo DRS",
-    "title": "Program Management Intern | Summer 2027",
-    "location": "Menomonee Falls, WI",
-    "url": "https://www.linkedin.com/jobs/view/program-management-intern-summer-2027-at-leonardo-drs-4492655882",
-    "source": "LinkedIn",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T01:20:34.446299+00:00"
-  },
-  {
-    "id": "li:4493950741",
-    "company": "Federal Express Corporation",
-    "title": "Hub Operations Intern - Summer 2027",
-    "location": "Indianapolis, IN",
-    "url": "https://www.linkedin.com/jobs/view/hub-operations-intern-summer-2027-at-federal-express-corporation-4493950741",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T01:10:30.939281+00:00"
   }
 ]
