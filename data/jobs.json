@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:3m.wd1.myworkdayjobs.com:job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747",
+    "company": "3M",
+    "title": "Internship - 2027 MBA Product Management Intern - Transportation & Electronics Business Group (TEBG)",
+    "location": "US, Minnesota, Maplewood",
+    "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-17T19:31:00.641104+00:00",
+    "last_seen": "2026-12-17T19:31:00.641080+00:00"
+  },
+  {
     "id": "wd:trimble.wd1.myworkdayjobs.com:job/US---CO-Westminster/Product-Management-Intern_R58192-1",
     "company": "Trimble",
     "title": "Product Management Intern",
@@ -106,6 +118,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-17T15:50:55.709666+00:00",
     "last_seen": "2026-12-17T15:50:55.709645+00:00"
+  },
+  {
+    "id": "li:4503748570",
+    "company": "Amazon",
+    "title": "Technical Program Manager Intern 2027",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/technical-program-manager-intern-2027-at-amazon-4503748570",
+    "source": "LinkedIn",
+    "category": "Technical Program Management (TPM)",
+    "country": "United States",
+    "first_seen": "2026-12-17T12:00:00+00:00",
+    "last_seen": "2026-12-17T19:30:30.487947+00:00"
   },
   {
     "id": "li:4502025408",
@@ -11971,30 +11995,6 @@
     "url": "https://www.linkedin.com/jobs/view/undergrad-intern-r-d-execution-operations-strategy-summer-2027-at-biospace-4493982677",
     "source": "LinkedIn",
     "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T05:50:22.924771+00:00"
-  },
-  {
-    "id": "li:4494099855",
-    "company": "Illumio",
-    "title": "Product Management Intern, Solution Economics",
-    "location": "San Jose, CA",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-solution-economics-at-illumio-4494099855",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T05:50:22.924771+00:00"
-  },
-  {
-    "id": "li:4494302727",
-    "company": "Illumio",
-    "title": "Technical Product Management Intern",
-    "location": "San Jose, CA",
-    "url": "https://www.linkedin.com/jobs/view/technical-product-management-intern-at-illumio-4494302727",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
     "country": "United States",
     "first_seen": "2026-11-24T12:00:00+00:00",
     "last_seen": "2026-11-24T05:50:22.924771+00:00"
