@@ -48,6 +48,18 @@
     "last_seen": "2026-12-17T15:50:55.709645+00:00"
   },
   {
+    "id": "li:4503737676",
+    "company": "Antunes",
+    "title": "Project Management Intern",
+    "location": "Carol Stream, IL",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-antunes-4503737676",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-17T12:00:00+00:00",
+    "last_seen": "2026-12-17T17:50:40.054551+00:00"
+  },
+  {
     "id": "li:4502442348",
     "company": "Nidec Motor Corporation",
     "title": "Marketing Operations Co-Op",
@@ -6912,6 +6924,18 @@
     "last_seen": "2026-12-03T18:41:41.730276+00:00"
   },
   {
+    "id": "wd:hntb.wd5.myworkdayjobs.com:job/San-Jose-CA/Construction-Project---Program-Management-Intern--Summer-2027-_R-31763",
+    "company": "Hntb",
+    "title": "Construction Project & Program Management Intern (Summer 2027)",
+    "location": "San Jose, CA",
+    "url": "https://hntb.wd5.myworkdayjobs.com/en-US/hntb_university_careers/job/San-Jose-CA/Construction-Project---Program-Management-Intern--Summer-2027-_R-31763",
+    "source": "Workday",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-03T17:51:14.894087+00:00",
+    "last_seen": "2026-12-17T17:51:14.894058+00:00"
+  },
+  {
     "id": "wd:vrtx.wd501.myworkdayjobs.com:job/Boston-MA/Summer-2027-Intern--Strategy---Operations--Corporate-Communications_REQ-31402-1",
     "company": "Vrtx",
     "title": "Summer 2027 Intern, Strategy & Operations, Corporate Communications",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-24T02:40:14.885292+00:00",
     "last_seen": "2026-11-28T02:40:14.885261+00:00"
-  },
-  {
-    "id": "wd:rbc.wd3.myworkdayjobs.com:job/Minneapolis-Minnesota-United-States-of-America/Summer-2027-Wealth-Management-Operations-Internship_R-0000187994-2",
-    "company": "Rbc",
-    "title": "Summer 2027 Wealth Management Operations Internship",
-    "location": "Minneapolis, Minnesota, United States of America",
-    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/Minneapolis-Minnesota-United-States-of-America/Summer-2027-Wealth-Management-Operations-Internship_R-0000187994-2",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-23T22:41:09.843060+00:00",
-    "last_seen": "2026-11-23T22:41:09.843029+00:00"
-  },
-  {
-    "id": "g:nuro:8412577",
-    "company": "Nuro",
-    "title": "Technical Program Manager, Systems Intern",
-    "location": "Mountain View, California (HQ)",
-    "url": "https://nuro.ai/careersitem?gh_jid=8412577",
-    "source": "ATS",
-    "category": "Technical Program Management (TPM)",
-    "country": "United States",
-    "first_seen": "2026-11-23T21:50:41.209832+00:00",
-    "last_seen": "2026-11-23T21:50:41.209832+00:00"
   }
 ]
