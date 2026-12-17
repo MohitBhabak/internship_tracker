@@ -1,5 +1,29 @@
 [
   {
+    "id": "simplify:the home depot:business operations & management intern:atlanta, ga",
+    "company": "The Home Depot",
+    "title": "Business Operations & Management Intern",
+    "location": "Atlanta, GA",
+    "url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-17T17:40:16.665310+00:00",
+    "last_seen": "2026-12-17T17:40:16.665091+00:00"
+  },
+  {
+    "id": "simplify:state street:product intern - data intelligence:boston, ma",
+    "company": "State Street",
+    "title": "Product Intern - Data Intelligence",
+    "location": "Boston, MA",
+    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-17T17:40:16.665124+00:00",
+    "last_seen": "2026-12-17T17:40:16.665091+00:00"
+  },
+  {
     "id": "wd:signetjewelers.wd1.myworkdayjobs.com:job/Support-Center---Irving-TX/DBA-Intern---Database-Operations---Automation_REQ_85258",
     "company": "Signetjewelers",
     "title": "DBA Intern – Database Operations & Automation",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-23T21:50:41.209832+00:00",
     "last_seen": "2026-11-23T21:50:41.209832+00:00"
-  },
-  {
-    "id": "l:zoox:51838a63-2dde-44dc-9c3e-757f35b9690f",
-    "company": "Zoox",
-    "title": "Contract Student Worker - Program Manager",
-    "location": "Foster City, CA",
-    "url": "https://jobs.lever.co/zoox/51838a63-2dde-44dc-9c3e-757f35b9690f",
-    "source": "ATS",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-23T21:40:37.276902+00:00",
-    "last_seen": "2026-11-23T21:40:37.276902+00:00"
-  },
-  {
-    "id": "wd:zebra.wd501.myworkdayjobs.com:job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660",
-    "company": "Zebra",
-    "title": "2027 Summer Internship (US) - Product Management",
-    "location": "Lincolnshire, Illinois",
-    "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660",
-    "source": "Workday",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-23T18:10:51.712283+00:00",
-    "last_seen": "2026-11-23T18:10:51.712256+00:00"
   }
 ]
