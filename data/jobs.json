@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4502326098",
+    "company": "Teradata",
+    "title": "Product Manager Intern - Agentic Developer Platform",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/product-manager-intern-agentic-developer-platform-at-teradata-4502326098",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-17T12:00:00+00:00",
+    "last_seen": "2026-12-17T01:30:19.869871+00:00"
+  },
+  {
     "id": "li:4501621801",
     "company": "The Port Authority of New York & New Jersey",
     "title": "Summer Intern, Program Management",
@@ -202,6 +214,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-16T14:21:02.987834+00:00",
     "last_seen": "2026-12-16T14:21:02.987794+00:00"
+  },
+  {
+    "id": "li:4503298330",
+    "company": "Daktronics",
+    "title": "Project Management Student",
+    "location": "Brookings, SD",
+    "url": "https://www.linkedin.com/jobs/view/project-management-student-at-daktronics-4503298330",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-16T12:00:00+00:00",
+    "last_seen": "2026-12-17T01:30:19.869871+00:00"
   },
   {
     "id": "li:4503284483",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-23T12:00:00+00:00",
     "last_seen": "2026-11-23T22:10:38.995170+00:00"
-  },
-  {
-    "id": "li:4492638962",
-    "company": "Zebra Technologies",
-    "title": "2027 Summer Internship (US) - Product Management",
-    "location": "Lincolnshire, IL",
-    "url": "https://www.linkedin.com/jobs/view/2027-summer-internship-us-product-management-at-zebra-technologies-4492638962",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-23T12:00:00+00:00",
-    "last_seen": "2026-11-23T21:50:43.510194+00:00"
-  },
-  {
-    "id": "li:4493909300",
-    "company": "Wabtec Corporation",
-    "title": "Spring 2027 Co-op - Operations",
-    "location": "Erie, PA",
-    "url": "https://www.linkedin.com/jobs/view/spring-2027-co-op-operations-at-wabtec-corporation-4493909300",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-23T12:00:00+00:00",
-    "last_seen": "2026-11-23T20:50:32.107708+00:00"
   }
 ]
