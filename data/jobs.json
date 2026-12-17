@@ -1,5 +1,53 @@
 [
   {
+    "id": "wd:trimble.wd1.myworkdayjobs.com:job/US---CO-Westminster/Product-Management-Intern_R58192-1",
+    "company": "Trimble",
+    "title": "Product Management Intern",
+    "location": "US - CO, Westminster",
+    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-17T18:21:12.919499+00:00",
+    "last_seen": "2026-12-17T18:21:12.919236+00:00"
+  },
+  {
+    "id": "wd:leidos.wd5.myworkdayjobs.com:job/Camp-Springs-MD/Project-Management-Intern_R-00199442",
+    "company": "Leidos",
+    "title": "Project Management Intern",
+    "location": "Camp Springs, MD",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Camp-Springs-MD/Project-Management-Intern_R-00199442",
+    "source": "Workday",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-17T18:21:12.919473+00:00",
+    "last_seen": "2026-12-17T18:21:12.919236+00:00"
+  },
+  {
+    "id": "wd:hntb.wd5.myworkdayjobs.com:job/Boston-MA/Project-Operations-and-Finance-Intern---Summer-2027_R-32780",
+    "company": "Hntb",
+    "title": "Project Operations and Finance Intern - Summer 2027",
+    "location": "2 Locations",
+    "url": "https://hntb.wd5.myworkdayjobs.com/en-US/hntb_careers/job/Boston-MA/Project-Operations-and-Finance-Intern---Summer-2027_R-32780",
+    "source": "Workday",
+    "category": "Project Management",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-17T18:21:12.919448+00:00",
+    "last_seen": "2026-12-17T18:21:12.919236+00:00"
+  },
+  {
+    "id": "wd:hntb.wd5.myworkdayjobs.com:job/Boston-MA/Project-Operations-and-Finance-Intern---Summer-2027_R-32780-2",
+    "company": "Hntb",
+    "title": "Project Operations and Finance Intern - Summer 2027",
+    "location": "2 Locations",
+    "url": "https://hntb.wd5.myworkdayjobs.com/en-US/hntb_university_careers/job/Boston-MA/Project-Operations-and-Finance-Intern---Summer-2027_R-32780-2",
+    "source": "Workday",
+    "category": "Project Management",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-17T18:21:12.919278+00:00",
+    "last_seen": "2026-12-17T18:21:12.919236+00:00"
+  },
+  {
     "id": "wd:vanguard.wd5.myworkdayjobs.com:job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969",
     "company": "Vanguard",
     "title": "College to Corporate IT Internship - Technical Product Manager",
@@ -11950,53 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-24T12:00:00+00:00",
     "last_seen": "2026-11-24T01:10:30.939281+00:00"
-  },
-  {
-    "id": "li:4493959048",
-    "company": "Oceaneering",
-    "title": "2027 Project Management Intern",
-    "location": "Hanover, MD",
-    "url": "https://www.linkedin.com/jobs/view/2027-project-management-intern-at-oceaneering-4493959048",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T01:10:30.939281+00:00"
-  },
-  {
-    "id": "wd:gevernova.wd5.myworkdayjobs.com:job/Budapest-HU-26/DTDP-Intern_R5052729-3",
-    "company": "GE Vernova",
-    "title": "Digital Technology Development Program Intern",
-    "location": "2 Locations",
-    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Budapest-HU-26/DTDP-Intern_R5052729-3",
-    "source": "Workday",
-    "category": "Other",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-24T11:11:01.802029+00:00",
-    "last_seen": "2026-11-24T11:11:01.801726+00:00"
-  },
-  {
-    "id": "wd:gevernova.wd5.myworkdayjobs.com:job/Budapest-HU-26/DTDP-Intern_R5052729-2",
-    "company": "GE Vernova",
-    "title": "Digital Technology Development Program Intern",
-    "location": "2 Locations",
-    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/only_confidential_executive_recruiting/job/Budapest-HU-26/DTDP-Intern_R5052729-2",
-    "source": "Workday",
-    "category": "Other",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-24T11:11:01.801749+00:00",
-    "last_seen": "2026-11-24T11:11:01.801726+00:00"
-  },
-  {
-    "id": "wd:pernodricard.wd3.myworkdayjobs.com:job/Global-Trade-Advocacy-Intern_JR-038513-1",
-    "company": "Pernodricard",
-    "title": "Internship : Assistant digital project manager M/F",
-    "location": "",
-    "url": "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Global-Trade-Advocacy-Intern_JR-038513-1",
-    "source": "Workday",
-    "category": "Project Management",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-24T09:40:55.553251+00:00",
-    "last_seen": "2026-12-08T09:40:55.553224+00:00"
   }
 ]
