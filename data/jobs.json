@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4503286867",
+    "company": "AVI Systems",
+    "title": "Project Management Intern",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-avi-systems-4503286867",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-17T12:00:00+00:00",
+    "last_seen": "2026-12-17T01:00:26.963655+00:00"
+  },
+  {
     "id": "li:4502312255",
     "company": "Omterra",
     "title": "Product Management Intern - Summer 2027",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-23T12:00:00+00:00",
     "last_seen": "2026-11-23T19:10:34.336796+00:00"
-  },
-  {
-    "id": "li:4460373645",
-    "company": "Tractor Supply Company",
-    "title": "Distribution Center Ops Intern | Casa Grande, AZ | Summer 2027",
-    "location": "Casa Grande, AZ",
-    "url": "https://www.linkedin.com/jobs/view/distribution-center-ops-intern-casa-grande-az-summer-2027-at-tractor-supply-company-4460373645",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-23T12:00:00+00:00",
-    "last_seen": "2026-11-23T18:50:44.863441+00:00"
   }
 ]
