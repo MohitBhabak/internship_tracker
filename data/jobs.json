@@ -1,5 +1,29 @@
 [
   {
+    "id": "wd:barclays.wd3.myworkdayjobs.com:job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Operations-Analyst-Degree-Apprenticeship-Programme-London_JR-0000129617",
+    "company": "Barclays",
+    "title": "2027 Operations Analyst Degree Apprenticeship Programme London",
+    "location": "Canary Wharf, 1 Churchill Place",
+    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Operations-Analyst-Degree-Apprenticeship-Programme-London_JR-0000129617",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-17T15:50:55.709666+00:00",
+    "last_seen": "2026-12-17T15:50:55.709645+00:00"
+  },
+  {
+    "id": "li:4502431167",
+    "company": "Cyclic Materials",
+    "title": "Operations Intern - Metallurgy Hub500",
+    "location": "Kingston, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/operations-intern-metallurgy-hub500-at-cyclic-materials-4502431167",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-17T12:00:00+00:00",
+    "last_seen": "2026-12-17T15:50:19.844306+00:00"
+  },
+  {
     "id": "li:4501696380",
     "company": "Stratagem One",
     "title": "Supply Chain & Operations Intern",
@@ -286,6 +310,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-16T14:21:02.987834+00:00",
     "last_seen": "2026-12-16T14:21:02.987794+00:00"
+  },
+  {
+    "id": "li:4503253499",
+    "company": "Anduril Industries",
+    "title": "2027 Division Operations Intern",
+    "location": "Costa Mesa, CA",
+    "url": "https://www.linkedin.com/jobs/view/2027-division-operations-intern-at-anduril-industries-4503253499",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-16T12:00:00+00:00",
+    "last_seen": "2026-12-17T15:50:19.844306+00:00"
   },
   {
     "id": "li:4502198073",
@@ -11962,41 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-23T15:11:04.394605+00:00",
     "last_seen": "2026-11-23T15:11:04.394577+00:00"
-  },
-  {
-    "id": "g:cloudflare:8392302",
-    "company": "Cloudflare",
-    "title": "People Operations Intern (2026/2027 Batch Only)",
-    "location": "In-Office",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8392302?gh_jid=8392302",
-    "source": "ATS",
-    "category": "Operations",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-23T14:40:46.883480+00:00",
-    "last_seen": "2026-11-23T14:40:46.883480+00:00"
-  },
-  {
-    "id": "wd:globalfoundries.wd1.myworkdayjobs.com:job/USA---New-York---Malta/Manufacturing-Operations-Engineer-Intern--Summer-2027-_JR-2604611",
-    "company": "Globalfoundries",
-    "title": "Manufacturing Operations Engineer Intern (Summer 2027)",
-    "location": "USA - New York - Malta",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---New-York---Malta/Manufacturing-Operations-Engineer-Intern--Summer-2027-_JR-2604611",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-23T14:21:24.919278+00:00",
-    "last_seen": "2026-11-23T14:21:24.919251+00:00"
-  },
-  {
-    "id": "wd:oshkoshcorporation.wd5.myworkdayjobs.com:job/New-Hudson-Michigan-United-States/Product-Intern---Summer-2027_R50276",
-    "company": "Oshkoshcorporation",
-    "title": "Product Intern - Summer 2027",
-    "location": "New Hudson, Michigan, United States",
-    "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/New-Hudson-Michigan-United-States/Product-Intern---Summer-2027_R50276",
-    "source": "Workday",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-23T14:11:07.828115+00:00",
-    "last_seen": "2026-11-23T14:11:07.828093+00:00"
   }
 ]
