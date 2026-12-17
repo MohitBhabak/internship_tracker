@@ -108,6 +108,18 @@
     "last_seen": "2026-12-17T15:50:55.709645+00:00"
   },
   {
+    "id": "li:4502025408",
+    "company": "Lunivar",
+    "title": "Product Management Intern",
+    "location": "Aurora, CO",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-lunivar-4502025408",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-17T12:00:00+00:00",
+    "last_seen": "2026-12-17T19:10:36.876200+00:00"
+  },
+  {
     "id": "li:4502013366",
     "company": "Cencora",
     "title": "Portfolio Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-24T12:00:00+00:00",
     "last_seen": "2026-11-24T05:50:22.924771+00:00"
-  },
-  {
-    "id": "li:4494304607",
-    "company": "Illumio",
-    "title": "Technical Program Manager Intern",
-    "location": "San Jose, CA",
-    "url": "https://www.linkedin.com/jobs/view/technical-program-manager-intern-at-illumio-4494304607",
-    "source": "LinkedIn",
-    "category": "Technical Program Management (TPM)",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T05:30:31.134068+00:00"
   }
 ]
