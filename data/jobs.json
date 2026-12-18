@@ -1,5 +1,65 @@
 [
   {
+    "id": "li:4502561036",
+    "company": "Focus Loom",
+    "title": "Project Management Intern",
+    "location": "Peachtree City, GA",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-focus-loom-4502561036",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-18T12:00:00+00:00",
+    "last_seen": "2026-12-18T17:40:35.504529+00:00"
+  },
+  {
+    "id": "li:4502958738",
+    "company": "Sompo",
+    "title": "Insurance Operations Intern",
+    "location": "Morristown, NJ",
+    "url": "https://www.linkedin.com/jobs/view/insurance-operations-intern-at-sompo-4502958738",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-18T12:00:00+00:00",
+    "last_seen": "2026-12-18T17:40:35.504529+00:00"
+  },
+  {
+    "id": "li:4502968290",
+    "company": "Sompo",
+    "title": "Operations Intern",
+    "location": "Morristown, NJ",
+    "url": "https://www.linkedin.com/jobs/view/operations-intern-at-sompo-4502968290",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-18T12:00:00+00:00",
+    "last_seen": "2026-12-18T17:40:35.504529+00:00"
+  },
+  {
+    "id": "li:4504119852",
+    "company": "Sysco",
+    "title": "Warehouse Operations Intern",
+    "location": "Riverside, CA",
+    "url": "https://www.linkedin.com/jobs/view/warehouse-operations-intern-at-sysco-4504119852",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-18T12:00:00+00:00",
+    "last_seen": "2026-12-18T17:40:35.504529+00:00"
+  },
+  {
+    "id": "li:4504124685",
+    "company": "Sysco",
+    "title": "Warehouse Operations Intern",
+    "location": "Oxnard, CA",
+    "url": "https://www.linkedin.com/jobs/view/warehouse-operations-intern-at-sysco-4504124685",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-18T12:00:00+00:00",
+    "last_seen": "2026-12-18T17:40:35.504529+00:00"
+  },
+  {
     "id": "li:4502538599",
     "company": "Medline",
     "title": "MBA Intern, Product Management - Summer 2027",
@@ -11938,65 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-24T12:00:00+00:00",
     "last_seen": "2026-11-25T01:40:30.146256+00:00"
-  },
-  {
-    "id": "li:4470220476",
-    "company": "Westfield Specialty Insurance",
-    "title": "2027 Summer Intern Program- Operations Intern, Berkeley Height, NJ",
-    "location": "Berkeley Heights, NJ",
-    "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-program-operations-intern-berkeley-height-nj-at-westfield-specialty-insurance-4470220476",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-25T01:40:30.146256+00:00"
-  },
-  {
-    "id": "li:4493028217",
-    "company": "Elevare Consulting",
-    "title": "Customer Success & Operations Intern",
-    "location": "Milwaukee, WI",
-    "url": "https://www.linkedin.com/jobs/view/customer-success-operations-intern-at-elevare-consulting-4493028217",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-25T00:31:14.029094+00:00"
-  },
-  {
-    "id": "li:4493008692",
-    "company": "TalentRise Solutions",
-    "title": "Supply Chain & Operations Internship",
-    "location": "St Louis, MO",
-    "url": "https://www.linkedin.com/jobs/view/supply-chain-operations-internship-at-talentrise-solutions-4493008692",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-25T00:31:14.029094+00:00"
-  },
-  {
-    "id": "li:4494441665",
-    "company": "Marketeq Talent",
-    "title": "Technical Product Manager Intern ( U.S.A )",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/technical-product-manager-intern-u-s-a-at-marketeq-talent-4494441665",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-25T00:10:37.001966+00:00"
-  },
-  {
-    "id": "li:4494738865",
-    "company": "Aecon Group Inc.",
-    "title": "Jr. Project Coordinator Co-op ( May 2027)",
-    "location": "Kincardine, Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/jr-project-coordinator-co-op-may-2027-at-aecon-group-inc-4494738865",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "Canada",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T23:50:30.168901+00:00"
   }
 ]
