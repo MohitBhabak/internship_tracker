@@ -1,5 +1,17 @@
 [
   {
+    "id": "g:roblox:8347779",
+    "company": "Roblox",
+    "title": "[2027] Analytics Data Product Intern",
+    "location": "San Mateo, CA, United States",
+    "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
+    "source": "ATS",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-18T00:26:14.197669+00:00",
+    "last_seen": "2026-12-18T00:26:14.197669+00:00"
+  },
+  {
     "id": "wd:manulife.wd3.myworkdayjobs.com:job/Toronto-Ontario/Product-Intern_JR26080567",
     "company": "Manulife",
     "title": "Product Intern",
@@ -142,6 +154,18 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-17T15:50:55.709666+00:00",
     "last_seen": "2026-12-17T15:50:55.709645+00:00"
+  },
+  {
+    "id": "li:4503901201",
+    "company": "Apex Tool Group, LLC",
+    "title": "Product Management Intern- GEARWRENCH",
+    "location": "Hunt Valley, MD",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-gearwrench-at-apex-tool-group-llc-4503901201",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-17T12:00:00+00:00",
+    "last_seen": "2026-12-18T00:26:15.925313+00:00"
   },
   {
     "id": "li:4502477966",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-24T12:00:00+00:00",
     "last_seen": "2026-11-24T19:21:19.768236+00:00"
-  },
-  {
-    "id": "li:4494400081",
-    "company": "Capital Blue Cross",
-    "title": "Intern-Commercial Operations",
-    "location": "Harrisburg, PA",
-    "url": "https://www.linkedin.com/jobs/view/intern-commercial-operations-at-capital-blue-cross-4494400081",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T19:10:24.953361+00:00"
-  },
-  {
-    "id": "li:4494406210",
-    "company": "Lamb Weston APAC",
-    "title": "Customer Supply Chain Operations Intern",
-    "location": "Kennewick, WA",
-    "url": "https://www.linkedin.com/jobs/view/customer-supply-chain-operations-intern-at-lamb-weston-apac-4494406210",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T19:10:24.953361+00:00"
   }
 ]
