@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:trimble.wd1.myworkdayjobs.com:job/US---CA-San-Diego/Manufacturer-and-Operations-Specialist-Intern_R58024",
+    "company": "Trimble",
+    "title": "Manufacturer and Operations Specialist Intern",
+    "location": "US - CA, San Diego",
+    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CA-San-Diego/Manufacturer-and-Operations-Specialist-Intern_R58024",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-18T18:50:53.674910+00:00",
+    "last_seen": "2026-12-18T18:50:53.674887+00:00"
+  },
+  {
     "id": "li:4504139467",
     "company": "BD",
     "title": "R&D Project Management Office Intern (Biomedical or Mechanical Engineering)",
@@ -11986,17 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-24T17:11:45.889256+00:00",
     "last_seen": "2026-11-24T17:11:45.889238+00:00"
-  },
-  {
-    "id": "simplify:fanatics:product management intern - card tech:nyc",
-    "company": "Fanatics",
-    "title": "Product Management Intern - Card Tech",
-    "location": "NYC",
-    "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-24T15:40:15.378449+00:00",
-    "last_seen": "2026-11-24T15:40:15.378423+00:00"
   }
 ]
