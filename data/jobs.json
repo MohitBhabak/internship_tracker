@@ -1,5 +1,17 @@
 [
   {
+    "id": "simplify:rubrik:product management intern - mba 🎓:palo alto, ca",
+    "company": "Rubrik",
+    "title": "Product Management Intern - MBA 🎓",
+    "location": "Palo Alto, CA",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434&utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-18T19:40:18.454456+00:00",
+    "last_seen": "2026-12-18T19:40:18.454426+00:00"
+  },
+  {
     "id": "wd:leidos.wd5.myworkdayjobs.com:job/6314-RemoteTeleworker-US/Migration-Project-Management-Intern_R-00198786",
     "company": "Leidos",
     "title": "Migration Project Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-24T19:01:55.245936+00:00",
     "last_seen": "2026-11-24T19:01:55.245912+00:00"
-  },
-  {
-    "id": "wd:globalhr.wd5.myworkdayjobs.com:job/US-AZ-TUCSON-9022--9022-S-Rita-Rd--BLDG-9022/Skillbridge--Tomahawk-Material-Program-Intern_01890874",
-    "company": "RTX Global HR",
-    "title": "Skillbridge, Tomahawk Material Program Intern",
-    "location": "US-AZ-TUCSON-9022 ~ 9022 S Rita Rd ~ BLDG 9022",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AZ-TUCSON-9022--9022-S-Rita-Rd--BLDG-9022/Skillbridge--Tomahawk-Material-Program-Intern_01890874",
-    "source": "Workday",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-24T18:41:11.164633+00:00",
-    "last_seen": "2026-11-24T18:41:11.164605+00:00"
   }
 ]
