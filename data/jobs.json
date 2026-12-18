@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4503971284",
+    "company": "Leidos",
+    "title": "Project Management Intern",
+    "location": "Camp Springs, MD",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-leidos-4503971284",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-18T12:00:00+00:00",
+    "last_seen": "2026-12-18T10:10:20.951733+00:00"
+  },
+  {
     "id": "li:4502069574",
     "company": "Revolution Medicines",
     "title": "Intern, Clinical Operations, CORE",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-24T12:00:00+00:00",
     "last_seen": "2026-11-24T20:30:46.852291+00:00"
-  },
-  {
-    "id": "li:4494717767",
-    "company": "Grant Synergy",
-    "title": "Business Operations Coordinator (Co-op) | Winter 2027",
-    "location": "Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/business-operations-coordinator-co-op-winter-2027-at-grant-synergy-4494717767",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-24T12:00:00+00:00",
-    "last_seen": "2026-11-24T19:51:08.190392+00:00"
   }
 ]
