@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4502547972",
+    "company": "The Port Authority of New York & New Jersey",
+    "title": "Summer Intern, Project Management",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/summer-intern-project-management-at-the-port-authority-of-new-york-new-jersey-4502547972",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-18T12:00:00+00:00",
+    "last_seen": "2026-12-18T18:30:31.589957+00:00"
+  },
+  {
     "id": "li:4504147042",
     "company": "Symetra",
     "title": "2027 Operations Process Internship - Remote",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-24T15:31:40.234945+00:00",
     "last_seen": "2026-11-24T15:31:40.234923+00:00"
-  },
-  {
-    "id": "wd:lowes.wd5.myworkdayjobs.com:job/Mooresville-NC-SSC-1999/SF-I-Strategy---Operations-Intern---Undergrad-Internship---Summer-2027_JR-02711424",
-    "company": "Lowes",
-    "title": "SF&I Strategy & Operations Intern – Undergrad Internship – Summer 2027",
-    "location": "Mooresville, NC (SSC) 1999",
-    "url": "https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/SF-I-Strategy---Operations-Intern---Undergrad-Internship---Summer-2027_JR-02711424",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-24T14:50:54.858410+00:00",
-    "last_seen": "2026-11-24T14:50:54.858390+00:00"
   }
 ]
