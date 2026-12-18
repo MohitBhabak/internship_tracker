@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:capitalone.wd12.myworkdayjobs.com:job/McLean-VA/Associate--Students---Grads-Analyst-Program-Operations_R1008049-1",
+    "company": "Capitalone",
+    "title": "Associate- Students & Grads Analyst Program Operations",
+    "location": "2 Locations",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Associate--Students---Grads-Analyst-Program-Operations_R1008049-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-18T21:01:01.891214+00:00",
+    "last_seen": "2026-12-18T21:01:01.891188+00:00"
+  },
+  {
     "id": "wd:elanco.wd5.myworkdayjobs.com:job/Indianapolis-IN/Legal---Compliance-Intern---Legal-Operations--Summer-2027-_R0028326",
     "company": "Elanco",
     "title": "Legal & Compliance Intern – Legal Operations (Summer 2027)",
@@ -11985,18 +11997,6 @@
     "category": "Product Management (PM)",
     "country": "United States",
     "first_seen": "2026-11-24T23:40:15.198612+00:00",
-    "last_seen": "2026-11-24T23:40:15.198419+00:00"
-  },
-  {
-    "id": "simplify:intuitive surgical:product management mba intern 🎓:sunnyvale, ca",
-    "company": "Intuitive Surgical",
-    "title": "Product Management MBA Intern 🎓",
-    "location": "Sunnyvale, CA",
-    "url": "https://jobs.smartrecruiters.com/Intuitive/744000163546809?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-24T23:40:15.198454+00:00",
     "last_seen": "2026-11-24T23:40:15.198419+00:00"
   }
 ]
