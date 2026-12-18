@@ -1,5 +1,29 @@
 [
   {
+    "id": "wd:elanco.wd5.myworkdayjobs.com:job/Indianapolis-IN/Legal---Compliance-Intern---Legal-Operations--Summer-2027-_R0028326",
+    "company": "Elanco",
+    "title": "Legal & Compliance Intern – Legal Operations (Summer 2027)",
+    "location": "Indianapolis, IN",
+    "url": "https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Indianapolis-IN/Legal---Compliance-Intern---Legal-Operations--Summer-2027-_R0028326",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-18T20:21:12.958968+00:00",
+    "last_seen": "2026-12-18T20:21:12.958739+00:00"
+  },
+  {
+    "id": "wd:amgen.wd1.myworkdayjobs.com:job/United-States---Remote/Undergrad-Intern---Operations---Global-Supply-Chain---Remote--Summer-2027-_R-265223",
+    "company": "Amgen",
+    "title": "Undergrad Intern - Operations - Global Supply Chain - Remote (Summer 2027)",
+    "location": "United States - Remote",
+    "url": "https://amgen.wd1.myworkdayjobs.com/en-US/careers/job/United-States---Remote/Undergrad-Intern---Operations---Global-Supply-Chain---Remote--Summer-2027-_R-265223",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-18T20:21:12.958760+00:00",
+    "last_seen": "2026-12-18T20:21:12.958739+00:00"
+  },
+  {
     "id": "g:eulerity:4737530006",
     "company": "Eulerity",
     "title": "AI-First Product Manager Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-24T23:40:15.198454+00:00",
     "last_seen": "2026-11-24T23:40:15.198419+00:00"
-  },
-  {
-    "id": "wd:globalhr.wd5.myworkdayjobs.com:job/US-TX-MCKINNEY-513WZ--2501-W-University-Dr--WING-Z-BLDG/Operations-Engineering-Intern--Summer-2027-_01891148",
-    "company": "RTX Global HR",
-    "title": "Operations Engineering Intern (Summer 2027)",
-    "location": "US-TX-MCKINNEY-513WZ ~ 2501 W University Dr ~ WING Z BLDG",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-TX-MCKINNEY-513WZ--2501-W-University-Dr--WING-Z-BLDG/Operations-Engineering-Intern--Summer-2027-_01891148",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-24T22:01:51.344198+00:00",
-    "last_seen": "2026-11-24T22:01:51.344149+00:00"
-  },
-  {
-    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Intern-Opportunities---Personal---Commercial-Operations--PCO-_R-0000185142",
-    "company": "Rbc",
-    "title": "2027 Summer Intern Opportunities - Personal & Commercial Operations (PCO)",
-    "location": "4 Locations",
-    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Intern-Opportunities---Personal---Commercial-Operations--PCO-_R-0000185142",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-24T20:51:16.104782+00:00",
-    "last_seen": "2026-11-24T20:51:16.104761+00:00"
   }
 ]
