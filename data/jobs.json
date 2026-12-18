@@ -1,5 +1,29 @@
 [
   {
+    "id": "wd:salesforce.wd12.myworkdayjobs.com:job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808",
+    "company": "Salesforce",
+    "title": "Summer 2027 Intern - Product & Program Management",
+    "location": "2 Locations",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-18T21:40:59.722132+00:00",
+    "last_seen": "2026-12-18T21:40:59.721912+00:00"
+  },
+  {
+    "id": "wd:salesforce.wd12.myworkdayjobs.com:job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1",
+    "company": "Salesforce",
+    "title": "Summer 2027 Intern - Product & Program Management",
+    "location": "2 Locations",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-18T21:40:59.721938+00:00",
+    "last_seen": "2026-12-18T21:40:59.721912+00:00"
+  },
+  {
     "id": "wd:capitalone.wd12.myworkdayjobs.com:job/McLean-VA/Associate--Students---Grads-Analyst-Program-Operations_R1008049-1",
     "company": "Capitalone",
     "title": "Associate- Students & Grads Analyst Program Operations",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-25T05:01:46.081845+00:00",
     "last_seen": "2026-11-30T05:01:46.081822+00:00"
-  },
-  {
-    "id": "simplify:nvidia:product management mba intern - genai data strategy 🎓:canada · santa clara, ca · united states",
-    "company": "NVIDIA",
-    "title": "Product Management MBA Intern - GenAI Data Strategy 🎓",
-    "location": "Canada · Santa Clara, CA · United States",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "Canada",
-    "first_seen": "2026-11-25T01:10:15.161878+00:00",
-    "last_seen": "2026-11-28T01:10:15.161848+00:00"
-  },
-  {
-    "id": "simplify:city of campbell river:oms project co-op - capital projects:campbell river, bc, canada",
-    "company": "City of Campbell River",
-    "title": "OMS Project Co-op - Capital Projects",
-    "location": "Campbell River, BC, Canada",
-    "url": "https://jobs.smartrecruiters.com/CityOfCampbellRiver/744000163555848?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Project Management",
-    "country": "Canada",
-    "first_seen": "2026-11-25T00:10:15.590076+00:00",
-    "last_seen": "2026-11-25T00:10:15.590039+00:00"
   }
 ]
