@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:leidos.wd5.myworkdayjobs.com:job/6314-RemoteTeleworker-US/Migration-Project-Management-Intern_R-00198786",
+    "company": "Leidos",
+    "title": "Migration Project Management Intern",
+    "location": "6314 Remote/Teleworker US",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/6314-RemoteTeleworker-US/Migration-Project-Management-Intern_R-00198786",
+    "source": "Workday",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-18T19:31:18.077780+00:00",
+    "last_seen": "2026-12-18T19:31:18.077755+00:00"
+  },
+  {
     "id": "wd:trimble.wd1.myworkdayjobs.com:job/US---CA-San-Diego/Manufacturer-and-Operations-Specialist-Intern_R58024",
     "company": "Trimble",
     "title": "Manufacturer and Operations Specialist Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-24T18:41:11.164633+00:00",
     "last_seen": "2026-11-24T18:41:11.164605+00:00"
-  },
-  {
-    "id": "wd:moog.wd5.myworkdayjobs.com:job/Buffalo-NY/Intern--Facilities-Project-Management_R-26-21590",
-    "company": "Moog",
-    "title": "Intern, Facilities Project Management",
-    "location": "Buffalo, NY",
-    "url": "https://moog.wd5.myworkdayjobs.com/en-US/moog_external_career_site/job/Buffalo-NY/Intern--Facilities-Project-Management_R-26-21590",
-    "source": "Workday",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-24T18:21:48.889807+00:00",
-    "last_seen": "2026-11-24T18:21:48.889782+00:00"
   }
 ]
