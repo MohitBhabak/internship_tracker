@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4504330719",
+    "company": "Aldenaire",
+    "title": "Supply Chain & Operations Intern",
+    "location": "St Louis, MO",
+    "url": "https://www.linkedin.com/jobs/view/supply-chain-operations-intern-at-aldenaire-4504330719",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-19T12:00:00+00:00",
+    "last_seen": "2026-12-19T09:20:32.812763+00:00"
+  },
+  {
     "id": "li:4504325712",
     "company": "OpusClip Analytics Test",
     "title": "Product Manager Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-25T12:00:00+00:00",
     "last_seen": "2026-11-25T23:00:52.998083+00:00"
-  },
-  {
-    "id": "li:4495203242",
-    "company": "Clean Harbors",
-    "title": "Field Operations Excellence Intern Industrial Services | Summer 2027",
-    "location": "Sarnia, Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/field-operations-excellence-intern-industrial-services-summer-2027-at-clean-harbors-4495203242",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-11-25T12:00:00+00:00",
-    "last_seen": "2026-11-25T22:01:18.521937+00:00"
   }
 ]
