@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4503371698",
+    "company": "Canyon Entertainment Group",
+    "title": "Operations Management Internship",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/operations-management-internship-at-canyon-entertainment-group-4503371698",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-19T12:00:00+00:00",
+    "last_seen": "2026-12-19T16:10:40.309159+00:00"
+  },
+  {
     "id": "li:4504348531",
     "company": "Santander",
     "title": "2027 Digital Product Management & Transformation Summer Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-25T12:00:00+00:00",
     "last_seen": "2026-11-25T23:50:24.107418+00:00"
-  },
-  {
-    "id": "li:4495203415",
-    "company": "Axiom Builders",
-    "title": "Project Coordinator Intern",
-    "location": "Victoria, British Columbia, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/project-coordinator-intern-at-axiom-builders-4495203415",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "Canada",
-    "first_seen": "2026-11-25T12:00:00+00:00",
-    "last_seen": "2026-11-25T23:20:41.002087+00:00"
   }
 ]
