@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4503340151",
+    "company": "OpusClip",
+    "title": "Product Manager Intern",
+    "location": "Mountain View, CA",
+    "url": "https://www.linkedin.com/jobs/view/product-manager-intern-at-opusclip-4503340151",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-19T12:00:00+00:00",
+    "last_seen": "2026-12-19T04:20:21.735237+00:00"
+  },
+  {
     "id": "li:4504191445",
     "company": "Rubrik",
     "title": "Product Management Intern (Identity Resilience), Summer 2027",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-25T12:00:00+00:00",
     "last_seen": "2026-11-25T20:40:31.867002+00:00"
-  },
-  {
-    "id": "li:4494679925",
-    "company": "Van Meter Inc.",
-    "title": "Operations (Rotational) Intern | Summer 2027",
-    "location": "Cedar Rapids, IA",
-    "url": "https://www.linkedin.com/jobs/view/operations-rotational-intern-summer-2027-at-van-meter-inc-4494679925",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-25T12:00:00+00:00",
-    "last_seen": "2026-11-25T19:50:42.761559+00:00"
   }
 ]
