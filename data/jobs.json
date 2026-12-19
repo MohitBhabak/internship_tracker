@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4504349469",
+    "company": "HSB - Hartford Steam Boiler",
+    "title": "Business Operations Intern",
+    "location": "Hartford, CT",
+    "url": "https://www.linkedin.com/jobs/view/business-operations-intern-at-hsb-hartford-steam-boiler-4504349469",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-19T12:00:00+00:00",
+    "last_seen": "2026-12-19T18:30:27.527671+00:00"
+  },
+  {
     "id": "li:4502597149",
     "company": "Opal Nest",
     "title": "Supply Chain & Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-25T12:00:00+00:00",
     "last_seen": "2026-11-26T05:20:21.947821+00:00"
-  },
-  {
-    "id": "li:4495207714",
-    "company": "Schonfeld",
-    "title": "2027 Core Operations Intern",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/2027-core-operations-intern-at-schonfeld-4495207714",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-25T12:00:00+00:00",
-    "last_seen": "2026-11-26T01:00:37.450865+00:00"
   }
 ]
