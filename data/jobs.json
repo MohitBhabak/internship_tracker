@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4502803227",
+    "company": "Calder Row",
+    "title": "Project Management Intern",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-calder-row-4502803227",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-19T12:00:00+00:00",
+    "last_seen": "2026-12-19T19:40:35.082099+00:00"
+  },
+  {
     "id": "li:4504349469",
     "company": "HSB - Hartford Steam Boiler",
     "title": "Business Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-25T12:00:00+00:00",
     "last_seen": "2026-11-26T09:50:28.204145+00:00"
-  },
-  {
-    "id": "li:4495217309",
-    "company": "Republic Finance",
-    "title": "Branch Operations Intern",
-    "location": "Bedford, TX",
-    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4495217309",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-25T12:00:00+00:00",
-    "last_seen": "2026-11-26T05:20:21.947821+00:00"
   }
 ]
