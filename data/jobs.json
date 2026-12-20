@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4504398396",
+    "company": "BioSpace",
+    "title": "Grad Co-op - Operations - New Albany, OH (Spring Semester 2027)",
+    "location": "New Albany, OH",
+    "url": "https://www.linkedin.com/jobs/view/grad-co-op-operations-new-albany-oh-spring-semester-2027-at-biospace-4504398396",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-20T12:00:00+00:00",
+    "last_seen": "2026-12-20T05:40:31.121500+00:00"
+  },
+  {
+    "id": "li:4488048493",
+    "company": "Daiichi Sankyo",
+    "title": "Business Operations/Field Operations Intern",
+    "location": "Basking Ridge, NJ",
+    "url": "https://www.linkedin.com/jobs/view/business-operations-field-operations-intern-at-daiichi-sankyo-4488048493",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-19T12:00:00+00:00",
+    "last_seen": "2026-12-20T05:40:31.121500+00:00"
+  },
+  {
     "id": "li:4469740991",
     "company": "SPX Technologies",
     "title": "Project Management & Implementation Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-26T00:10:18.951261+00:00",
     "last_seen": "2026-11-26T00:10:18.951221+00:00"
-  },
-  {
-    "id": "wd:ancestry.wd501.myworkdayjobs.com:job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505",
-    "company": "Ancestry",
-    "title": "Product Manager Co-op – DNA to Family History (Bridges)",
-    "location": "Remote",
-    "url": "https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505",
-    "source": "Workday",
-    "category": "Product Management (PM)",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-25T23:31:10.311288+00:00",
-    "last_seen": "2026-11-25T23:31:10.311268+00:00"
-  },
-  {
-    "id": "wd:asml.wd3.myworkdayjobs.com:job/Chandler-AZ-USA/Internship-People-Operations_J-00357538",
-    "company": "Asml",
-    "title": "Internship-People Operations",
-    "location": "Chandler, AZ, USA",
-    "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Chandler-AZ-USA/Internship-People-Operations_J-00357538",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-25T17:11:45.534553+00:00",
-    "last_seen": "2026-11-25T17:11:45.534528+00:00"
   }
 ]
