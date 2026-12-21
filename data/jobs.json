@@ -204,6 +204,30 @@
     "last_seen": "2026-12-21T13:50:56.303149+00:00"
   },
   {
+    "id": "li:4504887643",
+    "company": "Maximus",
+    "title": "2027 Summer Intern - Project Management",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-project-management-at-maximus-4504887643",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-21T12:00:00+00:00",
+    "last_seen": "2026-12-21T22:50:21.101012+00:00"
+  },
+  {
+    "id": "li:4504892557",
+    "company": "Mercedes-Benz Research & Development North America, Inc.",
+    "title": "AI Program Manager Intern",
+    "location": "San Jose, CA",
+    "url": "https://www.linkedin.com/jobs/view/ai-program-manager-intern-at-mercedes-benz-research-development-north-america-inc-4504892557",
+    "source": "LinkedIn",
+    "category": "Other",
+    "country": "United States",
+    "first_seen": "2026-12-21T12:00:00+00:00",
+    "last_seen": "2026-12-21T22:50:21.101012+00:00"
+  },
+  {
     "id": "li:4503675440",
     "company": "BGIS",
     "title": "Intern, Project Management",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-27T12:00:00+00:00",
     "last_seen": "2026-11-28T00:50:20.981377+00:00"
-  },
-  {
-    "id": "li:4495890413",
-    "company": "Republic Finance",
-    "title": "Branch Operations Intern",
-    "location": "Fort Mill, SC",
-    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4495890413",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-27T12:00:00+00:00",
-    "last_seen": "2026-11-27T22:50:35.053152+00:00"
-  },
-  {
-    "id": "li:4495875991",
-    "company": "Republic Finance",
-    "title": "Branch Operations Intern",
-    "location": "Matthews, NC",
-    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4495875991",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-27T12:00:00+00:00",
-    "last_seen": "2026-11-27T22:40:20.582936+00:00"
   }
 ]
