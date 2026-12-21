@@ -216,6 +216,18 @@
     "last_seen": "2026-12-21T13:50:56.303149+00:00"
   },
   {
+    "id": "li:4503128776",
+    "company": "Ryan Specialty",
+    "title": "Underwriting Operations Intern | Part-Time Spring Semester",
+    "location": "Baton Rouge, LA",
+    "url": "https://www.linkedin.com/jobs/view/underwriting-operations-intern-part-time-spring-semester-at-ryan-specialty-4503128776",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-21T12:00:00+00:00",
+    "last_seen": "2026-12-21T23:40:23.807165+00:00"
+  },
+  {
     "id": "li:4505102291",
     "company": "Huntington National Bank",
     "title": "Operations - Customer Solution Center (CSC) Intern",
@@ -1702,6 +1714,18 @@
     "country": "United States",
     "first_seen": "2026-12-18T00:26:14.197669+00:00",
     "last_seen": "2026-12-18T00:26:14.197669+00:00"
+  },
+  {
+    "id": "simplify:weg:product management intern:duluth, ga",
+    "company": "WEG",
+    "title": "Product Management Intern",
+    "location": "Duluth, GA",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-17T23:40:18.047880+00:00",
+    "last_seen": "2026-12-21T23:40:18.047851+00:00"
   },
   {
     "id": "wd:manulife.wd3.myworkdayjobs.com:job/Toronto-Ontario/Product-Intern_JR26080567",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-28T01:10:15.162145+00:00",
     "last_seen": "2026-11-28T01:10:15.161848+00:00"
-  },
-  {
-    "id": "simplify:state street:data engineering & product intern:boston, ma",
-    "company": "State Street",
-    "title": "Data Engineering & Product Intern",
-    "location": "Boston, MA",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-28T01:10:15.162131+00:00",
-    "last_seen": "2026-11-28T01:10:15.161848+00:00"
-  },
-  {
-    "id": "simplify:intercept:product co-op:toronto, on, canada",
-    "company": "Intercept",
-    "title": "Product Co-op",
-    "location": "Toronto, ON, Canada",
-    "url": "https://intercept.bamboohr.com/careers/48/?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "Canada",
-    "first_seen": "2026-11-28T00:10:15.978087+00:00",
-    "last_seen": "2026-11-28T00:10:15.978060+00:00"
   }
 ]
