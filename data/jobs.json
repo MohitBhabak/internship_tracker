@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4504806442",
+    "company": "EquipmentShare",
+    "title": "Intern: IT Project Coordinator",
+    "location": "Columbia, MO",
+    "url": "https://www.linkedin.com/jobs/view/intern-it-project-coordinator-at-equipmentshare-4504806442",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-21T12:00:00+00:00",
+    "last_seen": "2026-12-21T13:30:45.587840+00:00"
+  },
+  {
     "id": "li:4502876181",
     "company": "PathQuest",
     "title": "Project Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-26T12:00:00+00:00",
     "last_seen": "2026-11-26T18:10:21.019184+00:00"
-  },
-  {
-    "id": "li:4493825682",
-    "company": "Novareth",
-    "title": "Project Management Intern",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-novareth-4493825682",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-26T12:00:00+00:00",
-    "last_seen": "2026-11-26T16:40:21.014488+00:00"
   }
 ]
