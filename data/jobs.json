@@ -1,5 +1,29 @@
 [
   {
+    "id": "simplify:santander:digital product management intern:boston, ma",
+    "company": "Santander",
+    "title": "Digital Product Management Intern",
+    "location": "Boston, MA",
+    "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-21T20:10:19.417581+00:00",
+    "last_seen": "2026-12-21T20:10:19.417366+00:00"
+  },
+  {
+    "id": "simplify:henry ford health:product operations intern - government products:remote in usa · troy, mi",
+    "company": "Henry Ford Health",
+    "title": "Product Operations Intern - Government Products",
+    "location": "Remote in USA · Troy, MI",
+    "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-21T20:10:19.417396+00:00",
+    "last_seen": "2026-12-21T20:10:19.417366+00:00"
+  },
+  {
     "id": "wd:huntington.wd12.myworkdayjobs.com:job/Columbus-OH/Operations---Customer-Solution-Center--CSC--Intern_R0077842",
     "company": "Huntington",
     "title": "Operations - Customer Solution Center (CSC) Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-27T12:00:00+00:00",
     "last_seen": "2026-11-27T14:10:20.437943+00:00"
-  },
-  {
-    "id": "li:4494202220",
-    "company": "Avynera Studios",
-    "title": "Project Management Intern",
-    "location": "Irvine, CA",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-avynera-studios-4494202220",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-27T12:00:00+00:00",
-    "last_seen": "2026-11-27T14:00:34.952128+00:00"
-  },
-  {
-    "id": "li:4470987650",
-    "company": "Precision Castparts",
-    "title": "Spring 2027 Operations Co-op",
-    "location": "Wickliffe, OH",
-    "url": "https://www.linkedin.com/jobs/view/spring-2027-operations-co-op-at-precision-castparts-4470987650",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-27T12:00:00+00:00",
-    "last_seen": "2026-11-27T13:40:19.913422+00:00"
   }
 ]
