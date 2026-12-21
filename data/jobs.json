@@ -204,6 +204,30 @@
     "last_seen": "2026-12-21T13:50:56.303149+00:00"
   },
   {
+    "id": "li:4503675440",
+    "company": "BGIS",
+    "title": "Intern, Project Management",
+    "location": "Vancouver, British Columbia, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/intern-project-management-at-bgis-4503675440",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "Canada",
+    "first_seen": "2026-12-21T12:00:00+00:00",
+    "last_seen": "2026-12-21T22:30:26.095179+00:00"
+  },
+  {
+    "id": "li:4505100522",
+    "company": "Huntington National Bank",
+    "title": "Operations - Customer Solution Center (CSC) Intern",
+    "location": "Columbus, OH",
+    "url": "https://www.linkedin.com/jobs/view/operations-customer-solution-center-csc-intern-at-huntington-national-bank-4505100522",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-21T12:00:00+00:00",
+    "last_seen": "2026-12-21T22:30:26.095179+00:00"
+  },
+  {
     "id": "li:4505101128",
     "company": "RBC",
     "title": "2027 Summer Student Opportunities Technology & Operations - Operations Associate, 4 Months",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-27T12:00:00+00:00",
     "last_seen": "2026-11-27T22:40:20.582936+00:00"
-  },
-  {
-    "id": "li:4488052449",
-    "company": "Daiichi Sankyo",
-    "title": "Precision Medicine Execution & Management Scientific Operations Intern",
-    "location": "Basking Ridge, NJ",
-    "url": "https://www.linkedin.com/jobs/view/precision-medicine-execution-management-scientific-operations-intern-at-daiichi-sankyo-4488052449",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-27T12:00:00+00:00",
-    "last_seen": "2026-11-27T18:10:28.506999+00:00"
-  },
-  {
-    "id": "li:4461380844",
-    "company": "Shure",
-    "title": "Global Product Management Data Intern",
-    "location": "Niles, IL",
-    "url": "https://www.linkedin.com/jobs/view/global-product-management-data-intern-at-shure-4461380844",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-27T12:00:00+00:00",
-    "last_seen": "2026-11-27T18:10:28.506999+00:00"
   }
 ]
