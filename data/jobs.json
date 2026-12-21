@@ -132,6 +132,30 @@
     "last_seen": "2026-12-21T13:50:56.303149+00:00"
   },
   {
+    "id": "li:4504052274",
+    "company": "GALLO",
+    "title": "Operation Internship (June- August 2027)",
+    "location": "Livingston, CA",
+    "url": "https://www.linkedin.com/jobs/view/operation-internship-june-august-2027-at-gallo-4504052274",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-21T12:00:00+00:00",
+    "last_seen": "2026-12-21T17:50:38.954832+00:00"
+  },
+  {
+    "id": "li:4504832658",
+    "company": "Soucy",
+    "title": "Stagiaire en gestion des opérations et de la chaîne d’approvisionnemt (Été 2027)",
+    "location": "Drummondville, Quebec, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/stagiaire-en-gestion-des-op%C3%A9rations-et-de-la-cha%C3%AEne-d%E2%80%99approvisionnemt-%C3%A9t%C3%A9-2027-at-soucy-4504832658",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-21T12:00:00+00:00",
+    "last_seen": "2026-12-21T17:50:38.954832+00:00"
+  },
+  {
     "id": "li:4504839224",
     "company": "Collins Aerospace",
     "title": "Digital Technologies Project Management Office Operations Intern (Summer 2027)",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-27T12:00:00+00:00",
     "last_seen": "2026-11-27T10:40:25.446322+00:00"
-  },
-  {
-    "id": "li:4479717965",
-    "company": "Saab, Inc.",
-    "title": "Program Management Co-Op (Summer 2027)",
-    "location": "East Syracuse, NY",
-    "url": "https://www.linkedin.com/jobs/view/program-management-co-op-summer-2027-at-saab-inc-4479717965",
-    "source": "LinkedIn",
-    "category": "Other",
-    "country": "United States",
-    "first_seen": "2026-11-27T12:00:00+00:00",
-    "last_seen": "2026-11-27T10:30:24.459683+00:00"
-  },
-  {
-    "id": "li:4461660813",
-    "company": "TikTok",
-    "title": "Category Management Project Intern (TikTok Shop - US Operation) - 2026 Start",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/category-management-project-intern-tiktok-shop-us-operation-2026-start-at-tiktok-4461660813",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-27T12:00:00+00:00",
-    "last_seen": "2026-11-27T10:20:36.995174+00:00"
   }
 ]
