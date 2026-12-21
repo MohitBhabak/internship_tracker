@@ -1,5 +1,17 @@
 [
   {
+    "id": "simplify:t-mobile:product manager intern - ai consumer services:bellevue, wa",
+    "company": "T-Mobile",
+    "title": "Product Manager Intern - AI Consumer Services",
+    "location": "Bellevue, WA",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-21T20:40:34.624600+00:00",
+    "last_seen": "2026-12-21T20:40:34.624564+00:00"
+  },
+  {
     "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Operations-Associate--8-12-Months_R-0000195857-1",
     "company": "Rbc",
     "title": "2027 Summer Student Opportunities Technology & Operations - Operations Associate, 8-12 Months",
@@ -190,6 +202,18 @@
     "country": "United States",
     "first_seen": "2026-12-21T13:50:56.303178+00:00",
     "last_seen": "2026-12-21T13:50:56.303149+00:00"
+  },
+  {
+    "id": "li:4503134038",
+    "company": "Kimray, Inc",
+    "title": "Product Management Intern - Summer 2027",
+    "location": "Oklahoma City, OK",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-summer-2027-at-kimray-inc-4503134038",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-21T12:00:00+00:00",
+    "last_seen": "2026-12-21T20:40:54.646093+00:00"
   },
   {
     "id": "li:4504875780",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-27T12:00:00+00:00",
     "last_seen": "2026-11-27T17:10:20.026459+00:00"
-  },
-  {
-    "id": "li:4453037535",
-    "company": "IBM",
-    "title": "Product Manager Spring Co-op 2027",
-    "location": "Durham, NC",
-    "url": "https://www.linkedin.com/jobs/view/product-manager-spring-co-op-2027-at-ibm-4453037535",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-27T12:00:00+00:00",
-    "last_seen": "2026-11-27T16:30:46.026089+00:00"
-  },
-  {
-    "id": "li:4495310610",
-    "company": "Intercept",
-    "title": "Product Co-op",
-    "location": "Toronto, Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/product-co-op-at-intercept-4495310610",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "Canada",
-    "first_seen": "2026-11-27T12:00:00+00:00",
-    "last_seen": "2026-11-27T16:10:20.844104+00:00"
   }
 ]
