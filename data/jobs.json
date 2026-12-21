@@ -204,6 +204,42 @@
     "last_seen": "2026-12-21T13:50:56.303149+00:00"
   },
   {
+    "id": "li:4505101128",
+    "company": "RBC",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Operations Associate, 4 Months",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/2027-summer-student-opportunities-technology-operations-operations-associate-4-months-at-rbc-4505101128",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-21T12:00:00+00:00",
+    "last_seen": "2026-12-21T22:10:24.566377+00:00"
+  },
+  {
+    "id": "li:4505100161",
+    "company": "RBC",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Operations Associate, 8-12 Months",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/2027-summer-student-opportunities-technology-operations-operations-associate-8-12-months-at-rbc-4505100161",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-21T12:00:00+00:00",
+    "last_seen": "2026-12-21T22:10:24.566377+00:00"
+  },
+  {
+    "id": "li:4504892436",
+    "company": "RBC",
+    "title": "2027 Summer Student Opportunities Technology & Operations - Process Engineering Analyst, 12 Months",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/2027-summer-student-opportunities-technology-operations-process-engineering-analyst-12-months-at-rbc-4504892436",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-21T12:00:00+00:00",
+    "last_seen": "2026-12-21T22:10:24.566377+00:00"
+  },
+  {
     "id": "li:4503134038",
     "company": "Kimray, Inc",
     "title": "Product Management Intern - Summer 2027",
@@ -11962,41 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-27T12:00:00+00:00",
     "last_seen": "2026-11-27T18:10:28.506999+00:00"
-  },
-  {
-    "id": "li:4495835761",
-    "company": "BetaNXT",
-    "title": "Intern, Operations as a Service (OPaaS)",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/intern-operations-as-a-service-opaas-at-betanxt-4495835761",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-27T12:00:00+00:00",
-    "last_seen": "2026-11-27T17:40:34.005037+00:00"
-  },
-  {
-    "id": "li:4495832805",
-    "company": "BetaNXT",
-    "title": "Intern, Product Management",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/intern-product-management-at-betanxt-4495832805",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-27T12:00:00+00:00",
-    "last_seen": "2026-11-27T17:40:34.005037+00:00"
-  },
-  {
-    "id": "li:4494212256",
-    "company": "Growvix",
-    "title": "Product Management Intern",
-    "location": "Mequon, WI",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-growvix-4494212256",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-27T12:00:00+00:00",
-    "last_seen": "2026-11-27T17:10:20.026459+00:00"
   }
 ]
