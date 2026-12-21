@@ -12,6 +12,18 @@
     "last_seen": "2026-12-21T13:50:56.303149+00:00"
   },
   {
+    "id": "li:4504809738",
+    "company": "Bird Construction",
+    "title": "Student Project Coordinator",
+    "location": "Orillia, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/student-project-coordinator-at-bird-construction-4504809738",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "Canada",
+    "first_seen": "2026-12-21T12:00:00+00:00",
+    "last_seen": "2026-12-21T16:00:34.256581+00:00"
+  },
+  {
     "id": "li:4504022605",
     "company": "Marlow Gate",
     "title": "Project Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-26T12:00:00+00:00",
     "last_seen": "2026-11-26T19:40:21.161302+00:00"
-  },
-  {
-    "id": "li:4493847300",
-    "company": "JustBacked",
-    "title": "Data Operations Intern",
-    "location": "Santa Clara, CA",
-    "url": "https://www.linkedin.com/jobs/view/data-operations-intern-at-justbacked-4493847300",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-26T12:00:00+00:00",
-    "last_seen": "2026-11-26T19:20:23.521955+00:00"
   }
 ]
