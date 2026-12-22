@@ -1,5 +1,29 @@
 [
   {
+    "id": "simplify:techo-bloc:data management intern - operations:saint-hubert, longueuil, qc, canada",
+    "company": "Techo-Bloc",
+    "title": "Data Management Intern - Operations",
+    "location": "Saint-Hubert, Longueuil, QC, Canada",
+    "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168564360?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-22T19:40:17.765211+00:00",
+    "last_seen": "2026-12-22T19:40:17.765041+00:00"
+  },
+  {
+    "id": "simplify:genentech:bioanalytical sciences intern - rbio project management & ai operations:south sf",
+    "company": "Genentech",
+    "title": "Bioanalytical Sciences Intern - RBIO Project Management & AI Operations",
+    "location": "South SF",
+    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Project Management",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-22T19:40:17.765068+00:00",
+    "last_seen": "2026-12-22T19:40:17.765041+00:00"
+  },
+  {
     "id": "wd:cibc.wd3.myworkdayjobs.com:job/Chicago-IL/XMLNAME-2027-Summer-Intern---Loan-Operations_2620128-1",
     "company": "Cibc",
     "title": "2027 Summer Intern - Loan Operations",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-28T12:00:00+00:00",
     "last_seen": "2026-11-28T18:30:32.065581+00:00"
-  },
-  {
-    "id": "li:4470333436",
-    "company": "Siemens",
-    "title": "SkillBridge Internship – Associate Project Manager",
-    "location": "Fairbanks, AK",
-    "url": "https://www.linkedin.com/jobs/view/skillbridge-internship-%E2%80%93-associate-project-manager-at-siemens-4470333436",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-28T12:00:00+00:00",
-    "last_seen": "2026-11-28T17:10:26.433857+00:00"
-  },
-  {
-    "id": "li:4494261212",
-    "company": "Edible Brands",
-    "title": "Operations Intern",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/operations-intern-at-edible-brands-4494261212",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-28T12:00:00+00:00",
-    "last_seen": "2026-11-28T16:50:24.260370+00:00"
   }
 ]
