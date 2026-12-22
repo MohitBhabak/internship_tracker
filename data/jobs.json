@@ -60,6 +60,18 @@
     "last_seen": "2026-12-22T16:11:08.593054+00:00"
   },
   {
+    "id": "li:4504496944",
+    "company": "Four Inc.",
+    "title": "Operations Intern",
+    "location": "Herndon, VA",
+    "url": "https://www.linkedin.com/jobs/view/operations-intern-at-four-inc-4504496944",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-22T12:00:00+00:00",
+    "last_seen": "2026-12-22T22:00:47.350508+00:00"
+  },
+  {
     "id": "li:4505145872",
     "company": "BioSpace",
     "title": "Undergrad Intern - Operations - Global Supply Chain - Remote (Summer 2027)",
@@ -7080,6 +7092,18 @@
     "last_seen": "2026-12-08T22:10:16.359836+00:00"
   },
   {
+    "id": "wd:theirc.wd1.myworkdayjobs.com:job/Louisville-KY-USA/Operations-2026-Fall-Intern_JR00004294-1",
+    "company": "Theirc",
+    "title": "Operations 2027 Spring Intern (Unpaid)",
+    "location": "Louisville, KY USA",
+    "url": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/Louisville-KY-USA/Operations-2026-Fall-Intern_JR00004294-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-08T22:01:19.625041+00:00",
+    "last_seen": "2026-12-22T22:01:19.625016+00:00"
+  },
+  {
     "id": "wd:aero.wd5.myworkdayjobs.com:job/El-Segundo-CA/XMLNAME-2027-Business-Operations-Intern_R017423",
     "company": "Aero",
     "title": "2027 Business Operations Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-28T12:00:00+00:00",
     "last_seen": "2026-11-29T12:00:29.688685+00:00"
-  },
-  {
-    "id": "li:4495382790",
-    "company": "Chapter Renovation",
-    "title": "Construction Project Manager Intern",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/construction-project-manager-intern-at-chapter-renovation-4495382790",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-28T12:00:00+00:00",
-    "last_seen": "2026-11-29T11:10:17.904003+00:00"
-  },
-  {
-    "id": "li:4462004009",
-    "company": "Scoular",
-    "title": "Facility Operations Intern - Summer 2027",
-    "location": "Goodland, KS",
-    "url": "https://www.linkedin.com/jobs/view/facility-operations-intern-summer-2027-at-scoular-4462004009",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-28T12:00:00+00:00",
-    "last_seen": "2026-11-29T10:30:35.005188+00:00"
   }
 ]
