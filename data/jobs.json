@@ -60,6 +60,18 @@
     "last_seen": "2026-12-22T16:11:08.593054+00:00"
   },
   {
+    "id": "li:4505456915",
+    "company": "Bird Construction",
+    "title": "Student Project Coordinator",
+    "location": "Kincardine, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/student-project-coordinator-at-bird-construction-4505456915",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "Canada",
+    "first_seen": "2026-12-22T12:00:00+00:00",
+    "last_seen": "2026-12-22T23:00:26.902343+00:00"
+  },
+  {
     "id": "li:4505488258",
     "company": "Genentech",
     "title": "2027 Summer Intern - BioAnalytical Sciences / RBIO Project Management & AI Operations",
@@ -11986,17 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-11-29T00:10:52.389419+00:00",
     "last_seen": "2026-11-29T00:10:52.389389+00:00"
-  },
-  {
-    "id": "li:4463112991",
-    "company": "Alcon",
-    "title": "2027 Summer Business & Operations Interns",
-    "location": "Fort Worth, TX",
-    "url": "https://www.linkedin.com/jobs/view/2027-summer-business-operations-interns-at-alcon-4463112991",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-28T12:00:00+00:00",
-    "last_seen": "2026-11-29T13:50:18.936165+00:00"
   }
 ]
