@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:eversource.wd1.myworkdayjobs.com:job/MA-Brockton-Belmont-St/Management-Trainee--Gas-Operations_R-028631",
+    "company": "Eversource",
+    "title": "Management Trainee, Gas Operations",
+    "location": "MA-Brockton (Belmont St)",
+    "url": "https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/MA-Brockton-Belmont-St/Management-Trainee--Gas-Operations_R-028631",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-22T16:11:08.593080+00:00",
+    "last_seen": "2026-12-22T16:11:08.593054+00:00"
+  },
+  {
     "id": "li:4487942493",
     "company": "RailPros",
     "title": "Project Management Engineering- Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-28T12:00:00+00:00",
     "last_seen": "2026-11-28T10:50:20.094319+00:00"
-  },
-  {
-    "id": "li:4488193362",
-    "company": "Tenet Healthcare",
-    "title": "HR Project Management Intern – Summer 2027 – Onsite in Dallas, TX",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/hr-project-management-intern-%E2%80%93-summer-2027-%E2%80%93-onsite-in-dallas-tx-at-tenet-healthcare-4488193362",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-28T12:00:00+00:00",
-    "last_seen": "2026-11-28T10:20:21.980445+00:00"
   }
 ]
