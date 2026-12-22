@@ -1,5 +1,17 @@
 [
   {
+    "id": "simplify:crane co.:operations analyst intern:lynnwood, wa",
+    "company": "Crane Co.",
+    "title": "Operations Analyst Intern",
+    "location": "Lynnwood, WA",
+    "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-22T23:40:19.966327+00:00",
+    "last_seen": "2026-12-22T23:40:19.966300+00:00"
+  },
+  {
     "id": "simplify:techo-bloc:data management intern - operations:saint-hubert, longueuil, qc, canada",
     "company": "Techo-Bloc",
     "title": "Data Management Intern - Operations",
@@ -58,6 +70,30 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-22T16:11:08.593080+00:00",
     "last_seen": "2026-12-22T16:11:08.593054+00:00"
+  },
+  {
+    "id": "li:4505482484",
+    "company": "AMH",
+    "title": "Construction Project Manager Intern",
+    "location": "Murray, UT",
+    "url": "https://www.linkedin.com/jobs/view/construction-project-manager-intern-at-amh-4505482484",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-22T12:00:00+00:00",
+    "last_seen": "2026-12-22T23:40:38.740674+00:00"
+  },
+  {
+    "id": "li:4505483520",
+    "company": "AMH",
+    "title": "Construction Project Manager Intern",
+    "location": "Boise, ID",
+    "url": "https://www.linkedin.com/jobs/view/construction-project-manager-intern-at-amh-4505483520",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-22T12:00:00+00:00",
+    "last_seen": "2026-12-22T23:40:38.740674+00:00"
   },
   {
     "id": "li:4503559135",
@@ -11962,41 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-29T12:00:00+00:00",
     "last_seen": "2026-11-29T13:20:36.473747+00:00"
-  },
-  {
-    "id": "li:4496079396",
-    "company": "ai.moms™",
-    "title": "AI Product & Operations Intern",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/ai-product-operations-intern-at-ai-moms%E2%84%A2-4496079396",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-29T12:00:00+00:00",
-    "last_seen": "2026-11-29T13:10:21.438053+00:00"
-  },
-  {
-    "id": "li:4466231246",
-    "company": "J.B. Hunt Transport Services, Inc.",
-    "title": "Operations Internship, Fall 2026",
-    "location": "Pittsburgh, PA",
-    "url": "https://www.linkedin.com/jobs/view/operations-internship-fall-2026-at-j-b-hunt-transport-services-inc-4466231246",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-29T12:00:00+00:00",
-    "last_seen": "2026-11-29T13:00:27.454649+00:00"
-  },
-  {
-    "id": "li:4479652900",
-    "company": "TikTok",
-    "title": "Category Management Project Intern (TikTok Shop - US Operation) - 2026 Start (BS) - 2027 Start",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/category-management-project-intern-tiktok-shop-us-operation-2026-start-bs-2027-start-at-tiktok-4479652900",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-29T12:00:00+00:00",
-    "last_seen": "2026-11-29T11:10:17.904003+00:00"
   }
 ]
