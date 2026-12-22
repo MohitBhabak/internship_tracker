@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4504078936",
+    "company": "Aircapture",
+    "title": "Technical Program Management Intern",
+    "location": "Berkeley, CA",
+    "url": "https://www.linkedin.com/jobs/view/technical-program-management-intern-at-aircapture-4504078936",
+    "source": "LinkedIn",
+    "category": "Technical Program Management (TPM)",
+    "country": "United States",
+    "first_seen": "2026-12-22T12:00:00+00:00",
+    "last_seen": "2026-12-22T00:20:21.438437+00:00"
+  },
+  {
+    "id": "li:4504094423",
+    "company": "Novartis",
+    "title": "2027 Summer Intern, Global Corporate Marketing – Project Management and AI Integration",
+    "location": "East Hanover, NJ",
+    "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-global-corporate-marketing-%E2%80%93-project-management-and-ai-integration-at-novartis-4504094423",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-22T12:00:00+00:00",
+    "last_seen": "2026-12-22T00:20:21.438437+00:00"
+  },
+  {
     "id": "wd:jmfamily.wd1.myworkdayjobs.com:job/Florida---Deerfield-Beach/JMA-Sales-Operations-Intern_JR105172",
     "company": "Jmfamily",
     "title": "JMA Sales Operations Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-28T12:00:00+00:00",
     "last_seen": "2026-11-28T09:28:26.516689+00:00"
-  },
-  {
-    "id": "li:4479178027",
-    "company": "Dorman Products",
-    "title": "Heavy Duty Product Intern",
-    "location": "Colmar, PA",
-    "url": "https://www.linkedin.com/jobs/view/heavy-duty-product-intern-at-dorman-products-4479178027",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-28T12:00:00+00:00",
-    "last_seen": "2026-11-28T09:20:26.127965+00:00"
-  },
-  {
-    "id": "simplify:state street:data engineering & product intern:quincy, ma",
-    "company": "State Street",
-    "title": "Data Engineering & Product Intern",
-    "location": "Quincy, MA",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-28T01:10:15.162145+00:00",
-    "last_seen": "2026-11-28T01:10:15.161848+00:00"
   }
 ]
