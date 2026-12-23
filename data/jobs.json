@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:manulife.wd3.myworkdayjobs.com:job/Toronto-Ontario/Summer-Intern-2027---Canadian-Operations-Management--8-Months-_JR26100180-1",
+    "company": "Manulife",
+    "title": "Summer Intern 2027 - Canadian Operations Management (8 Months)",
+    "location": "Toronto, Ontario",
+    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Summer-Intern-2027---Canadian-Operations-Management--8-Months-_JR26100180-1",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-23T15:51:05.301807+00:00",
+    "last_seen": "2026-12-23T15:51:05.301780+00:00"
+  },
+  {
     "id": "wd:manulife.wd3.myworkdayjobs.com:job/Waterloo-Ontario/Canadian-Operations-Management-Intern_JR26120844",
     "company": "Manulife",
     "title": "Canadian Operations Management Intern",
@@ -11981,18 +11993,6 @@
     "title": "Co-Op/Intern - Field Ops (BOND Civil & Utility)",
     "location": "Medford, MA",
     "url": "https://www.linkedin.com/jobs/view/co-op-intern-field-ops-bond-civil-utility-at-bond-civil-utility-construction-4496359894",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-30T12:00:00+00:00",
-    "last_seen": "2026-11-30T16:51:06.696233+00:00"
-  },
-  {
-    "id": "li:4496382037",
-    "company": "Republic Finance",
-    "title": "Branch Operations Intern",
-    "location": "Weatherford, TX",
-    "url": "https://www.linkedin.com/jobs/view/branch-operations-intern-at-republic-finance-4496382037",
     "source": "LinkedIn",
     "category": "Operations",
     "country": "United States",
