@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:manulife.wd3.myworkdayjobs.com:job/Toronto-Ontario/Mortgage-Operations-Analyst--Co-op-_JR26091423",
+    "company": "Manulife",
+    "title": "Mortgage Operations Analyst (Co-op)",
+    "location": "Toronto, Ontario",
+    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Mortgage-Operations-Analyst--Co-op-_JR26091423",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-23T21:01:04.754257+00:00",
+    "last_seen": "2026-12-23T21:01:04.754234+00:00"
+  },
+  {
     "id": "wd:adobe.wd5.myworkdayjobs.com:job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
     "company": "Adobe",
     "title": "2027 Intern - GTM AI Product Management Intern",
@@ -11984,18 +11996,6 @@
     "source": "LinkedIn",
     "category": "Project Management",
     "country": "Canada",
-    "first_seen": "2026-11-30T12:00:00+00:00",
-    "last_seen": "2026-11-30T22:30:30.951324+00:00"
-  },
-  {
-    "id": "li:4494578331",
-    "company": "J.B. Hunt Transport Services, Inc.",
-    "title": "Operations Internship, Fall 2026",
-    "location": "Westfield, MA",
-    "url": "https://www.linkedin.com/jobs/view/operations-internship-fall-2026-at-j-b-hunt-transport-services-inc-4494578331",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
     "first_seen": "2026-11-30T12:00:00+00:00",
     "last_seen": "2026-11-30T22:30:30.951324+00:00"
   }
