@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4497221928",
+    "company": "The Bluebird Group",
+    "title": "Operations Intern - Digital Commerce",
+    "location": "Rogers, AR",
+    "url": "https://www.linkedin.com/jobs/view/operations-intern-digital-commerce-at-the-bluebird-group-4497221928",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-23T12:00:00+00:00",
+    "last_seen": "2026-12-23T14:40:38.859003+00:00"
+  },
+  {
+    "id": "li:4497082878",
+    "company": "Watlow",
+    "title": "New Product Implementation Project Management Co-Op",
+    "location": "St Louis, MO",
+    "url": "https://www.linkedin.com/jobs/view/new-product-implementation-project-management-co-op-at-watlow-4497082878",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-23T12:00:00+00:00",
+    "last_seen": "2026-12-23T14:40:38.859003+00:00"
+  },
+  {
     "id": "li:4505937538",
     "company": "HSB - Hartford Steam Boiler",
     "title": "Client Operations Management Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-30T12:00:00+00:00",
     "last_seen": "2026-11-30T16:01:21.534682+00:00"
-  },
-  {
-    "id": "li:4494537847",
-    "company": "Future Mode",
-    "title": "Product Management Intern",
-    "location": "Peachtree City, GA",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-future-mode-4494537847",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-30T12:00:00+00:00",
-    "last_seen": "2026-11-30T15:30:48.144746+00:00"
-  },
-  {
-    "id": "li:4459263730",
-    "company": "Siemens Healthineers",
-    "title": "Operations Leadership Development Program Intern",
-    "location": "Elkhart, IN",
-    "url": "https://www.linkedin.com/jobs/view/operations-leadership-development-program-intern-at-siemens-healthineers-4459263730",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-30T12:00:00+00:00",
-    "last_seen": "2026-11-30T15:20:39.980927+00:00"
   }
 ]
