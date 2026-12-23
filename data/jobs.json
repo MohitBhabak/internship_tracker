@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4503568570",
+    "company": "FTI",
+    "title": "BT Project Management Internship -Summer 2027",
+    "location": "Menasha, WI",
+    "url": "https://www.linkedin.com/jobs/view/bt-project-management-internship-summer-2027-at-fti-4503568570",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-23T12:00:00+00:00",
+    "last_seen": "2026-12-23T04:30:26.166769+00:00"
+  },
+  {
+    "id": "li:4503567558",
+    "company": "The Aerospace Corporation",
+    "title": "2027 Operations and Manufacturing Process Undergraduate Intern",
+    "location": "El Segundo, CA",
+    "url": "https://www.linkedin.com/jobs/view/2027-operations-and-manufacturing-process-undergraduate-intern-at-the-aerospace-corporation-4503567558",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-23T12:00:00+00:00",
+    "last_seen": "2026-12-23T04:30:26.166769+00:00"
+  },
+  {
     "id": "li:4505623036",
     "company": "St. Luke's Health System",
     "title": "Intern-Business Operations & Department Support - 161680",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-29T12:00:00+00:00",
     "last_seen": "2026-11-29T22:20:38.864534+00:00"
-  },
-  {
-    "id": "li:4495637213",
-    "company": "Flowserve Corporation",
-    "title": "Rotating Equipment Engineer Co-Op / Operations Intern",
-    "location": "West Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/rotating-equipment-engineer-co-op-operations-intern-at-flowserve-corporation-4495637213",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-29T12:00:00+00:00",
-    "last_seen": "2026-11-29T22:00:29.537023+00:00"
-  },
-  {
-    "id": "li:4472070137",
-    "company": "SPX Technologies",
-    "title": "Operations Systems Intern",
-    "location": "Orlando, FL",
-    "url": "https://www.linkedin.com/jobs/view/operations-systems-intern-at-spx-technologies-4472070137",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-29T12:00:00+00:00",
-    "last_seen": "2026-11-29T19:50:20.844274+00:00"
   }
 ]
