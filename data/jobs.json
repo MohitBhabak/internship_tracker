@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:sunlife.wd3.myworkdayjobs.com:job/Toronto-Ontario/Student--Project-Analyst---DCIS-_JR00131171",
+    "company": "Sunlife",
+    "title": "Student, Project Analyst, (DCIS)",
+    "location": "Toronto, Ontario",
+    "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-Ontario/Student--Project-Analyst---DCIS-_JR00131171",
+    "source": "Workday",
+    "category": "Project Management",
+    "country": "Canada",
+    "first_seen": "2026-12-23T17:31:02.807222+00:00",
+    "last_seen": "2026-12-23T17:31:02.807201+00:00"
+  },
+  {
     "id": "simplify:innio:product management intern:waukesha, wi",
     "company": "INNIO",
     "title": "Product Management Intern",
@@ -11983,18 +11995,6 @@
     "url": "https://www.linkedin.com/jobs/view/intern-operations-eag-at-yazaki-north-america-4496508123",
     "source": "LinkedIn",
     "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-30T12:00:00+00:00",
-    "last_seen": "2026-11-30T19:31:14.044391+00:00"
-  },
-  {
-    "id": "li:4496399825",
-    "company": "Yazaki North America",
-    "title": "Intern,Program Management, EAG",
-    "location": "El Paso, TX",
-    "url": "https://www.linkedin.com/jobs/view/intern-program-management-eag-at-yazaki-north-america-4496399825",
-    "source": "LinkedIn",
-    "category": "Other",
     "country": "United States",
     "first_seen": "2026-11-30T12:00:00+00:00",
     "last_seen": "2026-11-30T19:31:14.044391+00:00"
