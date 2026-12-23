@@ -12,6 +12,30 @@
     "last_seen": "2026-12-23T15:01:06.685323+00:00"
   },
   {
+    "id": "li:4503819488",
+    "company": "Focus Loom",
+    "title": "Project Management Internship",
+    "location": "Peachtree City, GA",
+    "url": "https://www.linkedin.com/jobs/view/project-management-internship-at-focus-loom-4503819488",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-23T12:00:00+00:00",
+    "last_seen": "2026-12-23T15:20:27.024626+00:00"
+  },
+  {
+    "id": "li:4497637344",
+    "company": "McKesson",
+    "title": "Operations Intern - Summer 2027 - Santa Fe Springs, CA",
+    "location": "Santa Fe Springs, CA",
+    "url": "https://www.linkedin.com/jobs/view/operations-intern-summer-2027-santa-fe-springs-ca-at-mckesson-4497637344",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-23T12:00:00+00:00",
+    "last_seen": "2026-12-23T15:20:27.024626+00:00"
+  },
+  {
     "id": "li:4497221928",
     "company": "The Bluebird Group",
     "title": "Operations Intern - Digital Commerce",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-30T12:00:00+00:00",
     "last_seen": "2026-11-30T16:51:06.696233+00:00"
-  },
-  {
-    "id": "li:4494551366",
-    "company": "Linden Harbor",
-    "title": "Product Management Intern",
-    "location": "Aurora, CO",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-linden-harbor-4494551366",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-11-30T12:00:00+00:00",
-    "last_seen": "2026-11-30T16:31:14.088997+00:00"
-  },
-  {
-    "id": "li:4496360186",
-    "company": "Pike Electric",
-    "title": "Student Intern: Assistant Project Manager",
-    "location": "Richmond, VA",
-    "url": "https://www.linkedin.com/jobs/view/student-intern-assistant-project-manager-at-pike-electric-4496360186",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-30T12:00:00+00:00",
-    "last_seen": "2026-11-30T16:01:21.534682+00:00"
   }
 ]
