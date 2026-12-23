@@ -1,5 +1,17 @@
 [
   {
+    "id": "wd:manulife.wd3.myworkdayjobs.com:job/Waterloo-Ontario/Canadian-Operations-Management-Intern_JR26120844",
+    "company": "Manulife",
+    "title": "Canadian Operations Management Intern",
+    "location": "Waterloo, Ontario",
+    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Waterloo-Ontario/Canadian-Operations-Management-Intern_JR26120844",
+    "source": "Workday",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-23T15:01:06.685345+00:00",
+    "last_seen": "2026-12-23T15:01:06.685323+00:00"
+  },
+  {
     "id": "li:4497221928",
     "company": "The Bluebird Group",
     "title": "Operations Intern - Digital Commerce",
@@ -11981,18 +11993,6 @@
     "title": "Student Intern: Assistant Project Manager",
     "location": "Richmond, VA",
     "url": "https://www.linkedin.com/jobs/view/student-intern-assistant-project-manager-at-pike-electric-4496360186",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-11-30T12:00:00+00:00",
-    "last_seen": "2026-11-30T16:01:21.534682+00:00"
-  },
-  {
-    "id": "li:4462493007",
-    "company": "Quanta Infrastructure Solutions Group",
-    "title": "Project Management Intern",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-quanta-infrastructure-solutions-group-4462493007",
     "source": "LinkedIn",
     "category": "Project Management",
     "country": "United States",
