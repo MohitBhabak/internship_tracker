@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4504636811",
+    "company": "GALLO",
+    "title": "Operation Internship (June- August 2027)",
+    "location": "Modesto, CA",
+    "url": "https://www.linkedin.com/jobs/view/operation-internship-june-august-2027-at-gallo-4504636811",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-23T12:00:00+00:00",
+    "last_seen": "2026-12-23T05:40:20.979144+00:00"
+  },
+  {
     "id": "li:4503568570",
     "company": "FTI",
     "title": "BT Project Management Internship -Summer 2027",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-11-29T12:00:00+00:00",
     "last_seen": "2026-11-29T23:30:21.822208+00:00"
-  },
-  {
-    "id": "li:4496090499",
-    "company": "Medical College of Wisconsin",
-    "title": "Practice Operations Intern - MCW Medical Group",
-    "location": "Milwaukee, WI",
-    "url": "https://www.linkedin.com/jobs/view/practice-operations-intern-mcw-medical-group-at-medical-college-of-wisconsin-4496090499",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-11-29T12:00:00+00:00",
-    "last_seen": "2026-11-29T22:20:38.864534+00:00"
   }
 ]
