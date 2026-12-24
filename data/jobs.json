@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4503856941",
+    "company": "The Waldinger Corporation",
+    "title": "Intern - Service Project Management",
+    "location": "Kearney, NE",
+    "url": "https://www.linkedin.com/jobs/view/intern-service-project-management-at-the-waldinger-corporation-4503856941",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-24T12:00:00+00:00",
+    "last_seen": "2026-12-24T05:20:46.945305+00:00"
+  },
+  {
     "id": "li:4506121941",
     "company": "Consumers Credit Union",
     "title": "Product Management Intern - Summer 2027",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-01T08:10:15.085464+00:00",
     "last_seen": "2026-12-02T08:10:15.085429+00:00"
-  },
-  {
-    "id": "simplify:washington nationals:major league operations intern:washington, dc",
-    "company": "Washington Nationals",
-    "title": "Major League Operations Intern",
-    "location": "Washington, DC",
-    "url": "https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=7ef65162-594b-488a-8eca-aae656e84b72&utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-01T00:10:17.503774+00:00",
-    "last_seen": "2026-12-01T00:10:17.503741+00:00"
   }
 ]
