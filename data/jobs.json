@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4504223325",
+    "company": "Talentrift",
+    "title": "Project Management Intern",
+    "location": "Peachtree City, GA",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-talentrift-4504223325",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-24T12:00:00+00:00",
+    "last_seen": "2026-12-24T16:00:56.685799+00:00"
+  },
+  {
     "id": "li:4504210747",
     "company": "Calteon",
     "title": "Product Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-01T12:00:00+00:00",
     "last_seen": "2026-12-01T10:10:44.127926+00:00"
-  },
-  {
-    "id": "li:4496250885",
-    "company": "Charles Taylor Interior Design",
-    "title": "Interior Design Project Management Intern",
-    "location": "San Diego, CA",
-    "url": "https://www.linkedin.com/jobs/view/interior-design-project-management-intern-at-charles-taylor-interior-design-4496250885",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-12-01T12:00:00+00:00",
-    "last_seen": "2026-12-01T07:10:33.795473+00:00"
   }
 ]
