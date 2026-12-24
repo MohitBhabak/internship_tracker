@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4506121941",
+    "company": "Consumers Credit Union",
+    "title": "Product Management Intern - Summer 2027",
+    "location": "Lake Forest, IL",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-summer-2027-at-consumers-credit-union-4506121941",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-24T12:00:00+00:00",
+    "last_seen": "2026-12-24T05:00:46.618198+00:00"
+  },
+  {
     "id": "li:4506124731",
     "company": "Graspium",
     "title": "Strategic Operations Intern",
@@ -118,6 +130,18 @@
     "country": "Canada",
     "first_seen": "2026-12-23T15:01:06.685345+00:00",
     "last_seen": "2026-12-23T15:01:06.685323+00:00"
+  },
+  {
+    "id": "li:4504694912",
+    "company": "TikTok",
+    "title": "TikTok Shop Partner Project Intern (TikTok Shop - US Operation) - 2026 Start",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/tiktok-shop-partner-project-intern-tiktok-shop-us-operation-2026-start-at-tiktok-4504694912",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-23T12:00:00+00:00",
+    "last_seen": "2026-12-24T05:00:46.618198+00:00"
   },
   {
     "id": "li:4504912151",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-01T00:10:17.503774+00:00",
     "last_seen": "2026-12-01T00:10:17.503741+00:00"
-  },
-  {
-    "id": "simplify:veradigm:product management intern:raleigh, nc",
-    "company": "Veradigm",
-    "title": "Product Management Intern",
-    "location": "Raleigh, NC",
-    "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-12-01T00:10:14.797045+00:00",
-    "last_seen": "2026-12-02T00:10:14.796815+00:00"
-  },
-  {
-    "id": "simplify:adobe:product manager intern - adobe.com - ai acquisition growth:sf · san jose, ca",
-    "company": "Adobe",
-    "title": "Product Manager Intern - Adobe.com - AI Acquisition Growth",
-    "location": "SF · San Jose, CA",
-    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-12-01T00:10:14.797021+00:00",
-    "last_seen": "2026-12-02T00:10:14.796815+00:00"
   }
 ]
