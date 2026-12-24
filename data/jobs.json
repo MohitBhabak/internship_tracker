@@ -96,6 +96,18 @@
     "last_seen": "2026-12-23T15:01:06.685323+00:00"
   },
   {
+    "id": "li:4504945368",
+    "company": "A.P. Moller - Maersk",
+    "title": "Marine Operations Intern",
+    "location": "Elizabeth, NJ",
+    "url": "https://www.linkedin.com/jobs/view/marine-operations-intern-at-a-p-moller-maersk-4504945368",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-23T12:00:00+00:00",
+    "last_seen": "2026-12-24T00:00:42.105113+00:00"
+  },
+  {
     "id": "li:4503850813",
     "company": "Neurocrine Biosciences",
     "title": "Clinical Operations Vendor Management Intern",
@@ -11985,18 +11997,6 @@
     "category": "Operations",
     "country": "Remote / Flexible",
     "first_seen": "2026-11-30T16:02:01.280580+00:00",
-    "last_seen": "2026-11-30T16:02:01.280372+00:00"
-  },
-  {
-    "id": "wd:barclays.wd3.myworkdayjobs.com:job/Glasgow-Campus/XMLNAME-2027-Operations-Analyst-Graduate-Apprenticeship-Programme-Glasgow_JR-0000129145",
-    "company": "Barclays",
-    "title": "2027 Operations Analyst Graduate Apprenticeship Programme Glasgow",
-    "location": "Glasgow Campus",
-    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Operations-Analyst-Graduate-Apprenticeship-Programme-Glasgow_JR-0000129145",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-11-30T16:02:01.280397+00:00",
     "last_seen": "2026-11-30T16:02:01.280372+00:00"
   }
 ]
