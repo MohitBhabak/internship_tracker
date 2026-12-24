@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4480711971",
+    "company": "Leavitt Group",
+    "title": "Seasonal Operations Intern",
+    "location": "Salt Lake City, UT",
+    "url": "https://www.linkedin.com/jobs/view/seasonal-operations-intern-at-leavitt-group-4480711971",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-24T12:00:00+00:00",
+    "last_seen": "2026-12-24T17:30:33.766469+00:00"
+  },
+  {
+    "id": "li:4487804843",
+    "company": "Vistra Corp.",
+    "title": "Spring Co-op Undergrad — Engineering, Operations & Chemistry",
+    "location": "Oak Harbor, OH",
+    "url": "https://www.linkedin.com/jobs/view/spring-co-op-undergrad-%E2%80%94-engineering-operations-chemistry-at-vistra-corp-4487804843",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-24T12:00:00+00:00",
+    "last_seen": "2026-12-24T17:30:33.766469+00:00"
+  },
+  {
     "id": "li:4506142025",
     "company": "Consumers Credit Union",
     "title": "Card Operations Intern - Summer 2027",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-01T12:00:00+00:00",
     "last_seen": "2026-12-01T14:30:52.885448+00:00"
-  },
-  {
-    "id": "li:4496736379",
-    "company": "L3Harris Technologies",
-    "title": "Program Management Co-Op (Waterdown, CAN)",
-    "location": "Waterdown, Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/program-management-co-op-waterdown-can-at-l3harris-technologies-4496736379",
-    "source": "LinkedIn",
-    "category": "Other",
-    "country": "Canada",
-    "first_seen": "2026-12-01T12:00:00+00:00",
-    "last_seen": "2026-12-01T12:30:50.432797+00:00"
-  },
-  {
-    "id": "li:4496283887",
-    "company": "Enterprise",
-    "title": "Service Operations Summer Internship - 2027",
-    "location": "St Louis, MO",
-    "url": "https://www.linkedin.com/jobs/view/service-operations-summer-internship-2027-at-enterprise-4496283887",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-01T12:00:00+00:00",
-    "last_seen": "2026-12-01T12:20:46.532598+00:00"
   }
 ]
