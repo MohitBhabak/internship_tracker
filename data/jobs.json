@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4506326120",
+    "company": "Chartway Credit Union",
+    "title": "Summer Internship - Project Manager",
+    "location": "Virginia Beach, VA",
+    "url": "https://www.linkedin.com/jobs/view/summer-internship-project-manager-at-chartway-credit-union-4506326120",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-24T12:00:00+00:00",
+    "last_seen": "2026-12-24T23:50:22.198277+00:00"
+  },
+  {
     "id": "li:4504229407",
     "company": "Summit Credit Union",
     "title": "Summer 2027 -Loan Operations Internship",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-01T12:00:00+00:00",
     "last_seen": "2026-12-01T17:41:18.928902+00:00"
-  },
-  {
-    "id": "li:4496633565",
-    "company": "RPIA Capital Management",
-    "title": "Intern, National Accounts & Product Strategy",
-    "location": "Toronto, Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/intern-national-accounts-product-strategy-at-rpia-capital-management-4496633565",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "Canada",
-    "first_seen": "2026-12-01T12:00:00+00:00",
-    "last_seen": "2026-12-01T17:20:25.468891+00:00"
   }
 ]
