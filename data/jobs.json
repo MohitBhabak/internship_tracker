@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4506354015",
+    "company": "WM",
+    "title": "Intern - Business Operations",
+    "location": "Lodi, CA",
+    "url": "https://www.linkedin.com/jobs/view/intern-business-operations-at-wm-4506354015",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-25T12:00:00+00:00",
+    "last_seen": "2026-12-25T11:40:26.081403+00:00"
+  },
+  {
     "id": "li:4504267289",
     "company": "Tech World Networking",
     "title": "Project Management Intern",
@@ -46,6 +58,18 @@
     "country": "Canada",
     "first_seen": "2026-12-25T00:10:17.145672+00:00",
     "last_seen": "2026-12-25T00:10:17.145638+00:00"
+  },
+  {
+    "id": "li:4505200809",
+    "company": "TikTok",
+    "title": "Creator Network Management Project Intern (TikTok LIVE-AMS) - 2027 Start",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/creator-network-management-project-intern-tiktok-live-ams-2027-start-at-tiktok-4505200809",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-24T12:00:00+00:00",
+    "last_seen": "2026-12-25T11:40:26.081403+00:00"
   },
   {
     "id": "li:4497856879",
@@ -11974,29 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-12-01T12:00:00+00:00",
     "last_seen": "2026-12-01T22:20:21.043729+00:00"
-  },
-  {
-    "id": "li:4497080855",
-    "company": "Clean Harbors",
-    "title": "MIS Project Manager Co-Op",
-    "location": "Norwell, MA",
-    "url": "https://www.linkedin.com/jobs/view/mis-project-manager-co-op-at-clean-harbors-4497080855",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-12-01T12:00:00+00:00",
-    "last_seen": "2026-12-01T21:50:44.825640+00:00"
-  },
-  {
-    "id": "li:4497079906",
-    "company": "Watlow",
-    "title": "New Product Implementation Project Management Co-Op",
-    "location": "Hannibal, MO",
-    "url": "https://www.linkedin.com/jobs/view/new-product-implementation-project-management-co-op-at-watlow-4497079906",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-12-01T12:00:00+00:00",
-    "last_seen": "2026-12-01T21:50:44.825640+00:00"
   }
 ]
