@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4504249996",
+    "company": "TechVyne",
+    "title": "Insurance Product Analyst Intern",
+    "location": "Phoenix, AZ",
+    "url": "https://www.linkedin.com/jobs/view/insurance-product-analyst-intern-at-techvyne-4504249996",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-25T12:00:00+00:00",
+    "last_seen": "2026-12-25T12:30:40.813100+00:00"
+  },
+  {
     "id": "li:4506354015",
     "company": "WM",
     "title": "Intern - Business Operations",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-01T12:00:00+00:00",
     "last_seen": "2026-12-01T22:41:05.921307+00:00"
-  },
-  {
-    "id": "li:4496662607",
-    "company": "Trimble Inc.",
-    "title": "Product Management Intern",
-    "location": "Westminster, CO",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-trimble-inc-4496662607",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-12-01T12:00:00+00:00",
-    "last_seen": "2026-12-01T22:20:21.043729+00:00"
   }
 ]
