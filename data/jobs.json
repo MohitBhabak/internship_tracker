@@ -1,5 +1,53 @@
 [
   {
+    "id": "simplify:stellantis:value creation program student intern - vcp 🎓:auburn hills, mi",
+    "company": "Stellantis",
+    "title": "Value Creation Program Student Intern - VCP 🎓",
+    "location": "Auburn Hills, MI",
+    "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001240872200&utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Other",
+    "country": "United States",
+    "first_seen": "2026-12-25T19:40:19.892902+00:00",
+    "last_seen": "2026-12-25T19:40:19.892603+00:00"
+  },
+  {
+    "id": "simplify:stellantis:planning student program intern - data analytics:auburn hills, mi · remote in usa",
+    "company": "Stellantis",
+    "title": "Planning Student Program Intern - Data Analytics",
+    "location": "Auburn Hills, MI · Remote in USA",
+    "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300&utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Other",
+    "country": "United States",
+    "first_seen": "2026-12-25T19:40:19.892868+00:00",
+    "last_seen": "2026-12-25T19:40:19.892603+00:00"
+  },
+  {
+    "id": "simplify:stellantis:north america planning student program intern - feature planning:auburn hills, mi · remote in usa",
+    "company": "Stellantis",
+    "title": "North America Planning Student Program Intern - Feature Planning",
+    "location": "Auburn Hills, MI · Remote in USA",
+    "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200&utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Other",
+    "country": "United States",
+    "first_seen": "2026-12-25T19:40:19.892818+00:00",
+    "last_seen": "2026-12-25T19:40:19.892603+00:00"
+  },
+  {
+    "id": "simplify:stellantis:brands student program intern - jeep:auburn hills, mi · remote in usa",
+    "company": "Stellantis",
+    "title": "Brands Student Program Intern - Jeep",
+    "location": "Auburn Hills, MI · Remote in USA",
+    "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500&utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Other",
+    "country": "United States",
+    "first_seen": "2026-12-25T19:40:19.892633+00:00",
+    "last_seen": "2026-12-25T19:40:19.892603+00:00"
+  },
+  {
     "id": "simplify:ibm:product manager co-op:4 locationsaustin, tx · san jose, ca · durham, nc · lowell, ma",
     "company": "IBM",
     "title": "Product Manager Co-op",
@@ -11950,53 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-01T16:51:22.161817+00:00",
     "last_seen": "2026-12-01T16:51:22.161792+00:00"
-  },
-  {
-    "id": "wd:trimble.wd1.myworkdayjobs.com:job/US---CO-Westminster/Product-Management-Intern_R58295",
-    "company": "Trimble",
-    "title": "Product Management Intern",
-    "location": "US - CO, Westminster",
-    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295",
-    "source": "Workday",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-12-01T16:41:35.228776+00:00",
-    "last_seen": "2026-12-01T16:41:35.228554+00:00"
-  },
-  {
-    "id": "wd:trimble.wd1.myworkdayjobs.com:job/US---CO-Westminster/Product-Management-Intern_R58296",
-    "company": "Trimble",
-    "title": "Product Management Intern",
-    "location": "US - CO, Westminster",
-    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296",
-    "source": "Workday",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-12-01T16:41:35.228579+00:00",
-    "last_seen": "2026-12-01T16:41:35.228554+00:00"
-  },
-  {
-    "id": "simplify:state street:enterprise risk management intern - centralized modeling, analytics and operations:boston, ma",
-    "company": "State Street",
-    "title": "Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations",
-    "location": "Boston, MA",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-01T15:40:16.347660+00:00",
-    "last_seen": "2026-12-01T15:40:16.347626+00:00"
-  },
-  {
-    "id": "wd:globalhr.wd5.myworkdayjobs.com:job/US-IA-CEDAR-RAPIDS-119--400-Collins-Rd-NE--BLDG-119/Manufacturing-Project-Specialist-Intern--Summer-2027-_01879288",
-    "company": "RTX Global HR",
-    "title": "Manufacturing Project Specialist Intern (Summer 2027)",
-    "location": "US-IA-CEDAR RAPIDS-119 ~ 400 Collins Rd NE ~ BLDG 119",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-119--400-Collins-Rd-NE--BLDG-119/Manufacturing-Project-Specialist-Intern--Summer-2027-_01879288",
-    "source": "Workday",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-12-01T15:21:12.383193+00:00",
-    "last_seen": "2026-12-01T15:21:12.383169+00:00"
   }
 ]
