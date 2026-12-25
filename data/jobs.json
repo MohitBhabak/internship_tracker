@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4490004500",
+    "company": "Egan Company",
+    "title": "Assistant Project Manager Intern (Fargo, ND) - Summer 2027",
+    "location": "Wahpeton, ND",
+    "url": "https://www.linkedin.com/jobs/view/assistant-project-manager-intern-fargo-nd-summer-2027-at-egan-company-4490004500",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-25T12:00:00+00:00",
+    "last_seen": "2026-12-25T14:37:10.181714+00:00"
+  },
+  {
+    "id": "li:4498292631",
+    "company": "IMG Academy",
+    "title": "Hospitality Summer Operations Intern, Summer 2027",
+    "location": "Bradenton, FL",
+    "url": "https://www.linkedin.com/jobs/view/hospitality-summer-operations-intern-summer-2027-at-img-academy-4498292631",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-25T12:00:00+00:00",
+    "last_seen": "2026-12-25T14:37:10.181714+00:00"
+  },
+  {
     "id": "li:4462558536",
     "company": "Interfor",
     "title": "Operations Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-01T12:00:00+00:00",
     "last_seen": "2026-12-01T23:21:15.936818+00:00"
-  },
-  {
-    "id": "li:4496665362",
-    "company": "MaineHealth",
-    "title": "Intern- MHMG Operations",
-    "location": "Westbrook, ME",
-    "url": "https://www.linkedin.com/jobs/view/intern-mhmg-operations-at-mainehealth-4496665362",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-01T12:00:00+00:00",
-    "last_seen": "2026-12-01T22:50:28.042672+00:00"
-  },
-  {
-    "id": "li:4497236057",
-    "company": "Republic Finance",
-    "title": "Bilingual Branch Operations Intern",
-    "location": "El Paso, TX",
-    "url": "https://www.linkedin.com/jobs/view/bilingual-branch-operations-intern-at-republic-finance-4497236057",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-01T12:00:00+00:00",
-    "last_seen": "2026-12-01T22:50:28.042672+00:00"
   }
 ]
