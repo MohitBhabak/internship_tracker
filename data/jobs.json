@@ -1,5 +1,29 @@
 [
   {
+    "id": "simplify:amazon:technical product manager intern:vancouver, bc, canada",
+    "company": "Amazon",
+    "title": "Technical Product Manager Intern",
+    "location": "Vancouver, BC, Canada",
+    "url": "https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "Canada",
+    "first_seen": "2026-12-25T00:10:17.145672+00:00",
+    "last_seen": "2026-12-25T00:10:17.145638+00:00"
+  },
+  {
+    "id": "li:4505208431",
+    "company": "TikTok",
+    "title": "Public Figure Program Manager Project Intern (TikTok - Operations - Emerging Verticals) - 2027 Start",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/public-figure-program-manager-project-intern-tiktok-operations-emerging-verticals-2027-start-at-tiktok-4505208431",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-24T12:00:00+00:00",
+    "last_seen": "2026-12-25T00:10:22.279219+00:00"
+  },
+  {
     "id": "li:4506326120",
     "company": "Chartway Credit Union",
     "title": "Summer Internship - Project Manager",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-01T12:00:00+00:00",
     "last_seen": "2026-12-01T18:21:09.968465+00:00"
-  },
-  {
-    "id": "li:4496784616",
-    "company": "Collins Aerospace",
-    "title": "Manufacturing Project Specialist Intern (Summer 2027)",
-    "location": "Cedar Rapids, IA",
-    "url": "https://www.linkedin.com/jobs/view/manufacturing-project-specialist-intern-summer-2027-at-collins-aerospace-4496784616",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-12-01T12:00:00+00:00",
-    "last_seen": "2026-12-01T17:41:18.928902+00:00"
-  },
-  {
-    "id": "li:4494870631",
-    "company": "TowneBank",
-    "title": "Summer Intern - Operations System and Process Team (Deposits)",
-    "location": "Suffolk, VA",
-    "url": "https://www.linkedin.com/jobs/view/summer-intern-operations-system-and-process-team-deposits-at-townebank-4494870631",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-01T12:00:00+00:00",
-    "last_seen": "2026-12-01T17:41:18.928902+00:00"
   }
 ]
