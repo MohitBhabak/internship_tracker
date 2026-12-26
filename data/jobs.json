@@ -24,6 +24,18 @@
     "last_seen": "2026-12-26T12:10:19.008153+00:00"
   },
   {
+    "id": "li:4482774901",
+    "company": "Coinbase",
+    "title": "Institutional Operations Intern",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/institutional-operations-intern-at-coinbase-4482774901",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-26T12:00:00+00:00",
+    "last_seen": "2026-12-26T17:40:29.425219+00:00"
+  },
+  {
     "id": "li:4490519622",
     "company": "Motorola Solutions",
     "title": "North America (NA) Systems Engineering Operations Internship - 2027",
@@ -406,6 +418,18 @@
     "country": "United States",
     "first_seen": "2026-12-25T16:10:18.228292+00:00",
     "last_seen": "2026-12-25T16:10:18.228256+00:00"
+  },
+  {
+    "id": "li:4506363565",
+    "company": "The Mennel Milling Company",
+    "title": "Bakery Mix Operations Intern - 2027",
+    "location": "Caledonia, OH",
+    "url": "https://www.linkedin.com/jobs/view/bakery-mix-operations-intern-2027-at-the-mennel-milling-company-4506363565",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-25T12:00:00+00:00",
+    "last_seen": "2026-12-26T17:40:29.425219+00:00"
   },
   {
     "id": "li:4489517331",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-02T12:00:00+00:00",
     "last_seen": "2026-12-02T23:20:26.001257+00:00"
-  },
-  {
-    "id": "li:4495427736",
-    "company": "AutoNation",
-    "title": "Intern Used Vehicle Operations",
-    "location": "Fort Lauderdale, FL",
-    "url": "https://www.linkedin.com/jobs/view/intern-used-vehicle-operations-at-autonation-4495427736",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-02T12:00:00+00:00",
-    "last_seen": "2026-12-02T23:00:38.758666+00:00"
-  },
-  {
-    "id": "li:4497859190",
-    "company": "Boston Dynamics",
-    "title": "Technical Program Manager Intern",
-    "location": "Waltham, MA",
-    "url": "https://www.linkedin.com/jobs/view/technical-program-manager-intern-at-boston-dynamics-4497859190",
-    "source": "LinkedIn",
-    "category": "Technical Program Management (TPM)",
-    "country": "United States",
-    "first_seen": "2026-12-02T12:00:00+00:00",
-    "last_seen": "2026-12-02T22:50:42.179983+00:00"
   }
 ]
