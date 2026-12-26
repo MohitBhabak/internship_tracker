@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4497705714",
+    "company": "American Water",
+    "title": "Intern Operations",
+    "location": "Scranton, PA",
+    "url": "https://www.linkedin.com/jobs/view/intern-operations-at-american-water-4497705714",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-26T12:00:00+00:00",
+    "last_seen": "2026-12-26T09:50:20.831637+00:00"
+  },
+  {
     "id": "simplify:randa apparel & accessories:it product/project management intern:rosemont, il",
     "company": "Randa Apparel & Accessories",
     "title": "IT Product/Project Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-12-02T12:00:00+00:00",
     "last_seen": "2026-12-02T00:30:39.448599+00:00"
-  },
-  {
-    "id": "wd:insulet.wd5.myworkdayjobs.com:job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170",
-    "company": "Insulet",
-    "title": "Intern, Product Management: June - August 2027 (Hybrid)",
-    "location": "US - Massachusetts",
-    "url": "https://insulet.wd5.myworkdayjobs.com/en-US/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170",
-    "source": "Workday",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-12-02T04:01:08.673757+00:00",
-    "last_seen": "2026-12-02T04:01:08.673735+00:00"
   }
 ]
