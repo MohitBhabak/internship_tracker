@@ -96,6 +96,18 @@
     "last_seen": "2026-12-26T12:10:19.008153+00:00"
   },
   {
+    "id": "li:4504710487",
+    "company": "Chicago Union",
+    "title": "Merchandise & Retail Operations Intern (Elmhurst - Langhorst Field)",
+    "location": "Elmhurst, IL",
+    "url": "https://www.linkedin.com/jobs/view/merchandise-retail-operations-intern-elmhurst-langhorst-field-at-chicago-union-4504710487",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-26T12:00:00+00:00",
+    "last_seen": "2026-12-27T11:00:38.412398+00:00"
+  },
+  {
     "id": "li:4505293800",
     "company": "EverWell Primary Care",
     "title": "Project Intern",
@@ -11986,17 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-02T17:41:12.787534+00:00",
     "last_seen": "2026-12-02T17:41:12.787510+00:00"
-  },
-  {
-    "id": "wd:micron.wd1.myworkdayjobs.com:job/Boise-ID---Main-Site/Intern---Sales-Operations-AI_JR118889",
-    "company": "Micron",
-    "title": "Intern - Sales Operations AI",
-    "location": "Boise, ID - Main Site",
-    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---Sales-Operations-AI_JR118889",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-02T16:31:38.173110+00:00",
-    "last_seen": "2026-12-02T16:31:38.173086+00:00"
   }
 ]
