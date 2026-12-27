@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4504748205",
+    "company": "TechMore",
+    "title": "Insurance Product Analyst Intern",
+    "location": "Phoenix, AZ",
+    "url": "https://www.linkedin.com/jobs/view/insurance-product-analyst-intern-at-techmore-4504748205",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-27T12:00:00+00:00",
+    "last_seen": "2026-12-27T18:00:29.899026+00:00"
+  },
+  {
     "id": "li:4504737604",
     "company": "Work Thread",
     "title": "Supply Chain & Operations Intern",
@@ -190,6 +202,18 @@
     "country": "United States",
     "first_seen": "2026-12-26T12:10:19.008181+00:00",
     "last_seen": "2026-12-26T12:10:19.008153+00:00"
+  },
+  {
+    "id": "li:4497568914",
+    "company": "Tanium",
+    "title": "Product Management Intern – Summer 2027",
+    "location": "Bellevue, WA",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-%E2%80%93%C2%A0summer-2027-at-tanium-4497568914",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-26T12:00:00+00:00",
+    "last_seen": "2026-12-27T18:00:29.899026+00:00"
   },
   {
     "id": "li:4504710487",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-03T12:00:00+00:00",
     "last_seen": "2026-12-03T00:30:46.002418+00:00"
-  },
-  {
-    "id": "li:4495439558",
-    "company": "Arch Mortgage Insurance Company (Arch MI)",
-    "title": "Digital Product Management Intern",
-    "location": "Greensboro--Winston-Salem--High Point Area",
-    "url": "https://www.linkedin.com/jobs/view/digital-product-management-intern-at-arch-mortgage-insurance-company-arch-mi-4495439558",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-12-03T12:00:00+00:00",
-    "last_seen": "2026-12-03T00:11:12.265853+00:00"
-  },
-  {
-    "id": "simplify:panduit:product management intern:tinley park, il",
-    "company": "Panduit",
-    "title": "Product Management Intern",
-    "location": "Tinley Park, IL",
-    "url": "https://panduit.wd1.myworkdayjobs.com/InternCoOp/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-12-03T11:40:17.529810+00:00",
-    "last_seen": "2026-12-26T11:40:17.529780+00:00"
   }
 ]
