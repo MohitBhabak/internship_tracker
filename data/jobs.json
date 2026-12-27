@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4500441099",
+    "company": "Menasha Corporation",
+    "title": "Operations Management Intern",
+    "location": "Neenah, WI",
+    "url": "https://www.linkedin.com/jobs/view/operations-management-intern-at-menasha-corporation-4500441099",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-27T12:00:00+00:00",
+    "last_seen": "2026-12-27T11:30:40.557115+00:00"
+  },
+  {
     "id": "li:4505507625",
     "company": "MaplePop!",
     "title": "Operations Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-02T22:20:57.527952+00:00",
     "last_seen": "2026-12-02T22:20:57.527952+00:00"
-  },
-  {
-    "id": "wd:dairynet.wd1.myworkdayjobs.com:job/La-Crosse-Wisconsin/Intern--Project-Manager--On-Site---La-Crosse--WI-_JR101135",
-    "company": "Dairynet",
-    "title": "Intern, Project Manager (On-Site - La Crosse, WI)",
-    "location": "La Crosse, Wisconsin",
-    "url": "https://dairynet.wd1.myworkdayjobs.com/en-US/DPCcareers/job/La-Crosse-Wisconsin/Intern--Project-Manager--On-Site---La-Crosse--WI-_JR101135",
-    "source": "Workday",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-12-02T22:01:26.163333+00:00",
-    "last_seen": "2026-12-02T22:01:26.163309+00:00"
   }
 ]
