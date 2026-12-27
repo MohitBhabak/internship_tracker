@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4504742288",
+    "company": "Focus Loom",
+    "title": "Project Management Intern",
+    "location": "Peachtree City, GA",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-focus-loom-4504742288",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-27T12:00:00+00:00",
+    "last_seen": "2026-12-27T14:10:26.864679+00:00"
+  },
+  {
     "id": "li:4504739431",
     "company": "Sterling Bridge",
     "title": "Project Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-03T09:51:23.012842+00:00",
     "last_seen": "2026-12-03T09:51:23.012809+00:00"
-  },
-  {
-    "id": "simplify:trackman:baseball data operations intern:stamford, ct",
-    "company": "Trackman",
-    "title": "Baseball Data Operations Intern",
-    "location": "Stamford, CT",
-    "url": "https://trackman.recruitee.com/o/trackman-baseball-data-operations-employee-1?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-03T03:10:27.575406+00:00",
-    "last_seen": "2026-12-27T03:10:27.575372+00:00"
   }
 ]
