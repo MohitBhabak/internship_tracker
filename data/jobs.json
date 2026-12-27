@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4506627670",
+    "company": "BioSpace",
+    "title": "Site Project Management Office Intern",
+    "location": "Raritan, NJ",
+    "url": "https://www.linkedin.com/jobs/view/site-project-management-office-intern-at-biospace-4506627670",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-27T12:00:00+00:00",
+    "last_seen": "2026-12-27T05:50:32.002290+00:00"
+  },
+  {
     "id": "li:4506635061",
     "company": "CLEAR",
     "title": "Product Intern, C1",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-02T16:10:16.933929+00:00",
     "last_seen": "2026-12-02T16:10:16.933893+00:00"
-  },
-  {
-    "id": "wd:psu.wd1.myworkdayjobs.com:job/Penn-State-University-Park/Part-Time-GTAN-Operations-Intern_REQ_0000084675",
-    "company": "Psu",
-    "title": "Part-Time GTAN Operations Intern",
-    "location": "Penn State University Park",
-    "url": "https://psu.wd1.myworkdayjobs.com/en-US/PSU_Staff/job/Penn-State-University-Park/Part-Time-GTAN-Operations-Intern_REQ_0000084675",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-12-02T15:21:17.024280+00:00",
-    "last_seen": "2026-12-02T15:21:17.024253+00:00"
   }
 ]
