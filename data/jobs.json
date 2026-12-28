@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4505005856",
+    "company": "Belenor",
+    "title": "Product Management Intern",
+    "location": "Mequon, WI",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-belenor-4505005856",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-28T12:00:00+00:00",
+    "last_seen": "2026-12-28T15:40:22.090765+00:00"
+  },
+  {
     "id": "li:4505017421",
     "company": "Hiebing",
     "title": "Project Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-03T12:00:00+00:00",
     "last_seen": "2026-12-03T18:29:28.924645+00:00"
-  },
-  {
-    "id": "li:4495707056",
-    "company": "Structonix Engineers",
-    "title": "Project Management Intern Summer",
-    "location": "San Jose, CA",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-summer-at-structonix-engineers-4495707056",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-12-03T12:00:00+00:00",
-    "last_seen": "2026-12-03T18:00:58.013462+00:00"
   }
 ]
