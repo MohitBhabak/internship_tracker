@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4506801049",
+    "company": "super{set}",
+    "title": "Podcast Operations & Audience Growth Intern",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/podcast-operations-audience-growth-intern-at-super-set-4506801049",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-28T12:00:00+00:00",
+    "last_seen": "2026-12-28T11:20:31.799014+00:00"
+  },
+  {
     "id": "li:4504792494",
     "company": "Dow",
     "title": "2026-2027 Canada Operations Co-op – SPRING POSTING",
@@ -1030,6 +1042,18 @@
     "country": "Canada",
     "first_seen": "2026-12-25T00:10:17.145672+00:00",
     "last_seen": "2026-12-25T00:10:17.145638+00:00"
+  },
+  {
+    "id": "li:4504938401",
+    "company": "MaRS Discovery District",
+    "title": "Intern, Finance & Operations - IAF (6-mth contract)",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/intern-finance-operations-iaf-6-mth-contract-at-mars-discovery-district-4504938401",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-24T12:00:00+00:00",
+    "last_seen": "2026-12-28T11:20:31.799014+00:00"
   },
   {
     "id": "li:4506193122",
@@ -11974,29 +11998,5 @@
     "country": "Canada",
     "first_seen": "2026-12-03T12:00:00+00:00",
     "last_seen": "2026-12-03T16:21:09.955179+00:00"
-  },
-  {
-    "id": "li:4482180757",
-    "company": "WSFS Bank",
-    "title": "2027 Summer Internship - Project Management",
-    "location": "Wilmington, DE",
-    "url": "https://www.linkedin.com/jobs/view/2027-summer-internship-project-management-at-wsfs-bank-4482180757",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-12-03T12:00:00+00:00",
-    "last_seen": "2026-12-03T16:11:07.529719+00:00"
-  },
-  {
-    "id": "li:4495408229",
-    "company": "BeautynBrushes",
-    "title": "Product Manager Intern",
-    "location": "Canada",
-    "url": "https://ca.linkedin.com/jobs/view/product-manager-intern-at-beautynbrushes-4495408229",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "Canada",
-    "first_seen": "2026-12-03T12:00:00+00:00",
-    "last_seen": "2026-12-03T15:40:42.438757+00:00"
   }
 ]
