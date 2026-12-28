@@ -1,5 +1,17 @@
 [
   {
+    "id": "a:clera:b45df272-e51b-44c6-a301-832c74aa46b0",
+    "company": "Clera",
+    "title": "Operations Intern",
+    "location": "United States (Remote)",
+    "url": "https://jobs.ashbyhq.com/Clera/b45df272-e51b-44c6-a301-832c74aa46b0",
+    "source": "ATS",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-28T17:30:45.949528+00:00",
+    "last_seen": "2026-12-28T17:30:45.949528+00:00"
+  },
+  {
     "id": "li:4505804387",
     "company": "Kuvare Holdings",
     "title": "Investment Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-03T12:00:00+00:00",
     "last_seen": "2026-12-03T21:50:45.240532+00:00"
-  },
-  {
-    "id": "li:4498240105",
-    "company": "SageSure",
-    "title": "Software Product Management Intern",
-    "location": "Mountain View, CA",
-    "url": "https://www.linkedin.com/jobs/view/software-product-management-intern-at-sagesure-4498240105",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-12-03T12:00:00+00:00",
-    "last_seen": "2026-12-03T19:01:25.994876+00:00"
   }
 ]
