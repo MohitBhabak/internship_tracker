@@ -96,6 +96,18 @@
     "last_seen": "2026-12-28T03:40:25.534236+00:00"
   },
   {
+    "id": "li:4453473236",
+    "company": "Koch",
+    "title": "Operations Intern",
+    "location": "Dodge City, KS",
+    "url": "https://www.linkedin.com/jobs/view/operations-intern-at-koch-4453473236",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-27T12:00:00+00:00",
+    "last_seen": "2026-12-28T14:10:27.039116+00:00"
+  },
+  {
     "id": "li:4457019527",
     "company": "Hubbell Incorporated",
     "title": "2027 Summer Intern: Operations - Supply Chain & Manufacturing Analytics",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-03T12:00:00+00:00",
     "last_seen": "2026-12-03T17:31:11.913559+00:00"
-  },
-  {
-    "id": "li:4495499724",
-    "company": "Guillevin",
-    "title": "Operations Co-op-FR",
-    "location": "Concord, Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/operations-co-op-fr-at-guillevin-4495499724",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-12-03T12:00:00+00:00",
-    "last_seen": "2026-12-03T16:50:44.271818+00:00"
   }
 ]
