@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4505017421",
+    "company": "Hiebing",
+    "title": "Project Management Intern",
+    "location": "Madison, WI",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-hiebing-4505017421",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-28T12:00:00+00:00",
+    "last_seen": "2026-12-28T15:20:21.975990+00:00"
+  },
+  {
+    "id": "li:4506824077",
+    "company": "Seneca Fruit",
+    "title": "Operations Intern - 2027",
+    "location": "Montgomery, MN",
+    "url": "https://www.linkedin.com/jobs/view/operations-intern-2027-at-seneca-fruit-4506824077",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-28T12:00:00+00:00",
+    "last_seen": "2026-12-28T15:20:21.975990+00:00"
+  },
+  {
     "id": "li:4491203527",
     "company": "The Toro Company",
     "title": "CX and Customer Lifetime Value - Operations Analyst Intern - The Toro Company",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-03T12:00:00+00:00",
     "last_seen": "2026-12-03T18:00:58.013462+00:00"
-  },
-  {
-    "id": "li:4498197567",
-    "company": "Crestview Strategy",
-    "title": "Operations Intern",
-    "location": "Ottawa, Ontario, Canada",
-    "url": "https://ca.linkedin.com/jobs/view/operations-intern-at-crestview-strategy-4498197567",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-12-03T12:00:00+00:00",
-    "last_seen": "2026-12-03T17:31:11.913559+00:00"
-  },
-  {
-    "id": "li:4444786641",
-    "company": "TikTok",
-    "title": "Global Product Strategy & Operation Project Intern (Ads Interface and Platform Product) - 2026 Start",
-    "location": "San Jose, CA",
-    "url": "https://www.linkedin.com/jobs/view/global-product-strategy-operation-project-intern-ads-interface-and-platform-product-2026-start-at-tiktok-4444786641",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-12-03T12:00:00+00:00",
-    "last_seen": "2026-12-03T17:31:11.913559+00:00"
   }
 ]
