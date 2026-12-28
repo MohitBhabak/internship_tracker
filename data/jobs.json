@@ -24,6 +24,18 @@
     "last_seen": "2026-12-28T17:30:45.949528+00:00"
   },
   {
+    "id": "li:4506861793",
+    "company": "AriensCo",
+    "title": "Product Management Intern",
+    "location": "Brillion, WI",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-ariensco-4506861793",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-28T12:00:00+00:00",
+    "last_seen": "2026-12-28T22:50:25.588952+00:00"
+  },
+  {
     "id": "li:4506873091",
     "company": "AriensCo",
     "title": "Manufacturing Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-03T12:00:00+00:00",
     "last_seen": "2026-12-04T16:40:51.411639+00:00"
-  },
-  {
-    "id": "li:4495733978",
-    "company": "Podium",
-    "title": "Product Intern",
-    "location": "Lehi, UT",
-    "url": "https://www.linkedin.com/jobs/view/product-intern-at-podium-4495733978",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-12-03T12:00:00+00:00",
-    "last_seen": "2026-12-04T15:10:19.916731+00:00"
   }
 ]
