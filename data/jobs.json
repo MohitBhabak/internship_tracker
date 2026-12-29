@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4505039777",
+    "company": "Expeditors",
+    "title": "Business Operations Intern",
+    "location": "Hawthorne, CA",
+    "url": "https://www.linkedin.com/jobs/view/business-operations-intern-at-expeditors-4505039777",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-29T12:00:00+00:00",
+    "last_seen": "2026-12-29T00:40:27.773346+00:00"
+  },
+  {
     "id": "li:4505032954",
     "company": "OMERS",
     "title": "Student, Derivative Operations (Sumer 2027, 4 Months)",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-03T23:40:17.346181+00:00",
     "last_seen": "2026-12-03T23:40:17.346142+00:00"
-  },
-  {
-    "id": "wd:leidos.wd5.myworkdayjobs.com:job/Arlington-VA/Project-Management-Intern_R-00198141",
-    "company": "Leidos",
-    "title": "Project Management Intern",
-    "location": "3 Locations",
-    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Project-Management-Intern_R-00198141",
-    "source": "Workday",
-    "category": "Project Management",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-12-03T19:21:04.001968+00:00",
-    "last_seen": "2026-12-03T19:21:04.001940+00:00"
   }
 ]
