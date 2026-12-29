@@ -1,5 +1,53 @@
 [
   {
+    "id": "li:4505032954",
+    "company": "OMERS",
+    "title": "Student, Derivative Operations (Sumer 2027, 4 Months)",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/student-derivative-operations-sumer-2027-4-months-at-omers-4505032954",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-29T12:00:00+00:00",
+    "last_seen": "2026-12-29T00:30:36.105354+00:00"
+  },
+  {
+    "id": "li:4505055032",
+    "company": "OMERS",
+    "title": "Student, Investment Operations - Capital Markets Finance (Summer 2027, 4 Months)",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/student-investment-operations-capital-markets-finance-summer-2027-4-months-at-omers-4505055032",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-29T12:00:00+00:00",
+    "last_seen": "2026-12-29T00:30:36.105354+00:00"
+  },
+  {
+    "id": "li:4505040745",
+    "company": "Oxford Properties Group",
+    "title": "Student, Operations & Sustainability (Summer 2027. 4 or 8 Months)",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/student-operations-sustainability-summer-2027-4-or-8-months-at-oxford-properties-group-4505040745",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-29T12:00:00+00:00",
+    "last_seen": "2026-12-29T00:30:36.105354+00:00"
+  },
+  {
+    "id": "li:4505035940",
+    "company": "The Port Authority of New York & New Jersey",
+    "title": "Summer Intern, Project Management",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/summer-intern-project-management-at-the-port-authority-of-new-york-new-jersey-4505035940",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-29T12:00:00+00:00",
+    "last_seen": "2026-12-29T00:30:36.105354+00:00"
+  },
+  {
     "id": "simplify:apex tool group:product management intern:hunt valley, cockeysville, md",
     "company": "Apex Tool Group",
     "title": "Product Management Intern",
@@ -11950,53 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-03T19:21:04.001968+00:00",
     "last_seen": "2026-12-03T19:21:04.001940+00:00"
-  },
-  {
-    "id": "wd:gevernova.wd5.myworkdayjobs.com:job/Houston/Americas-Aero-Services-Operations-Intern_R5056838-1",
-    "company": "GE Vernova",
-    "title": "Americas Aero Services Operations Intern",
-    "location": "Houston",
-    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/only_confidential_executive_recruiting/job/Houston/Americas-Aero-Services-Operations-Intern_R5056838-1",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-03T18:41:41.730551+00:00",
-    "last_seen": "2026-12-03T18:41:41.730276+00:00"
-  },
-  {
-    "id": "wd:gevernova.wd5.myworkdayjobs.com:job/Houston/Americas-Aero-Services-Operations-Intern_R5056838-2",
-    "company": "GE Vernova",
-    "title": "Americas Aero Services Operations Intern",
-    "location": "Houston",
-    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Houston/Americas-Aero-Services-Operations-Intern_R5056838-2",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-03T18:41:41.730348+00:00",
-    "last_seen": "2026-12-03T18:41:41.730276+00:00"
-  },
-  {
-    "id": "wd:hntb.wd5.myworkdayjobs.com:job/San-Jose-CA/Construction-Project---Program-Management-Intern--Summer-2027-_R-31763",
-    "company": "Hntb",
-    "title": "Construction Project & Program Management Intern (Summer 2027)",
-    "location": "San Jose, CA",
-    "url": "https://hntb.wd5.myworkdayjobs.com/en-US/hntb_university_careers/job/San-Jose-CA/Construction-Project---Program-Management-Intern--Summer-2027-_R-31763",
-    "source": "Workday",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-12-03T17:51:14.894087+00:00",
-    "last_seen": "2026-12-17T17:51:14.894058+00:00"
-  },
-  {
-    "id": "wd:vrtx.wd501.myworkdayjobs.com:job/Boston-MA/Summer-2027-Intern--Strategy---Operations--Corporate-Communications_REQ-31402-1",
-    "company": "Vrtx",
-    "title": "Summer 2027 Intern, Strategy & Operations, Corporate Communications",
-    "location": "Boston, MA",
-    "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Strategy---Operations--Corporate-Communications_REQ-31402-1",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-03T14:50:53.817227+00:00",
-    "last_seen": "2026-12-03T14:50:53.817227+00:00"
   }
 ]
