@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4505098281",
+    "company": "Trivelo Marketing",
+    "title": "Insurance Product Analyst Intern",
+    "location": "Phoenix, AZ",
+    "url": "https://www.linkedin.com/jobs/view/insurance-product-analyst-intern-at-trivelo-marketing-4505098281",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-29T12:00:00+00:00",
+    "last_seen": "2026-12-29T13:50:49.699132+00:00"
+  },
+  {
     "id": "li:4505087330",
     "company": "Padgett Mews",
     "title": "Supply Chain & Operations Intern",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-04T12:00:00+00:00",
     "last_seen": "2026-12-04T05:40:40.025388+00:00"
-  },
-  {
-    "id": "li:4495769805",
-    "company": "Leidos",
-    "title": "Project Management Intern",
-    "location": "Camp Springs, MD",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-leidos-4495769805",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-12-04T12:00:00+00:00",
-    "last_seen": "2026-12-04T05:30:23.257578+00:00"
   }
 ]
