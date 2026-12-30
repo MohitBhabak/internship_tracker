@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4507505200",
+    "company": "J.D. Irving, Limited",
+    "title": "Operations Assistant Student - Summer 2027",
+    "location": "Saint John, New Brunswick, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/operations-assistant-student-summer-2027-at-j-d-irving-limited-4507505200",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-30T12:00:00+00:00",
+    "last_seen": "2026-12-30T17:20:20.471914+00:00"
+  },
+  {
+    "id": "li:4507502352",
+    "company": "RST Sunbury Transport",
+    "title": "Operations Assistant Student- Summer 2027",
+    "location": "Saint John, New Brunswick, Canada",
+    "url": "https://ca.linkedin.com/jobs/view/operations-assistant-student-summer-2027-at-rst-sunbury-transport-4507502352",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Canada",
+    "first_seen": "2026-12-30T12:00:00+00:00",
+    "last_seen": "2026-12-30T17:20:20.471914+00:00"
+  },
+  {
     "id": "li:4497455553",
     "company": "Curtiss-Wright Corporation",
     "title": "Intern, Supply Chain & Operations - Brecksville, OH",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-05T08:51:02.817634+00:00",
     "last_seen": "2026-12-19T08:51:02.817614+00:00"
-  },
-  {
-    "id": "simplify:terrapower:operations technical data intern:everett, wa",
-    "company": "TerraPower",
-    "title": "Operations Technical Data Intern",
-    "location": "Everett, WA",
-    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-05T02:40:16.171027+00:00",
-    "last_seen": "2026-12-05T02:40:16.170998+00:00"
-  },
-  {
-    "id": "simplify:tiktok:product operations project intern - search model data 🎓:san jose, ca",
-    "company": "TikTok",
-    "title": "Product Operations Project Intern - Search Model Data 🎓",
-    "location": "San Jose, CA",
-    "url": "https://lifeattiktok.com/search/7715241627905100037?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-12-05T00:10:20.544697+00:00",
-    "last_seen": "2026-12-05T00:10:20.544484+00:00"
   }
 ]
