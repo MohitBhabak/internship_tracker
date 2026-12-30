@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4497496517",
+    "company": "Danfoss",
+    "title": "Project Management Intern",
+    "location": "Tallahassee, FL",
+    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-danfoss-4497496517",
+    "source": "LinkedIn",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-30T12:00:00+00:00",
+    "last_seen": "2026-12-30T14:50:44.945979+00:00"
+  },
+  {
+    "id": "li:4505375320",
+    "company": "Nexiora Holdings",
+    "title": "Product Management Intern",
+    "location": "Santa Clara County, CA",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-nexiora-holdings-4505375320",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-30T12:00:00+00:00",
+    "last_seen": "2026-12-30T14:50:44.945979+00:00"
+  },
+  {
     "id": "li:4505372620",
     "company": "Oakline Talent Solutions",
     "title": "Product Management Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-04T23:40:14.660099+00:00",
     "last_seen": "2026-12-04T23:40:14.659846+00:00"
-  },
-  {
-    "id": "simplify:live nation entertainment:product management intern - festiverse - college associate:nyc",
-    "company": "Live Nation Entertainment",
-    "title": "Product Management Intern - Festiverse - College Associate",
-    "location": "NYC",
-    "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-12-04T23:40:14.659877+00:00",
-    "last_seen": "2026-12-04T23:40:14.659846+00:00"
-  },
-  {
-    "id": "wd:rockwellautomation.wd1.myworkdayjobs.com:job/Mequon-Wisconsin-United-States/Intern--Digital-Client_R26-7261",
-    "company": "Rockwellautomation",
-    "title": "Intern, Product Management (Digital)",
-    "location": "Mequon, Wisconsin, United States",
-    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Digital-Client_R26-7261",
-    "source": "Workday",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-12-04T22:10:51.512833+00:00",
-    "last_seen": "2026-12-04T22:10:51.512811+00:00"
   }
 ]
