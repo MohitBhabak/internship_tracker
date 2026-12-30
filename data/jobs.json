@@ -96,6 +96,30 @@
     "last_seen": "2026-12-30T00:30:48.893824+00:00"
   },
   {
+    "id": "simplify:dc water:summer intern - operations asset management:washington, dc",
+    "company": "DC Water",
+    "title": "Summer Intern - Operations Asset Management",
+    "location": "Washington, DC",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-30T11:10:17.549239+00:00",
+    "last_seen": "2026-12-30T11:10:17.549049+00:00"
+  },
+  {
+    "id": "simplify:dc water:summer intern project management information systems analyst:washington, dc",
+    "company": "DC Water",
+    "title": "Summer Intern Project Management Information Systems Analyst",
+    "location": "Washington, DC",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Project Management",
+    "country": "United States",
+    "first_seen": "2026-12-30T11:10:17.549078+00:00",
+    "last_seen": "2026-12-30T11:10:17.549049+00:00"
+  },
+  {
     "id": "wd:salesforce.wd12.myworkdayjobs.com:job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085",
     "company": "Salesforce",
     "title": "Summer 2027 Intern - Product Management, Enterprise Security",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-04T12:00:00+00:00",
     "last_seen": "2026-12-05T22:00:34.880433+00:00"
-  },
-  {
-    "id": "li:4497589219",
-    "company": "Trane Technologies",
-    "title": "2027 Construction Project Management Intern",
-    "location": "Pine Brook, NJ",
-    "url": "https://www.linkedin.com/jobs/view/2027-construction-project-management-intern-at-trane-technologies-4497589219",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-12-04T12:00:00+00:00",
-    "last_seen": "2026-12-05T18:42:07.072954+00:00"
-  },
-  {
-    "id": "li:4497586414",
-    "company": "TikTok",
-    "title": "Semi-Managed Merchant Operation Intern (TikTok Shop - Operations) - 2027 Summer",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/semi-managed-merchant-operation-intern-tiktok-shop-operations-2027-summer-at-tiktok-4497586414",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-04T12:00:00+00:00",
-    "last_seen": "2026-12-05T10:10:24.886146+00:00"
   }
 ]
