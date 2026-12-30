@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4505372620",
+    "company": "Oakline Talent Solutions",
+    "title": "Product Management Intern",
+    "location": "Aurora, CO",
+    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-oakline-talent-solutions-4505372620",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-30T12:00:00+00:00",
+    "last_seen": "2026-12-30T14:00:43.857911+00:00"
+  },
+  {
     "id": "li:4500081547",
     "company": "Planet",
     "title": "Intern, Inventory and Procurement Operations",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-04T22:10:51.512833+00:00",
     "last_seen": "2026-12-04T22:10:51.512811+00:00"
-  },
-  {
-    "id": "wd:rbc.wd3.myworkdayjobs.com:job/TORONTO-Ontario-Canada/XMLNAME-2027-Winter-Student-Opportunities-Technology---Operations---Business-Support--8-12-Months_R-0000184785-3",
-    "company": "Rbc",
-    "title": "2027 Winter Student Opportunities Technology & Operations - Business Support, 8-12 Months",
-    "location": "2 Locations",
-    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Winter-Student-Opportunities-Technology---Operations---Business-Support--8-12-Months_R-0000184785-3",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-12-04T16:01:33.004142+00:00",
-    "last_seen": "2026-12-04T16:01:33.004119+00:00"
   }
 ]
