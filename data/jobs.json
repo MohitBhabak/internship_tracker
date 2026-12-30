@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4507502781",
+    "company": "Shamrock Foods Company",
+    "title": "Summer 2027 - Operations Intern",
+    "location": "Aurora, CO",
+    "url": "https://www.linkedin.com/jobs/view/summer-2027-operations-intern-at-shamrock-foods-company-4507502781",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-30T12:00:00+00:00",
+    "last_seen": "2026-12-30T18:20:42.485778+00:00"
+  },
+  {
     "id": "li:4507505200",
     "company": "J.D. Irving, Limited",
     "title": "Operations Assistant Student - Summer 2027",
@@ -11986,17 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-05T10:40:16.050695+00:00",
     "last_seen": "2026-12-09T10:40:16.050660+00:00"
-  },
-  {
-    "id": "wd:highmarkhealth.wd1.myworkdayjobs.com:job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Architecture-Business-Operations-Project-Management-enGen-Undergraduate-Intern_J289820",
-    "company": "Highmarkhealth",
-    "title": "Summer 2027 Enterprise Architecture Business Operations/Project Management enGen Undergraduate Intern",
-    "location": "Pittsburgh PA, 15222, PAP, Penn Avenue Place",
-    "url": "https://highmarkhealth.wd1.myworkdayjobs.com/en-US/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Architecture-Business-Operations-Project-Management-enGen-Undergraduate-Intern_J289820",
-    "source": "Workday",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-12-05T08:51:02.817634+00:00",
-    "last_seen": "2026-12-19T08:51:02.817614+00:00"
   }
 ]
