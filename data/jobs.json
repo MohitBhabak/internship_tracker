@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4500075864",
+    "company": "Planet",
+    "title": "Intern, Engineering Program Management",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/intern-engineering-program-management-at-planet-4500075864",
+    "source": "LinkedIn",
+    "category": "Other",
+    "country": "United States",
+    "first_seen": "2026-12-30T12:00:00+00:00",
+    "last_seen": "2026-12-30T13:10:37.854085+00:00"
+  },
+  {
     "id": "li:4505367429",
     "company": "AeroNex Systems",
     "title": "Project Management Intern",
@@ -11986,17 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-04T14:41:04.307600+00:00",
     "last_seen": "2026-12-04T14:41:04.307578+00:00"
-  },
-  {
-    "id": "wd:generalmotors.wd5.myworkdayjobs.com:job/Oshawa-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering---Non--Manufacturing-Operations-Oshawa_JR-202625232",
-    "company": "Generalmotors",
-    "title": "2027 Summer Co-op Environmental Engineering – Non- Manufacturing Operations Oshawa",
-    "location": "Oshawa, Ontario, Canada",
-    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Oshawa-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering---Non--Manufacturing-Operations-Oshawa_JR-202625232",
-    "source": "Workday",
-    "category": "Operations",
-    "country": "Canada",
-    "first_seen": "2026-12-04T13:41:11.036715+00:00",
-    "last_seen": "2026-12-04T13:41:11.036689+00:00"
   }
 ]
