@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4505572083",
+    "company": "Complication",
+    "title": "Business Operations Intern — Spring 2027",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/business-operations-intern-%E2%80%94-spring-2027-at-complication-4505572083",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-30T12:00:00+00:00",
+    "last_seen": "2026-12-30T00:30:48.893824+00:00"
+  },
+  {
     "id": "wd:salesforce.wd12.myworkdayjobs.com:job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085",
     "company": "Salesforce",
     "title": "Summer 2027 Intern - Product Management, Enterprise Security",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-04T12:00:00+00:00",
     "last_seen": "2026-12-05T00:20:32.469386+00:00"
-  },
-  {
-    "id": "li:4498832110",
-    "company": "iHeartMedia",
-    "title": "Digital Product Management Intern",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/digital-product-management-intern-at-iheartmedia-4498832110",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-12-04T12:00:00+00:00",
-    "last_seen": "2026-12-04T23:10:31.570977+00:00"
   }
 ]
