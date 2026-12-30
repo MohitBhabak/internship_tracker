@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4497455553",
+    "company": "Curtiss-Wright Corporation",
+    "title": "Intern, Supply Chain & Operations - Brecksville, OH",
+    "location": "Greater Cleveland",
+    "url": "https://www.linkedin.com/jobs/view/intern-supply-chain-operations-brecksville-oh-at-curtiss-wright-corporation-4497455553",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "Remote / Flexible",
+    "first_seen": "2026-12-30T12:00:00+00:00",
+    "last_seen": "2026-12-30T15:40:23.914434+00:00"
+  },
+  {
+    "id": "li:4506540295",
+    "company": "TEASPRESSA",
+    "title": "Supply Chain Operations Intern: Fulfillment, Inventory & Logistics",
+    "location": "Phoenix, AZ",
+    "url": "https://www.linkedin.com/jobs/view/supply-chain-operations-intern-fulfillment-inventory-logistics-at-teaspressa-4506540295",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-30T12:00:00+00:00",
+    "last_seen": "2026-12-30T15:40:23.914434+00:00"
+  },
+  {
     "id": "li:4497496517",
     "company": "Danfoss",
     "title": "Project Management Intern",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-05T00:10:20.544697+00:00",
     "last_seen": "2026-12-05T00:10:20.544484+00:00"
-  },
-  {
-    "id": "simplify:tanium:product management intern 🎓:4 locationsdurham, nc · walnut creek, ca · bellevue, wa · addison, tx",
-    "company": "Tanium",
-    "title": "Product Management Intern 🎓",
-    "location": "4 locationsDurham, NC · Walnut Creek, CA · Bellevue, WA · Addison, TX",
-    "url": "https://job-boards.greenhouse.io/tanium/jobs/8181019?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-12-05T00:10:20.544515+00:00",
-    "last_seen": "2026-12-05T00:10:20.544484+00:00"
-  },
-  {
-    "id": "simplify:iheartmedia:digital product management intern:nyc",
-    "company": "iHeartMedia",
-    "title": "Digital Product Management Intern",
-    "location": "NYC",
-    "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3?utm_source=Simplify&ref=Simplify",
-    "source": "Simplify",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-12-04T23:40:14.660099+00:00",
-    "last_seen": "2026-12-04T23:40:14.659846+00:00"
   }
 ]
