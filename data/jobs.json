@@ -1,5 +1,17 @@
 [
   {
+    "id": "li:4507534568",
+    "company": "TE Connectivity",
+    "title": "Product Manager Intern",
+    "location": "Middletown, PA",
+    "url": "https://www.linkedin.com/jobs/view/product-manager-intern-at-te-connectivity-4507534568",
+    "source": "LinkedIn",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-31T12:00:00+00:00",
+    "last_seen": "2026-12-31T02:50:29.601788+00:00"
+  },
+  {
     "id": "li:4507544444",
     "company": "Tesla",
     "title": "Internship, Program Manager, Supply Chain (Summer 2027)",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-05T12:00:00+00:00",
     "last_seen": "2026-12-05T19:00:31.939944+00:00"
-  },
-  {
-    "id": "li:4496173412",
-    "company": "Vexra Engineering",
-    "title": "Project Management Intern",
-    "location": "Irvine, CA",
-    "url": "https://www.linkedin.com/jobs/view/project-management-intern-at-vexra-engineering-4496173412",
-    "source": "LinkedIn",
-    "category": "Project Management",
-    "country": "United States",
-    "first_seen": "2026-12-05T12:00:00+00:00",
-    "last_seen": "2026-12-05T18:42:07.072954+00:00"
   }
 ]
