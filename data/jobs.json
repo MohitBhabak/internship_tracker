@@ -3312,6 +3312,18 @@
     "last_seen": "2026-12-22T16:11:08.593054+00:00"
   },
   {
+    "id": "wd:gaig.wd1.myworkdayjobs.com:job/Cincinnati-OH-USA/Product-Management-Intern--Summer-2027-_R10018",
+    "company": "Gaig",
+    "title": "Product Management Intern (Summer 2027)",
+    "location": "Cincinnati, OH (USA)",
+    "url": "https://gaig.wd1.myworkdayjobs.com/en-US/GAIG_External/job/Cincinnati-OH-USA/Product-Management-Intern--Summer-2027-_R10018",
+    "source": "Workday",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2026-12-22T14:01:32.050334+00:00",
+    "last_seen": "2026-12-31T14:01:32.050311+00:00"
+  },
+  {
     "id": "li:4504487727",
     "company": "Vulcan Materials Company",
     "title": "Operations Internship",
@@ -11986,17 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-05T12:00:00+00:00",
     "last_seen": "2026-12-05T23:30:25.857043+00:00"
-  },
-  {
-    "id": "li:4483116175",
-    "company": "Danfoss",
-    "title": "Product Management Intern",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/product-management-intern-at-danfoss-4483116175",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-12-05T12:00:00+00:00",
-    "last_seen": "2026-12-05T22:50:20.074254+00:00"
   }
 ]
