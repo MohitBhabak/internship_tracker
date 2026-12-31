@@ -1,5 +1,29 @@
 [
   {
+    "id": "li:4492096435",
+    "company": "Orion Services Group",
+    "title": "CI Operations Intern - 2027",
+    "location": "Superior, CO",
+    "url": "https://www.linkedin.com/jobs/view/ci-operations-intern-2027-at-orion-services-group-4492096435",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-31T12:00:00+00:00",
+    "last_seen": "2026-12-31T16:51:01.479829+00:00"
+  },
+  {
+    "id": "li:4507809318",
+    "company": "State of Indiana",
+    "title": "Governor's Summer Intern - BMV - Branch Operations",
+    "location": "Indianapolis, IN",
+    "url": "https://www.linkedin.com/jobs/view/governor-s-summer-intern-bmv-branch-operations-at-state-of-indiana-4507809318",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2026-12-31T12:00:00+00:00",
+    "last_seen": "2026-12-31T16:51:01.479829+00:00"
+  },
+  {
     "id": "li:4507802791",
     "company": "State of Indiana",
     "title": "Governor's Summer Intern - BMV - Project Management",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-05T12:00:00+00:00",
     "last_seen": "2026-12-06T04:30:37.896681+00:00"
-  },
-  {
-    "id": "li:4497751693",
-    "company": "Coastal Elite Pro",
-    "title": "Logistics Operations Management Trainee",
-    "location": "Buford, GA",
-    "url": "https://www.linkedin.com/jobs/view/logistics-operations-management-trainee-at-coastal-elite-pro-4497751693",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-05T12:00:00+00:00",
-    "last_seen": "2026-12-06T04:30:37.896681+00:00"
-  },
-  {
-    "id": "li:4498863686",
-    "company": "TerraPower",
-    "title": "Operations Technical Data Intern",
-    "location": "Everett, WA",
-    "url": "https://www.linkedin.com/jobs/view/operations-technical-data-intern-at-terrapower-4498863686",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-05T12:00:00+00:00",
-    "last_seen": "2026-12-06T01:50:19.903909+00:00"
   }
 ]
