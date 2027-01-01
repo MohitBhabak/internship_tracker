@@ -84,6 +84,18 @@
     "last_seen": "2027-01-01T01:30:43.432802+00:00"
   },
   {
+    "id": "simplify:astm international:product management intern:remote in usa",
+    "company": "ASTM International",
+    "title": "Product Management Intern",
+    "location": "Remote in USA",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1&utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2027-01-01T11:10:12.224620+00:00",
+    "last_seen": "2027-01-01T11:10:12.224592+00:00"
+  },
+  {
     "id": "li:4506759511",
     "company": "Teradata",
     "title": "Product Manager Intern - Agentic Developer Platform",
@@ -11986,17 +11998,5 @@
     "country": "Remote / Flexible",
     "first_seen": "2026-12-07T12:00:00+00:00",
     "last_seen": "2026-12-07T08:10:19.748658+00:00"
-  },
-  {
-    "id": "li:4498081455",
-    "company": "Archer",
-    "title": "Product Manager Intern",
-    "location": "McLean, VA",
-    "url": "https://www.linkedin.com/jobs/view/product-manager-intern-at-archer-4498081455",
-    "source": "LinkedIn",
-    "category": "Product Management (PM)",
-    "country": "United States",
-    "first_seen": "2026-12-07T12:00:00+00:00",
-    "last_seen": "2026-12-07T07:10:29.843987+00:00"
   }
 ]
