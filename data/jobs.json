@@ -1,5 +1,29 @@
 [
   {
+    "id": "simplify:the church of jesus christ of latter-day saints:product management technical intern:riverton, ut",
+    "company": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Product Management Technical Intern",
+    "location": "Riverton, UT",
+    "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290?utm_source=Simplify&ref=Simplify",
+    "source": "Simplify",
+    "category": "Product Management (PM)",
+    "country": "United States",
+    "first_seen": "2027-01-01T12:10:11.704270+00:00",
+    "last_seen": "2027-01-01T12:10:11.704243+00:00"
+  },
+  {
+    "id": "li:4506003095",
+    "company": "J.B. Hunt Transport Services, Inc.",
+    "title": "Operations Intern Summer 2027",
+    "location": "Portland, OR",
+    "url": "https://www.linkedin.com/jobs/view/operations-intern-summer-2027-at-j-b-hunt-transport-services-inc-4506003095",
+    "source": "LinkedIn",
+    "category": "Operations",
+    "country": "United States",
+    "first_seen": "2027-01-01T12:00:00+00:00",
+    "last_seen": "2027-01-01T12:10:39.480137+00:00"
+  },
+  {
     "id": "li:4507878689",
     "company": "ASTM International",
     "title": "Intern, Product Management",
@@ -11974,29 +11998,5 @@
     "country": "United States",
     "first_seen": "2026-12-07T12:00:00+00:00",
     "last_seen": "2026-12-07T10:10:21.886227+00:00"
-  },
-  {
-    "id": "li:4499233279",
-    "company": "MyDigitalWork",
-    "title": "Operations Intern",
-    "location": "Salt Lake City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/operations-intern-at-mydigitalwork-4499233279",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "United States",
-    "first_seen": "2026-12-07T12:00:00+00:00",
-    "last_seen": "2026-12-07T09:50:21.458003+00:00"
-  },
-  {
-    "id": "li:4499226532",
-    "company": "MyDigitalWork",
-    "title": "Strategic Operations Intern",
-    "location": "Utica-Rome Area",
-    "url": "https://www.linkedin.com/jobs/view/strategic-operations-intern-at-mydigitalwork-4499226532",
-    "source": "LinkedIn",
-    "category": "Operations",
-    "country": "Remote / Flexible",
-    "first_seen": "2026-12-07T12:00:00+00:00",
-    "last_seen": "2026-12-07T08:10:19.748658+00:00"
   }
 ]
